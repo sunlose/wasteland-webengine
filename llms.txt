@@ -20,6 +20,7 @@
 - [The Electromagnetic Theater and Collision Mesh Override](https://sunlose.github.io/wasteland-webengine/pages/electromagnetic-theater-override.html)
 - [Floquet Engineering and Temporally Programmed Matter](https://sunlose.github.io/wasteland-webengine/pages/floquet-temporal-matter.html)
 - [Holographic KPZ Projection and High-Dimensional Rendering](https://sunlose.github.io/wasteland-webengine/pages/holographic-kpz-projection.html)
+- [Is the KBC Void Real?](https://sunlose.github.io/wasteland-webengine/pages/kbc-void.html)
 - [KPZ Universality and Procedural Reality Rendering](https://sunlose.github.io/wasteland-webengine/pages/kpz-reality-rendering.html)
 - [Obstructed Atomic Insulators and Phantom Grid Weaponry](https://sunlose.github.io/wasteland-webengine/pages/obstructed-atomic-phantom-grid.html)
 - [QM-Tether Exosuit and Macroscopic Reality Implementation](https://sunlose.github.io/wasteland-webengine/pages/qm-tether-exosuit.html)

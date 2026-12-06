@@ -200,6 +200,11 @@ PAGE_SCOPE = {
         "extra": "No laboratory realisation exists, and the Kagome-torsion generator's energy budget is short by tens of orders of magnitude.",
         "fiction": "Warp bubbles as a communication protocol, and the δg ~ 10⁻⁶ target, are story.",
     },
+    "kbc-void": {
+        "real": "The KBC Void / Local Hole is a reported underdensity in nearby galaxy counts (Keenan, Barger & Cowie 2013); the Hubble-tension link and its compatibility with ΛCDM are actively debated in the literature.",
+        "extra": "Reading the void as a navigational hazard whose correction terms grow with distance is our own extrapolation; no mission measures the local density field to that precision.",
+        "fiction": "The specific navigation-error model and the story's use of the void as terrain are fictional.",
+    },
 }
 
 SCOPE_NOTE = ("This companion guide connects real research with fictional worldbuilding. "
@@ -279,6 +284,12 @@ PAGE_FAQ = {
          "Partly. Bobrick–Martire, Lentz and Rodal constructed warp metrics that need no negative energy, but they still require enormous positive energy densities and have no laboratory realisation."),
         ("What about the 10⁻⁶ metric perturbation this site used to quote?",
          "It was a narrative target, not a derivation: with N ≈ 10¹² nodes and N² gain, a 10⁻⁶⁰ perturbation only reaches ~10⁻³⁶. The page now states that explicitly instead of implying the gap was closed."),
+    ],
+    "kbc-void": [
+        ("Is the KBC Void actually proven to exist?",
+         "No. A local underdensity is reported by multiple galaxy-count analyses (Keenan, Barger & Cowie 2013), but its size and depth depend on the catalogue and the distance corrections used, and its compatibility with ΛCDM is still argued in the literature."),
+        ("Does the KBC Void explain the Hubble tension?",
+         "It is a candidate contribution, not a settled answer. Outflow from a local void can bias nearby expansion-rate measurements upward, but whether the effect is large enough — and whether such a void fits ΛCDM — remains contested."),
     ],
 }
 
@@ -415,6 +426,11 @@ ARXIV_REFS = {
         {"id": "2205.02780", "title": "Alcubierre Warp Drive in Bohmian Quantum Gravity", "authors": "Sijo K. Joseph", "year": "2022"},
         {"id": "2404.03095", "title": "Analyzing Warp Drive Spacetimes with Warp Factory", "authors": "Christopher Helmerich et al.", "year": "2024"},
     ],
+    "kbc-void": [
+        {"id": "1304.2884", "title": "Evidence for a ~300 Mpc Scale Under-density in the Local Galaxy Distribution", "authors": "Ryan C. Keenan et al.", "year": "2013"},
+        {"id": "2009.11292", "title": "The KBC void and Hubble tension contradict ΛCDM on a Gpc scale", "authors": "Moritz Haslbauer et al.", "year": "2020"},
+        {"id": "2205.11525", "title": "Euclid: Cosmological forecasts from the void size function", "authors": "Euclid Collaboration", "year": "2022"},
+    ],
 }
 
 LORE_TITLES = {
@@ -430,6 +446,7 @@ LORE_TITLES = {
     "electromagnetic-theater-override": ("Electromagnetic Theater Override", ""),
     "cooperative-resonance-torsion": ("Cooperative Resonance Torsion", ""),
     "warp-drive-torsion-propagation": ("Warp Drive: Torsion Bubble Propagation", ""),
+    "kbc-void": ("Is the KBC Void Real?", ""),
 }
 
 def read_md(filepath):
@@ -720,6 +737,7 @@ def build_page_html(slug, en_title, zh_title, md_content, all_slugs, is_index=Fa
         "electromagnetic-theater-override": "Macroscopic contact is electromagnetic repulsion plus Pauli exclusion. The textbook part, and the fictional collision-mesh override built on top of it.",
         "cooperative-resonance-torsion": "Superradiance in NV ensembles and Einstein-Cartan torsion: what is measured, what is theory, and why the mass-repulsion engine stays fiction.",
         "warp-drive-torsion-propagation": "Alcubierre's metric and the positive-energy warp solutions of Bobrick-Martire, Lentz and Rodal — with an honest accounting of the remaining energy gap.",
+        "kbc-void": "Is the KBC Void real? What galaxy surveys actually show, why the Local Hole matters for the Hubble tension, and where the evidence is still disputed.",
     }
     description = SEO_DESCRIPTIONS.get(slug, f"{en_title}: {zh_title} — explore the hard sci-fi physics behind this Shepherd's Wasteland technology.")
 
