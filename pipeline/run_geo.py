@@ -40,8 +40,8 @@ PAGES_DIR = os.path.join(BASE_DIR, "pages")
 LOG_FILE = os.path.expanduser("~/.wasteland_geo_log.jsonl")
 BUILD_SCRIPT = os.path.join(BASE_DIR, "pipeline/build_site.py")
 NOMAD_SCRIPT = os.path.join(BASE_DIR, "pipeline/nomad_gui_agent.py")
-SITEMAP_URL = "https://parkergenesis008-commits.github.io/wasteland-webengine/sitemap.xml"
-SITE_HOST = "parkergenesis008-commits.github.io"
+SITEMAP_URL = "https://sunlose.github.io/wasteland-webengine/sitemap.xml"
+SITE_HOST = "sunlose.github.io"
 SITE_PATH = "/wasteland-webengine"
 # Bing IndexNow key(2026-09-09 生成;key 文件随仓库部署在站内,keyLocation 指向子路径)
 INDEXNOW_KEY = "b816cd07e940228a2cc47203a94c093a"

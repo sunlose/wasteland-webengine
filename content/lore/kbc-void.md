@@ -33,17 +33,3 @@ Until those converge, the honest description is: **a local underdensity is suppo
 In *Shepherd's Wasteland*, the KBC Void is not a curiosity in a survey catalogue; it is the reason the map of the solar neighbourhood is wrong. Navigation systems that assume a smooth background density accumulate positional error the further they reach, and the deeper the story's ships go, the more the correction terms matter.
 
 That is fiction built on a real ambiguity: the same distance errors that make the void hard to measure are what the story turns into a navigational hazard. The novel does not claim the void has been mapped precisely, and it does not claim the Hubble tension has been solved — it uses the uncertainty as terrain.
-
-## Frequently asked questions
-
-**Is the KBC Void empty?**
-No. It contains the Milky Way, the Local Group and much of the Laniakea supercluster. "Void" here means below-average density, not absence of matter.
-
-**Is the KBC Void proven?**
-No. A local underdensity is reported by multiple analyses, but its size, depth and consistency with ΛCDM remain debated. Treat numbers you see quoted — including the 2-billion-light-year diameter — as estimates from specific catalogues, not settled measurements.
-
-**Does the KBC Void explain the Hubble tension?**
-It is one candidate explanation. Void outflow can bias local expansion-rate measurements upward; whether the effect is large enough, and whether such a void is compatible with ΛCDM, is unresolved.
-
-**Where can I read the primary work?**
-Keenan, Barger & Cowie (2013) introduced the structure; later work by Haslbauer, Sahlén and others argues both sides. This page summarises the state of the debate rather than a single paper.

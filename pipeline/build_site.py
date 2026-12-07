@@ -48,8 +48,14 @@ APPLE_BOOKS_URL = "https://books.apple.com/us/book/alien-dimensions-the-shepherd
 APPLE_ARTIST_URL = "https://books.apple.com/us/artist/miancheng-yu/1885090334"
 GOODREADS_AUTHOR_URL = "https://www.goodreads.com/author/show/69489573.Miancheng_Yu"
 GOODREADS_BOOK_URL = "https://www.goodreads.com/book/show/250137600-alien-dimensions"
-AUTHOR_SAMEAS = [APPLE_ARTIST_URL, GOODREADS_AUTHOR_URL]
+AUTHOR_X_URL = "https://x.com/comesomemusic"
+AUTHOR_YOUTUBE_URL = "https://www.youtube.com/@lxdmichael"
+AUTHOR_SAMEAS = [APPLE_ARTIST_URL, GOODREADS_AUTHOR_URL, AUTHOR_X_URL, AUTHOR_YOUTUBE_URL]
 BOOK_SAMEAS = [AMAZON_URL, APPLE_BOOKS_URL, GOODREADS_BOOK_URL]
+# Issue #11: 单页覆盖 —— 标题/首发日/about 指向 Book 节点
+ARTICLE_HEADLINE = {"kbc-void": "Is the KBC Void Real? The Local Underdensity Behind Alien Dimensions (novel)"}
+ARTICLE_DATE_PUBLISHED = {"kbc-void": "2026-12-06"}
+ARTICLE_ABOUT = {"kbc-void": {"@id": f"{SITE_URL}/book.html#book"}}
 # 📖 Everand（Scribd）深链，实测可用（原为搜索页，2026-09-11 升级）
 EVERAND_URL = "https://www.everand.com/book/1012259893/Alien-Dimensions-The-Shepherd-s-Wasteland"
 
@@ -288,8 +294,12 @@ PAGE_FAQ = {
     "kbc-void": [
         ("Is the KBC Void actually proven to exist?",
          "No. A local underdensity is reported by multiple galaxy-count analyses (Keenan, Barger & Cowie 2013), but its size and depth depend on the catalogue and the distance corrections used, and its compatibility with ΛCDM is still argued in the literature."),
+        ("Is the KBC Void empty?",
+         "No. It contains the Milky Way, the Local Group and much of the Laniakea supercluster. \"Void\" here means below-average density, not absence of matter."),
         ("Does the KBC Void explain the Hubble tension?",
          "It is a candidate contribution, not a settled answer. Outflow from a local void can bias nearby expansion-rate measurements upward, but whether the effect is large enough — and whether such a void fits ΛCDM — remains contested."),
+        ("Where can I read the primary work?",
+         "Keenan, Barger & Cowie (2013) introduced the structure; later work by Haslbauer, Sahlén and others argues both sides. This page summarises the debate rather than a single paper."),
     ],
 }
 
@@ -430,6 +440,9 @@ ARXIV_REFS = {
         {"id": "1304.2884", "title": "Evidence for a ~300 Mpc Scale Under-density in the Local Galaxy Distribution", "authors": "Ryan C. Keenan et al.", "year": "2013"},
         {"id": "2009.11292", "title": "The KBC void and Hubble tension contradict ΛCDM on a Gpc scale", "authors": "Moritz Haslbauer et al.", "year": "2020"},
         {"id": "2205.11525", "title": "Euclid: Cosmological forecasts from the void size function", "authors": "Euclid Collaboration", "year": "2022"},
+        {"id": "2602.03928", "title": "The local void model for the Hubble and BAO tensions", "authors": "Banik et al.", "year": "2026"},
+        {"id": "2607.20257", "title": "Can cosmic voids ease the Hubble tension? Local expansion in w0waCDM", "authors": "arXiv 2607.20257", "year": "2026"},
+        {"id": "2606.02712", "title": "Constraints on the gravitational potential from DESI DR2 BAO and its implications for the local void scenario", "authors": "arXiv 2606.02712", "year": "2026"},
     ],
 }
 
@@ -676,13 +689,13 @@ def build_schema_graph(slug, en_title, zh_title, description, date_modified=None
             },
             {
                 "@type": "Article",
-                "headline": f"{en_title}: {zh_title}",
+                "headline": ARTICLE_HEADLINE.get(slug) or f"{en_title}: {zh_title}",
                 "name": f"{en_title} — Hard Sci-Fi Physics Concept",
                 "author": {"@id": f"{SITE_URL}/#author"},
-                "datePublished": "2026-01-15",
+                "datePublished": ARTICLE_DATE_PUBLISHED.get(slug, "2026-01-15"),
                 "dateModified": date_modified or datetime.now().strftime("%Y-%m-%d"),
                 "url": f"{SITE_URL}/pages/{slug}.html",
-                "about": ["Topological physics", en_title, zh_title],
+                "about": ARTICLE_ABOUT.get(slug) or ["Topological physics", en_title, zh_title],
                 "description": description[:300],
                 "isPartOf": {"@id": f"{SITE_URL}/book.html#book"}
             }
@@ -772,6 +785,7 @@ def build_page_html(slug, en_title, zh_title, md_content, all_slugs, is_index=Fa
         "electromagnetic-theater-override": "Why touch is electromagnetic — and why 'phasing through matter' is fiction",
         "cooperative-resonance-torsion": "Superradiance, torsion and the thirty-orders-of-magnitude problem",
         "warp-drive-torsion-propagation": "Warp drive physics: Alcubierre, positive-energy bubbles, and what stays fiction",
+        "kbc-void": "Is the KBC Void Real? The Local Underdensity Behind Alien Dimensions (novel)",
     }
     hook = HOOK_TITLES.get(slug)
     title_text = ("Shepherd's Wasteland — Hard Sci-Fi Physics Encyclopedia" if is_index
@@ -1143,6 +1157,9 @@ def first_body_paragraph(md, limit=200):
     return para
 
 
+CARD_TAGS = {"kbc-void": "Cosmology"}
+
+
 def build_index_page(all_slugs):
     """Homepage — 版式/文案来自 pipeline/templates/index.html，卡片由 lore 生成。"""
     cards = []
@@ -1157,7 +1174,7 @@ def build_index_page(all_slugs):
         <a href="pages/{slug}.html" class="card">
             <h2>{en_title}</h2>{en_line}
             <p>{excerpt}</p>
-            <span class="card-tag">Topological Physics</span>
+            <span class="card-tag">{CARD_TAGS.get(slug, "Topological Physics")}</span>
         </a>''')
     return render_template("index.html", CARDS="\n".join(cards))
 
