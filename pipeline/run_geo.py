@@ -53,7 +53,8 @@ LORES = [
     "arena-tripartite-architecture", "obstructed-atomic-phantom-grid",
     "holographic-kpz-projection", "kpz-reality-rendering",
     "type2-superlattice-radar", "electromagnetic-theater-override",
-    "cooperative-resonance-torsion"
+    "cooperative-resonance-torsion", "warp-drive-torsion-propagation",
+    "kbc-void",
 ]
 
 
