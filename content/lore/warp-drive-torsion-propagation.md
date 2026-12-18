@@ -97,6 +97,3 @@ The warpax integration serves dual purposes:
 ## 6. Conclusion: The Code, Not the Fuel
 
 The thirty-year journey from Alcubierre's negative-energy fantasy to Bobrick and Martire's positive-energy, topologically protected warp bubbles teaches a single lesson: the physical universe operates on geometry, not on exotic substances. The Kagome-Torsion engine—a structured lattice of topological defects with precisely controlled spin-torsion coupling—is the compiler that translates this geometric truth into executable spacetime operations.
-
-> *"The hardest topological cage confines the most violent gravitational fluctuations. The cage itself is the engine."*
-> — *Alien Dimensions: The Shepherd's Wasteland, Ch. 17*

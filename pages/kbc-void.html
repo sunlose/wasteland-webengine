@@ -14,10 +14,13 @@
     <meta property="og:url" content="https://sunlose.github.io/wasteland-webengine/pages/kbc-void.html">
     <meta property="og:site_name" content="Shepherd's Wasteland">
     <meta property="og:locale" content="en_US">
+    <meta property="og:image" content="https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/51/bd/94/51bd9468-a006-ecc7-e881-9d0f559ed182/0004166571.jpg/1200x1200wz.jpg">
+    <meta property="og:image:alt" content="Cover of Alien Dimensions: The Shepherd's Wasteland by Miancheng Yu">
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="Is the KBC Void Real? The Local Underdensity Behind Alien Dimensions (novel)">
     <meta name="twitter:description" content="Is the KBC Void real? What galaxy surveys actually show, why the Local Hole matters for the Hubble tension, and where the evidence is still disputed.">
+    <meta name="twitter:image" content="https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/51/bd/94/51bd9468-a006-ecc7-e881-9d0f559ed182/0004166571.jpg/1200x1200wz.jpg">
     <!-- Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-ERCP39C12Y"></script>
     <script>
@@ -74,9 +77,10 @@
     },
     {
       "@type": "WebSite",
-      "name": "Shepherd's Wasteland — Hard Sci-Fi Physics Encyclopedia",
+      "name": "Alien Dimensions: The Shepherd's Wasteland — Official Site",
+      "alternateName": "Shepherd's Wasteland",
       "url": "https://sunlose.github.io/wasteland-webengine",
-      "description": "Topological metamaterials, Einstein-Cartan torsion fields, Kagome-lattice quantum engineering — the definitive hard sci-fi physics reference by Miancheng Yu.",
+      "description": "Official site of Alien Dimensions: The Shepherd's Wasteland by Miancheng Yu — free opening excerpt, buy links, and a companion hard-SF physics encyclopedia.",
       "author": {
         "@id": "https://sunlose.github.io/wasteland-webengine/#author"
       }
@@ -93,6 +97,10 @@
       "datePublished": "2026-03-13",
       "inLanguage": "en-US",
       "bookFormat": "https://schema.org/EBook",
+      "genre": [
+        "Science Fiction",
+        "Hard science fiction"
+      ],
       "identifier": [
         {
           "@type": "PropertyValue",
@@ -103,6 +111,11 @@
           "@type": "PropertyValue",
           "propertyID": "ASIN",
           "value": "B0GTMLH634"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ISFDB",
+          "value": "1137573"
         }
       ],
       "about": [
@@ -137,7 +150,9 @@
       "sameAs": [
         "https://www.amazon.com/dp/B0GTMLH634/",
         "https://books.apple.com/us/book/alien-dimensions-the-shepherds-wasteland/id6760573514",
-        "https://www.goodreads.com/book/show/250137600-alien-dimensions"
+        "https://www.goodreads.com/book/show/250137600-alien-dimensions",
+        "https://app.thestorygraph.com/books/b0949f84-7af8-4f9e-9e0c-4e923398c07d",
+        "https://www.isfdb.org/cgi-bin/pl.cgi?1137573"
       ]
     },
     {
@@ -150,7 +165,8 @@
         "https://books.apple.com/us/artist/miancheng-yu/1885090334",
         "https://www.goodreads.com/author/show/69489573.Miancheng_Yu",
         "https://x.com/comesomemusic",
-        "https://www.youtube.com/@lxdmichael"
+        "https://www.youtube.com/@lxdmichael",
+        "https://www.isfdb.org/cgi-bin/ea.cgi?427657"
       ],
       "description": "Hard science fiction author and devoted sci-fi fan."
     },
@@ -162,7 +178,7 @@
         "@id": "https://sunlose.github.io/wasteland-webengine/#author"
       },
       "datePublished": "2026-12-06",
-      "dateModified": "2026-12-07",
+      "dateModified": "2026-12-18",
       "url": "https://sunlose.github.io/wasteland-webengine/pages/kbc-void.html",
       "about": {
         "@id": "https://sunlose.github.io/wasteland-webengine/book.html#book"
@@ -179,7 +195,8 @@
         body { background: #0a0a0a; color: #e0e0e0; font-family: 'Georgia', 'Noto Serif SC', serif; line-height: 1.8; }
         .container { max-width: 960px; margin: 0 auto; padding: 20px; }
         header { border-bottom: 1px solid #1a3a1a; padding: 30px 0 20px; margin-bottom: 30px; }
-        header h1 { color: #00FF41; font-size: 1.8em; font-family: 'Courier New', monospace; }
+        header .brand { color: #00FF41; font-size: 1.8em; font-family: 'Courier New', monospace; font-weight: bold; }
+        header .brand a { color: inherit; text-decoration: none; }
         header .subtitle { color: #666; font-size: 0.9em; margin-top: 5px; }
         header .author { color: #888; font-size: 0.85em; margin-top: 3px; }
         .layout { display: flex; gap: 30px; }
@@ -198,6 +215,11 @@
         .main em { color: #aaa; }
         .main pre { background: #111; border: 1px solid #1a3a1a; padding: 12px; overflow-x: auto; font-size: 0.85em; color: #ccc; margin: 12px 0; }
         .main code { font-family: 'Courier New', monospace; }
+        .book-cta-block { background: #0d1a0d; border: 1px solid #1a3a1a; padding: 18px 20px; margin: 30px 0 10px; }
+        .book-cta-block h3 { color: #00FF41; font-size: 1em; margin-bottom: 8px; }
+        .book-cta-block p { color: #aaa; font-size: 0.88em; margin-bottom: 8px; }
+        .book-cta-block ul { list-style: none; display: flex; flex-wrap: wrap; gap: 14px; }
+        .book-cta-block a { color: #00FF41; font-size: 0.85em; }
         .back-home { display: inline-block; margin-top: 30px; color: #666; text-decoration: none; font-size: 0.85em; }
         .back-home:hover { color: #00FF41; }
         .further-reading { margin-top: 40px; padding-top: 20px; border-top: 1px solid #1a3a1a; }
@@ -220,6 +242,13 @@
         .scope .tag.extra { color: #d0b050; border-color: #6a5a20; }
         .scope .tag.fiction { color: #c06a6a; border-color: #6a2a2a; }
         .scope-note { color: #888; font-size: 0.82em; margin: 12px 0 0; border-top: 1px solid #1a3a1a; padding-top: 10px; }
+        .page-definition { background: #0d1a0d; border-left: 3px solid #00FF41; padding: 14px 18px; margin: 0 0 24px; font-size: 0.95em; color: #d8d8d8; }
+        .novel-bridge { background: #0e140e; border: 1px solid #1e3a1e; border-left: 4px solid #b8860b; padding: 16px 20px; margin: 0 0 28px; }
+        .novel-bridge h2 { color: #d8b860; font-size: 0.98em; margin: 0 0 10px; }
+        .novel-bridge p { font-size: 0.9em; color: #c0c0c0; }
+        .bridge-links { margin-top: 8px !important; }
+        .novel-bridge a { color: #00FF41; text-decoration: none; }
+        .novel-bridge a:hover { text-decoration: underline; }
         .faq { margin-top: 40px; padding-top: 20px; border-top: 1px solid #1a3a1a; }
         .faq h2 { color: #00FF41; font-size: 1em; margin-bottom: 14px; }
         .faq-item { margin-bottom: 18px; }
@@ -270,12 +299,29 @@
             });
         })();
     </script>
-    
+    <script>
+document.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a || typeof gtag !== 'function') return;
+    var href = a.getAttribute('href') || '';
+    var store = null;
+    if (/amazon\.[a-z.]+\/.*B0GTMLH634/i.test(href) || /B0GTMLH634/.test(href)) store = 'amazon';
+    else if (/books\.apple\.com\/.*6760573514/.test(href)) store = 'apple';
+    if (!store) return;
+    gtag('event', 'outbound_purchase_click', {
+        store: store,
+        link_url: href,
+        page_path: window.location.pathname,
+        placement: a.getAttribute('data-cta') || a.getAttribute('data-placement') || 'content_link',
+        outbound: true
+    });
+});
+</script>
 </head>
 <body>
     <div class="container">
         <header>
-            <h1>⟁ Shepherd's Wasteland</h1>
+            <div class="brand"><a href="../index.html">⟁ Shepherd's Wasteland</a></div>
             <div class="subtitle">Reality-as-Code — Hard Sci-Fi Physics Encyclopedia</div>
             <div class="author">By Miancheng Yu</div>
         </header>
@@ -311,6 +357,11 @@
         <li><span class="tag fiction">Fiction / story setting</span>The specific navigation-error model and the story's use of the void as terrain are fictional.</li>
     </ul>
     <p class="scope-note">This companion guide connects real research with fictional worldbuilding. Mass nullification and torsion-based warp systems are speculative inventions, not demonstrated engineering.</p><p class="body-link"><a href="../book.html" class="intext">📖 Read this concept in <em>Alien Dimensions: The Shepherd's Wasteland</em></a> — the hard sci-fi novel where this physics becomes story.</p>
+</div>
+<div class="novel-bridge">
+    <h2>How this science drives <em>Alien Dimensions: The Shepherd's Wasteland</em></h2>
+    <p>The novel is named for the void Lin Shen finds in the Qinling Mountains, but its cosmic backdrop is the real KBC Void: a ~300 Mpc underdensity surrounding the Milky Way. The book turns this reported structure into a navigational hazard and a shield for the galaxy, at a cost.</p>
+    <p class="bridge-links"><a href="../book.html">Read the opening excerpt →</a> · <a href="https://www.youtube.com/watch?v=gxg9BJsdnP0" target="_blank" rel="noopener">Hear Chapter 1 free on YouTube →</a> | <a href="warp-drive-torsion-propagation.html">Warp Drive: Torsion Bubble Propagation</a></p>
 </div>
 
 <p>Short answer: <strong>probably, but not settled.</strong> The KBC Void — also called the Local Hole — is a proposed underdense region of the nearby universe roughly 600 megaparsecs (about 2 billion light-years) across, named after Ryan Keenan, Amy Barger and Lennox Cowie, who studied it in 2013. The Milky Way sits somewhere inside it, a few hundred million light-years from its centre. Whether a void that large should exist in the standard cosmological model is still argued in the literature, and the evidence has moved in both directions since the original paper.</p>
@@ -410,6 +461,16 @@
     </div>
     <img src="https://sunlose.github.io/wasteland-webengine/assets/bookcover.webp" alt="Shepherd&apos;s Wasteland — topological metamaterials and Reality-as-Code — the definitive hard sci-fi physics encyclopedia" class="lore-illustration" loading="lazy">
 </div>
+                <section class="book-cta-block">
+                    <h3>Read the book behind this page</h3>
+                    <p><em>Alien Dimensions: The Shepherd's Wasteland</em> — a hard science fiction novelette by Miancheng Yu (16,913 words, 12 chapters).</p>
+                    <ul>
+                        <li><a href="../book.html">Free opening excerpt (book page)</a></li>
+                        <li><a href="https://www.amazon.com/dp/B0GTMLH634" target="_blank" rel="noopener">Amazon Kindle</a></li>
+                        <li><a href="https://books.apple.com/book/id6760573514" target="_blank" rel="noopener">Apple Books</a></li>
+                        <li><a href="https://youtube.com/@lxdmichael" target="_blank" rel="noopener">Free audiobook chapters on YouTube</a></li>
+                    </ul>
+                </section>
                 <a href="../index.html" class="back-home">← Back to Encyclopedia</a>
             </main>
         </div>

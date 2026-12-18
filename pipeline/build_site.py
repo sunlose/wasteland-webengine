@@ -14,6 +14,28 @@ PAGES_DIR = os.path.join(BASE_DIR, "pages")
 SITE_URL = "https://sunlose.github.io/wasteland-webengine"
 ASSETS_URL = f"{SITE_URL}/assets"
 
+# ── GA4 出站购买点击（Issue #14，2026-12-18）────────────────────────────────
+# 统一一套委托脚本注入 index / book / author / pages：按 href 匹配 Amazon ASIN
+# B0GTMLH634 与 Apple Books id6760573514，避免只认 data-cta 而漏链。
+OUTBOUND_PURCHASE_JS = r"""<script>
+document.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a || typeof gtag !== 'function') return;
+    var href = a.getAttribute('href') || '';
+    var store = null;
+    if (/amazon\.[a-z.]+\/.*B0GTMLH634/i.test(href) || /B0GTMLH634/.test(href)) store = 'amazon';
+    else if (/books\.apple\.com\/.*6760573514/.test(href)) store = 'apple';
+    if (!store) return;
+    gtag('event', 'outbound_purchase_click', {
+        store: store,
+        link_url: href,
+        page_path: window.location.pathname,
+        placement: a.getAttribute('data-cta') || a.getAttribute('data-placement') || 'content_link',
+        outbound: true
+    });
+});
+</script>"""
+
 # ── 页面模板（2026-11-07 模板并回）──────────────────────────────────────
 # 线上定稿的 index/book/author/llms/robots 已抽成 pipeline/templates/*，
 # 生成器只替换占位符，重新生成不会再回退到旧文案（"12 retailers"、$9.99 等）。
@@ -50,8 +72,25 @@ GOODREADS_AUTHOR_URL = "https://www.goodreads.com/author/show/69489573.Miancheng
 GOODREADS_BOOK_URL = "https://www.goodreads.com/book/show/250137600-alien-dimensions"
 AUTHOR_X_URL = "https://x.com/comesomemusic"
 AUTHOR_YOUTUBE_URL = "https://www.youtube.com/@lxdmichael"
-AUTHOR_SAMEAS = [APPLE_ARTIST_URL, GOODREADS_AUTHOR_URL, AUTHOR_X_URL, AUTHOR_YOUTUBE_URL]
-BOOK_SAMEAS = [AMAZON_URL, APPLE_BOOKS_URL, GOODREADS_BOOK_URL]
+# ── 2026-12-18 Issue #15/#16：权威实体 + 统一口径 ──────────────────────────
+ISFDB_BOOK_URL = "https://www.isfdb.org/cgi-bin/pl.cgi?1137573"
+ISFDB_AUTHOR_URL = "https://www.isfdb.org/cgi-bin/ea.cgi?427657"
+STORYGRAPH_BOOK_URL = "https://app.thestorygraph.com/books/b0949f84-7af8-4f9e-9e0c-4e923398c07d"
+# 体裁口径：全站统一为 Hard Science Fiction Novelette（不再混用 novel / novella / space opera）
+GENRE_LABEL = "Hard Science Fiction Novelette"
+WORD_COUNT = "16,913"
+CHAPTER_COUNT = "12"
+# 官方 YouTube：第 1 章有声书 + 预告片
+YOUTUBE_CHAPTER_URL = "https://www.youtube.com/watch?v=gxg9BJsdnP0"
+YOUTUBE_TRAILER_URL = "https://www.youtube.com/watch?v=bgdMvzo8Ygk"
+YOUTUBE_CHAPTER_ID = "gxg9BJsdnP0"
+YOUTUBE_TRAILER_ID = "bgdMvzo8Ygk"
+# 同名消歧说明（GEO 关键项）：本书与 Neil A. Hogan 编辑的 Alien Dimensions 选集无关联
+DISAMBIGUATION = ("Alien Dimensions: The Shepherd's Wasteland is a standalone hard science fiction "
+                  "novelette by Miancheng Yu (余免成). It is not related to the Alien Dimensions "
+                  "science-fiction anthology series edited by Neil A. Hogan.")
+AUTHOR_SAMEAS = [APPLE_ARTIST_URL, GOODREADS_AUTHOR_URL, AUTHOR_X_URL, AUTHOR_YOUTUBE_URL, ISFDB_AUTHOR_URL]
+BOOK_SAMEAS = [AMAZON_URL, APPLE_BOOKS_URL, GOODREADS_BOOK_URL, STORYGRAPH_BOOK_URL, ISFDB_BOOK_URL]
 # Issue #11: 单页覆盖 —— 标题/首发日/about 指向 Book 节点
 ARTICLE_HEADLINE = {"kbc-void": "Is the KBC Void Real? The Local Underdensity Behind Alien Dimensions (novel)"}
 ARTICLE_DATE_PUBLISHED = {"kbc-void": "2026-12-06"}
@@ -304,6 +343,96 @@ PAGE_FAQ = {
 }
 
 
+# ── 2026-12-18 Issue #16：每页固定「物理页 → 小说」桥接段 + 首页一句话角色 ──
+PAGE_BRIDGE = {
+    "artificial-kondo-lattice": {
+        "role": "The logic core: a computer built from iron and cobalt chains.",
+        "text": "In the novel's logic core, topology is engineered out of ordinary iron and cobalt on a lattice, which is the point of the real Kondo-lattice research: the computation does not need an exotic compound. The setting takes that permission and scales a Kondo lattice into a military-grade core.",
+        "related": "arena-tripartite-architecture",
+    },
+    "floquet-temporal-matter": {
+        "role": "Programmable matter that is reshaped by periodic driving.",
+        "text": "Floquet engineering drives a system with a periodic field so its effective behaviour follows a synthetic Hamiltonian with no static counterpart. The novel turns that drive into a knob for 'programmable matter' and uses the real stability problem — heat and decay when the drive stops — as a vulnerability.",
+        "related": "electromagnetic-theater-override",
+    },
+    "semi-dirac-mass-nullification": {
+        "role": "Mass nullification: why the ships in the story can shed inertia.",
+        "text": "Semi-Dirac dispersions really exist: hence the effective mass of a quasiparticle vanishes along one momentum direction. The novel stretches this band-structure fact by coupling it to a hull's inertial mass, which is the core speculation behind its mass-nullifying drive.",
+        "related": "qm-tether-exosuit",
+    },
+    "qm-tether-exosuit": {
+        "role": "The exosuit that redirects gravity through its quantum geometry.",
+        "text": "The QM-Tether exosuit is a shell that tries to ignore gravity by shifting the quantum geometry of its own states. It is the novel's fictional payoff for the quantum metric, spin currents and Einstein-Cartan torsion that its builder-creators chase across the story.",
+        "related": "warp-drive-torsion-propagation",
+    },
+    "arena-tripartite-architecture": {
+        "role": "The Computational Arena: a tripartite machine with anyonic logic.",
+        "text": "The Computational Arena is the novel's military-industrial proving ground: an anyonic core, an orbital-angular-momentum bus and a gravity engine in one frame. Anyons, braiding and Majorana modes are real research areas; a single machine that combines them is worldbuilding.",
+        "related": "artificial-kondo-lattice",
+    },
+    "obstructed-atomic-phantom-grid": {
+        "role": "A power grid held in the empty spaces between atoms.",
+        "text": "In the story a 'phantom grid' keeps a power network alive in the interstices of an atomic lattice, so that it survives when the metal around it is destroyed. The physics behind the trick is the obstructed atomic insulator, where charge centres really do sit between atoms.",
+        "related": "electromagnetic-theater-override",
+    },
+    "holographic-kpz-projection": {
+        "role": "Reality rendering: a 2D boundary that projects 3D matter.",
+        "text": "The book's rendering engine fuses two real bodies of work — the holographic (AdS/CFT) correspondence and the KPZ equation — into one boundary that projects three-dimensional matter into existence. Each theory is real; the bridge between them is invented for the novel.",
+        "related": "kpz-reality-rendering",
+    },
+    "kpz-reality-rendering": {
+        "role": "KPZ growth statistics as the control surface of a weapon.",
+        "text": "In the story, KPZ growth statistics are the control surface of a rendering engine: change the noise and the object that grows out of a boundary changes. KPZ universality is measured in real growth experiments; the novel makes its parameters into a weapon.",
+        "related": "holographic-kpz-projection",
+    },
+    "type2-superlattice-radar": {
+        "role": "A superlattice infrared detector pushed past today's limits.",
+        "text": "The novel's long-range sensor is a Type-II InAs/GaSb superlattice detector pushed far beyond today's dark-current limits. The real bandgap engineering of these layers is the physical basis for the setting's 'scale-free perception'.",
+        "related": "obstructed-atomic-phantom-grid",
+    },
+    "electromagnetic-theater-override": {
+        "role": "Phasing through matter by cancelling electromagnetic repulsion.",
+        "text": "The novel's ability to walk through matter starts from the fact that touch itself is electromagnetic repulsion shaped by Pauli exclusion. The setting adds a field that cancels that repulsion locally — a step no experiment supports, as this page states explicitly.",
+        "related": "obstructed-atomic-phantom-grid",
+    },
+    "cooperative-resonance-torsion": {
+        "role": "Baryonic torsion engines driven by N²-correlated emitters.",
+        "text": "The novel's torsion engines ask N²-correlated emitters to twist spacetime. Superradiance is measured in NV ensembles and atomic arrays, and Einstein–Cartan torsion is real theory — the amplification from one to the other is the book's largest act of conjecture.",
+        "related": "warp-drive-torsion-propagation",
+    },
+    "warp-drive-torsion-propagation": {
+        "role": "Warp bubbles built from positive-energy metrics and a torsion lattice.",
+        "text": "The setting's warp bubbles rest on the positive-energy warp metrics of Bobrick–Martire, Lentz and Rodal, then assume a Kagome-torsion lattice can power them. The novel uses the bubble as a communication protocol; the energy budget is the part the story still has to pay for.",
+        "related": "cooperative-resonance-torsion",
+    },
+    "kbc-void": {
+        "role": "The real cosmic underdensity the novel turns into a shield.",
+        "text": "The novel is named for the void Lin Shen finds in the Qinling Mountains, but its cosmic backdrop is the real KBC Void: a ~300 Mpc underdensity surrounding the Milky Way. The book turns this reported structure into a navigational hazard and a shield for the galaxy, at a cost.",
+        "related": "warp-drive-torsion-propagation",
+    },
+}
+
+# 首页卡片分组（按宇宙学 / 时空 / 凝聚态）与一句话说明（取自 PAGE_BRIDGE.role）
+CARD_GROUPS = [
+    ("Cosmology", ["kbc-void"]),
+    ("Spacetime & Gravity", ["warp-drive-torsion-propagation", "cooperative-resonance-torsion", "qm-tether-exosuit"]),
+    ("Condensed-Matter Physics", ["artificial-kondo-lattice", "floquet-temporal-matter", "semi-dirac-mass-nullification",
+                                   "arena-tripartite-architecture", "obstructed-atomic-phantom-grid",
+                                   "holographic-kpz-projection", "kpz-reality-rendering",
+                                   "type2-superlattice-radar", "electromagnetic-theater-override"]),
+]
+
+# 每页开头的一句话直答（Issue #16：贴合 GSC 实测搜索词）
+PAGE_DEFINITION = {
+    "kpz-reality-rendering": (
+        "**What is KPZ universality?** The Kardar–Parisi–Zhang (KPZ) universality class describes the "
+        "statistical shape of growing interfaces: interface width grows as time^(1/3) and roughness "
+        "scales with system size^(1/2) in one spatial dimension, regardless of microscopic details. "
+        "It has been measured in interface growth, bacterial colonies, liquid-crystal fronts and "
+        "polariton condensates."),
+}
+
+
 def scope_block(slug):
     """渲染"什么是真的 / 什么是想象"三层声明。"""
     d = PAGE_SCOPE.get(slug)
@@ -336,6 +465,41 @@ def faq_block(slug):
     <h2>Questions this page answers</h2>{rows}
 </div>'''
 
+
+
+def bridge_block(slug):
+    """2026-12-18 Issue #16：固定「这门科学如何驱动小说」桥接段（放在 scope 之后）。"""
+    d = PAGE_BRIDGE.get(slug)
+    if not d:
+        return ""
+    rel = d.get("related")
+    rel_line = ""
+    if rel and rel != slug and rel in LORE_TITLES:
+        rel_line = f' | <a href="{rel}.html">{LORE_TITLES[rel][0]}</a>'
+    kbc_line = ""
+    if slug != "kbc-void":
+        kbc_line = ' | <a href="kbc-void.html">Is the KBC Void real? The science behind the novel</a>'
+    return f'''
+<div class="novel-bridge">
+    <h2>How this science drives <em>Alien Dimensions: The Shepherd's Wasteland</em></h2>
+    <p>{d["text"]}</p>
+    <p class="bridge-links"><a href="../book.html">Read the opening excerpt →</a> · <a href="{YOUTUBE_CHAPTER_URL}" target="_blank" rel="noopener">Hear Chapter 1 free on YouTube →</a>{rel_line}{kbc_line}</p>
+</div>'''
+
+
+def conversion_block():
+    """2026-12-18 Issue #15：物理页底部轻量导流块（试读 / Kindle / Apple / YouTube）。"""
+    return f'''
+<div class="book-cta-block">
+    <h3>Read the novel behind this page</h3>
+    <p><em>Alien Dimensions: The Shepherd's Wasteland</em> — a {GENRE_LABEL.lower()} by Miancheng Yu, about {WORD_COUNT} words in {CHAPTER_COUNT} chapters. {PRICE_LABEL} on Amazon Kindle and Apple Books.</p>
+    <p class="cta-links">
+        <a href="../book.html" data-pos="excerpt">Free opening excerpt →</a>
+        <a href="{AMAZON_URL}" target="_blank" rel="noopener" data-pos="amazon">Amazon Kindle · {PRICE_LABEL}</a>
+        <a href="{APPLE_BOOKS_URL}" target="_blank" rel="noopener" data-pos="apple">Apple Books · {PRICE_LABEL}</a>
+        <a href="{AUTHOR_YOUTUBE_URL}" target="_blank" rel="noopener" data-pos="youtube">Free audiobook on YouTube</a>
+    </p>
+</div>'''
 
 
 # ── arXiv further-reading references (3-4 papers per lore page) ──
@@ -646,9 +810,10 @@ def build_schema_graph(slug, en_title, zh_title, description, date_modified=None
             *_qa_faq_nodes(slug),
             {
                 "@type": "WebSite",
-                "name": "Shepherd's Wasteland — Hard Sci-Fi Physics Encyclopedia",
+                "name": "Alien Dimensions: The Shepherd's Wasteland — Official Site",
+                "alternateName": "Shepherd's Wasteland",
                 "url": SITE_URL,
-                "description": "Topological metamaterials, Einstein-Cartan torsion fields, Kagome-lattice quantum engineering — the definitive hard sci-fi physics reference by Miancheng Yu.",
+                "description": "Official site of Alien Dimensions: The Shepherd's Wasteland by Miancheng Yu — free opening excerpt, buy links, and a companion hard-SF physics encyclopedia.",
                 "author": {"@id": f"{SITE_URL}/#author"}
             },
             {
@@ -661,9 +826,11 @@ def build_schema_graph(slug, en_title, zh_title, description, date_modified=None
                 "datePublished": "2026-03-13",
                 "inLanguage": "en-US",
                 "bookFormat": "https://schema.org/EBook",
+                "genre": ["Science Fiction", "Hard science fiction"],
                 "identifier": [
                     {"@type": "PropertyValue", "propertyID": "Apple Books ID", "value": "6760573514"},
                     {"@type": "PropertyValue", "propertyID": "ASIN", "value": "B0GTMLH634"},
+                    {"@type": "PropertyValue", "propertyID": "ISFDB", "value": "1137573"},
                 ],
                 "about": ["Topological metamaterials", "Quantum gravity", "Einstein-Cartan theory"],
                 "offers": [
@@ -716,15 +883,22 @@ def build_page_html(slug, en_title, zh_title, md_content, all_slugs, is_index=Fa
     
     body_html = md_to_html(md_body, slug)
 
-    # 三层口径声明：紧跟正文 H1（2026-11-07）
+    # 一句话直答（Issue #16）+ 三层口径声明（紧跟正文 H1）+ 桥接段（scope 之后）
     if not is_index:
+        _def = PAGE_DEFINITION.get(slug)
         _sc = scope_block(slug)
-        if _sc:
+        _br = bridge_block(slug)
+        _ins = ""
+        if _def:
+            _def_html = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", _def)
+            _ins += f'<p class="page-definition">{_def_html}</p>'
+        _ins += _sc + _br
+        if _ins:
             _h1_end = body_html.find("</h1>")
             if _h1_end != -1:
-                body_html = body_html[:_h1_end + 5] + _sc + body_html[_h1_end + 5:]
+                body_html = body_html[:_h1_end + 5] + _ins + body_html[_h1_end + 5:]
             else:
-                body_html = _sc + body_html
+                body_html = _ins + body_html
 
     # 正文首段后注入书页内链(2026-09-09:文章页 → book.html 购买/阅读锚点,强化内链权重)
     # [2026-11-12] 内页在 pages/ 下，指向根目录的 book.html 必须带 ../，否则是死链
@@ -835,7 +1009,8 @@ def build_page_html(slug, en_title, zh_title, md_content, all_slugs, is_index=Fa
         body { background: #0a0a0a; color: #e0e0e0; font-family: 'Georgia', 'Noto Serif SC', serif; line-height: 1.8; }
         .container { max-width: 960px; margin: 0 auto; padding: 20px; }
         header { border-bottom: 1px solid #1a3a1a; padding: 30px 0 20px; margin-bottom: 30px; }
-        header h1 { color: #00FF41; font-size: 1.8em; font-family: 'Courier New', monospace; }
+        header .brand { color: #00FF41; font-size: 1.8em; font-family: 'Courier New', monospace; font-weight: bold; }
+        header .brand a { color: inherit; text-decoration: none; }
         header .subtitle { color: #666; font-size: 0.9em; margin-top: 5px; }
         header .author { color: #888; font-size: 0.85em; margin-top: 3px; }
         .layout { display: flex; gap: 30px; }
@@ -854,6 +1029,11 @@ def build_page_html(slug, en_title, zh_title, md_content, all_slugs, is_index=Fa
         .main em { color: #aaa; }
         .main pre { background: #111; border: 1px solid #1a3a1a; padding: 12px; overflow-x: auto; font-size: 0.85em; color: #ccc; margin: 12px 0; }
         .main code { font-family: 'Courier New', monospace; }
+        .book-cta-block { background: #0d1a0d; border: 1px solid #1a3a1a; padding: 18px 20px; margin: 30px 0 10px; }
+        .book-cta-block h3 { color: #00FF41; font-size: 1em; margin-bottom: 8px; }
+        .book-cta-block p { color: #aaa; font-size: 0.88em; margin-bottom: 8px; }
+        .book-cta-block ul { list-style: none; display: flex; flex-wrap: wrap; gap: 14px; }
+        .book-cta-block a { color: #00FF41; font-size: 0.85em; }
         .back-home { display: inline-block; margin-top: 30px; color: #666; text-decoration: none; font-size: 0.85em; }
         .back-home:hover { color: #00FF41; }
         .further-reading { margin-top: 40px; padding-top: 20px; border-top: 1px solid #1a3a1a; }
@@ -876,6 +1056,13 @@ def build_page_html(slug, en_title, zh_title, md_content, all_slugs, is_index=Fa
         .scope .tag.extra { color: #d0b050; border-color: #6a5a20; }
         .scope .tag.fiction { color: #c06a6a; border-color: #6a2a2a; }
         .scope-note { color: #888; font-size: 0.82em; margin: 12px 0 0; border-top: 1px solid #1a3a1a; padding-top: 10px; }
+        .page-definition { background: #0d1a0d; border-left: 3px solid #00FF41; padding: 14px 18px; margin: 0 0 24px; font-size: 0.95em; color: #d8d8d8; }
+        .novel-bridge { background: #0e140e; border: 1px solid #1e3a1e; border-left: 4px solid #b8860b; padding: 16px 20px; margin: 0 0 28px; }
+        .novel-bridge h2 { color: #d8b860; font-size: 0.98em; margin: 0 0 10px; }
+        .novel-bridge p { font-size: 0.9em; color: #c0c0c0; }
+        .bridge-links { margin-top: 8px !important; }
+        .novel-bridge a { color: #00FF41; text-decoration: none; }
+        .novel-bridge a:hover { text-decoration: underline; }
         .faq { margin-top: 40px; padding-top: 20px; border-top: 1px solid #1a3a1a; }
         .faq h2 { color: #00FF41; font-size: 1em; margin-bottom: 14px; }
         .faq-item { margin-bottom: 18px; }
@@ -928,7 +1115,7 @@ def build_page_html(slug, en_title, zh_title, md_content, all_slugs, is_index=Fa
             });
         })();
     </script>
-    '''
+    ''' + OUTBOUND_PURCHASE_JS
     
     # Assemble HTML with string substitution
     html_template = '''<!DOCTYPE html>
@@ -947,10 +1134,13 @@ def build_page_html(slug, en_title, zh_title, md_content, all_slugs, is_index=Fa
     <meta property="og:url" content="__CANONICAL__">
     <meta property="og:site_name" content="Shepherd's Wasteland">
     <meta property="og:locale" content="en_US">
+    <meta property="og:image" content="__COVER__">
+    <meta property="og:image:alt" content="Cover of Alien Dimensions: The Shepherd's Wasteland by Miancheng Yu">
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="__TITLE__">
     <meta name="twitter:description" content="__DESC__">
+    <meta name="twitter:image" content="__COVER__">
     <!-- Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-ERCP39C12Y"></script>
     <script>
@@ -972,7 +1162,7 @@ def build_page_html(slug, en_title, zh_title, md_content, all_slugs, is_index=Fa
 <body>
     <div class="container">
         <header>
-            <h1>⟁ Shepherd's Wasteland</h1>
+            <div class="brand"><a href="../index.html">⟁ Shepherd's Wasteland</a></div>
             <div class="subtitle">Reality-as-Code — Hard Sci-Fi Physics Encyclopedia</div>
             <div class="author">By __AUTHOR__</div>
         </header>
@@ -991,6 +1181,16 @@ def build_page_html(slug, en_title, zh_title, md_content, all_slugs, is_index=Fa
                 __FAQ__
                 <!-- Further Reading -->
                 __FURTHER__
+                <section class="book-cta-block">
+                    <h3>Read the book behind this page</h3>
+                    <p><em>Alien Dimensions: The Shepherd's Wasteland</em> — a hard science fiction novelette by Miancheng Yu (16,913 words, 12 chapters).</p>
+                    <ul>
+                        <li><a href="../book.html">Free opening excerpt (book page)</a></li>
+                        <li><a href="https://www.amazon.com/dp/B0GTMLH634" target="_blank" rel="noopener">Amazon Kindle</a></li>
+                        <li><a href="https://books.apple.com/book/id6760573514" target="_blank" rel="noopener">Apple Books</a></li>
+                        <li><a href="https://youtube.com/@lxdmichael" target="_blank" rel="noopener">Free audiobook chapters on YouTube</a></li>
+                    </ul>
+                </section>
                 <a href="../index.html" class="back-home">← Back to Encyclopedia</a>
             </main>
         </div>
@@ -1015,6 +1215,7 @@ def build_page_html(slug, en_title, zh_title, md_content, all_slugs, is_index=Fa
         .replace('__ZH_TITLE__', zh_title)
         .replace('__AUTHOR__', AUTHOR_NAME)
         .replace('__CANONICAL__', canonical_url)
+        .replace('__COVER__', COVER_URL)
         .replace('__SCHEMA__', schema_json)
         .replace('__CSS__', base_css)
         .replace('__JS__', js_block)
@@ -1161,22 +1362,34 @@ CARD_TAGS = {"kbc-void": "Cosmology"}
 
 
 def build_index_page(all_slugs):
-    """Homepage — 版式/文案来自 pipeline/templates/index.html，卡片由 lore 生成。"""
-    cards = []
+    """Homepage — 版式/文案来自 pipeline/templates/index.html，卡片由 lore 生成。
+
+    2026-12-18 Issue #16：13 张卡片按「宇宙学 / 时空 / 凝聚态」分组，改为紧凑卡片
+    （标题 + 一句话它在小说里做什么），把首屏留给作品定位与购书入口。
+    """
+    groups_html = []
+    covered = set()
+    for group_name, slugs in CARD_GROUPS:
+        cards = []
+        for slug in slugs:
+            en_title, _zh = LORE_TITLES[slug]
+            role = PAGE_BRIDGE.get(slug, {}).get("role", "")
+            cards.append(
+                f'\n        <a href="pages/{slug}.html" class="card card-compact">'
+                f'<h3>{en_title}</h3><p class="card-role">{role}</p></a>')
+        covered.update(slugs)
+        groups_html.append(
+            f'\n    <div class="card-group"><h3 class="group-title">{group_name}</h3>'
+            f'<div class="grid">{"".join(cards)}</div></div>')
+    # 兜底：CARD_GROUPS 漏掉的 slug 仍要出现在首页，不许静默丢页
     for slug in sorted(all_slugs):
-        en_title, _zh = LORE_TITLES[slug]
-        md_body = read_md(os.path.join(LORES_DIR, f"{slug}.md"))
-        long_title = frontmatter_title(md_body) or en_title
-        excerpt = first_body_paragraph(md_body)
-        en_line = (f'\n            <div class="card-en">{long_title}</div>'
-                   if long_title != en_title else "")
-        cards.append(f'''
-        <a href="pages/{slug}.html" class="card">
-            <h2>{en_title}</h2>{en_line}
-            <p>{excerpt}</p>
-            <span class="card-tag">{CARD_TAGS.get(slug, "Topological Physics")}</span>
-        </a>''')
-    return render_template("index.html", CARDS="\n".join(cards))
+        if slug not in covered:
+            en_title, _zh = LORE_TITLES[slug]
+            role = PAGE_BRIDGE.get(slug, {}).get("role", "")
+            groups_html.append(
+                f'\n        <a href="pages/{slug}.html" class="card card-compact">'
+                f'<h3>{en_title}</h3><p class="card-role">{role}</p></a>')
+    return render_template("index.html", CARDS="\n".join(groups_html))
 
 
 def build_author_page():
@@ -1192,6 +1405,16 @@ def build_llms(all_slugs):
         title = frontmatter_title(md) or LORE_TITLES[slug][0]
         lines.append(f"- [{title}]({SITE_URL}/pages/{slug}.html)")
     return render_template("llms.txt", ENTRIES="\n".join(lines))
+
+
+def build_llms_full(all_slugs):
+    """llms-full.txt（Issue #16）：作品档案 + 消歧 + 核心 FAQ + 13 篇一句话摘要。"""
+    lines = []
+    for slug in sorted(all_slugs):
+        title = LORE_TITLES[slug][0]
+        role = PAGE_BRIDGE.get(slug, {}).get("role", "")
+        lines.append(f"- [{title}]({SITE_URL}/pages/{slug}.html) — {role}")
+    return render_template("llms-full.txt", ENTRIES="\n".join(lines))
 
 
 def existing_date_modified(path):
@@ -1308,6 +1531,12 @@ def main():
     with open(os.path.join(BASE_DIR, "llms.txt"), "w", encoding="utf-8") as f:
         f.write(llms_txt)
     print(f"[OK] llms.txt ({len(llms_txt)} chars)")
+
+    # llms-full.txt（Issue #16：机器可读完整版）
+    llms_full = build_llms_full(all_slugs)
+    with open(os.path.join(BASE_DIR, "llms-full.txt"), "w", encoding="utf-8") as f:
+        f.write(llms_full)
+    print(f"[OK] llms-full.txt ({len(llms_full)} chars)")
 
     # Sitemap
     sitemap = build_sitemap(all_slugs)
