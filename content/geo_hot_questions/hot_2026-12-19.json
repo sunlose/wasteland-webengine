@@ -1,0 +1,150 @@
+{
+ "date": "2026-12-19",
+ "generated": "2026-12-19T02:04:07",
+ "site": "https://parkergenesis008-commits.github.io/wasteland-webengine/",
+ "source_raw": "content/geo_hot_questions/raw_2026-12-19.json",
+ "sources_health": {
+  "stackexchange": 48,
+  "reddit_rss": 0,
+  "hackernews": 11,
+  "dedup": 44,
+  "question_form": 34,
+  "errors": [
+   "reddit/r/physics: HTTPError HTTP Error 404: Not Found",
+   "reddit/r/AskPhysics: HTTPError HTTP Error 429: Too Many Requests",
+   "reddit/r/artificial: HTTPError HTTP Error 429: Too Many Requests",
+   "reddit/r/singularity: HTTPError HTTP Error 404: Not Found"
+  ],
+  "note": "Reddit 4 个板块全部失败 (2 个 404, 2 个 429) → 该源今日不可用; 距离上次成功运行 2026-11-06 已间隔 43 天, 期间无 hot_/qa_ 产出"
+ },
+ "x_tiktok": {
+  "x": "2 次 web_search: 1 条可核实议题 (Shane Ross 2026-12-12 双星 cycler 帖, 经 PJ Media 2026-12-15 专栏引用并给出 arXiv 号, 论文 abs 页 2026-12-19 直连 200 核到标题与摘要); 互动数拿不到 → 采信议题不采信数值",
+  "tiktok": "2 次 web_search 命中 1 条带日期的视频 (2026-12-03, @user3999972428627, 激光指月球), 无当日视频, 互动数拿不到; 未编造",
+  "verified": "partial"
+ },
+ "heat_verification": "12 条中 10 条为本次 api.stackexchange.com 2.3 逐条实测 (score/answer_count/view_count/closed_reason, 落盘 se_recheck_2026-12-19.json, 3 次调用 quota 267/267/265); 1 条 HN 取本次 raw points/comments 并直连 mpic.de 200 核到新闻正文日期 2026-12-16; 1 条 X 取第三方专栏转述与 arXiv abs 页, 互动数拿不到。12 条全部 open, 无编造数值。",
+ "dedup_note": "账本 hot_*.json 368 键 + qa_*.json 99 键, 今日 12 条零重叠, 今日 44 条候选全部为新面孔 (上次运行 2026-11-06); 原始 raw URL 中 worldbuilding 链接被截断, source_url 已改用 SE API 返回的规范 link。",
+ "backlog_note": "未入选但可用的新题: 277295 Methods for Quickly Traversing an Orbital Ring (4 分 3 答 277 浏览), 276196 行星环轴倾斜 (7 分 4 答 1216 浏览), 277288 双行星气候 (7 分 3 答), 277223 潮汐锁定行星风带 (6 分 2 答), 879140 米饭 12 分钟 (6 分 2 答 762 浏览), 277301 零下结果植物 (3 分 1 答), 277250 板块构造 (7 分 1 答); 负分题 70823 超能胶补飞船壳 (-4), 880359 调和广义相对论与量子力学 (-5) 已剔除; 277293 狼咬伤后果 (10 分 5 答) 与 277303 吸血鬼咬伤慢性病 (6 分 4 答) 与站点主题无关已剔除",
+ "entries": [
+  {
+   "question": "Can a paper plane survive atmospheric reentry from orbit, e.g. the ISS?",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/880303/can-a-paper-plane-survive-atmospheric-reentry-from-orbit-e-g-the-iss",
+   "heat": "20 points, 3 answers, 1942 views, open (SE API recheck 2026-12-19; asked 2026-12-15; site=physics)",
+   "why": "当日 physics 最高分, 1942 浏览也是全池第一。把日常物件放进轨道再入的极限环境, 阻力加热, 热容, 烧蚀, 等离子鞘黑障可逐条拆开算。",
+   "map_to": "electromagnetic-theater-override",
+   "answer_angle": "真实层: 再入靠弓形激波压缩并加热前方气体, 驻点热流工程估算近似随速度三次方增长; 轨道速度下每公斤约 30 MJ 动能必须由极薄物体自己承受或辐射掉, 纸面密度没有热容也没有烧蚀余量。电离鞘层挡住无线电, 这是返回舱黑障的直接原因。设定层: 把等离子鞘当作可调场层 (override) 写成虚构机制, 标 fiction。",
+   "use": "qa 注入主条 -> electromagnetic-theater-override, 内链 type2-superlattice-radar"
+  },
+  {
+   "question": "Can we throw the Ising model on a sphere?",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/879160/can-we-throw-the-ising-model-on-a-sphere",
+   "heat": "17 points, 4 answers, 1003 views, open (SE API recheck 2026-12-19; asked 2026-12-07; site=physics)",
+   "why": "17 分 4 答, 曲面上的自旋模型是否还相变, 牵出曲率, 拓扑与有限尺寸效应; 与格点几何决定低能行为的设定同构。",
+   "map_to": "artificial-kondo-lattice",
+   "answer_angle": "真实层: Ising 自旋是离散变量, 连续球面上没有平移周期格点, 只能取多面体近似或逐点局域坐标; 半径有限时关联长度被容器尺寸截断, 相变在有限球上表现为圆滑过渡, 只有在半径趋于无穷的极限才有尖锐奇点。设定层: Kondo 点阵的几何排布是虚构材料设计, 标 fiction。",
+   "use": "不注入, 留作 artificial-kondo-lattice 页后续备选与推文素材"
+  },
+  {
+   "question": "Why does heavy water have a smaller refractive index than light water?",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/880306/why-does-heavy-water-have-a-smaller-refractive-index-than-light-water",
+   "heat": "13 points, 2 answers, 986 views, open (SE API recheck 2026-12-19; asked 2026-12-15; site=physics)",
+   "why": "13 分, 同位素互换只改核质量, 光学响应却真的变了; 考的是分子极化率与振动零点能, 适合做质量工程边界的科普锚点。",
+   "map_to": "semi-dirac-mass-nullification",
+   "answer_angle": "真实层: 折射率来自电子云对电场的响应, 氘核质量不直接改变电子结构; 重水与轻水的摩尔体积几乎相同, 差别主导项是更重核压低分子振动零点振幅, 使振动对极化率的贡献略降, 量级在千分之几。设定层: semi-Dirac 带里把有效质量调到零是虚构材料, 真实物理里能被工程改的是准粒子有效质量, 不是电子静止质量。",
+   "use": "不注入, 适合科普短文与推文, 内链 artificial-kondo-lattice"
+  },
+  {
+   "question": "What would happen to a potato if it was in outer space?",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/880282/what-would-happen-to-a-potato-if-it-was-in-outer-space",
+   "heat": "12 points, 2 answers, 1522 views, open (SE API recheck 2026-12-19; asked 2026-12-15; site=physics)",
+   "why": "12 分 1522 浏览, 日常物件进真空, 一条设定把失压, 升华, 辐射换热写清, 读者门槛低。",
+   "map_to": "book",
+   "answer_angle": "真实层: 失压使自由水迅速沸腾并带走汽化潜热, 表面先冻结成壳再缓慢升华; 真空没有对流, 温度由日照与辐射决定; 生物组织不会自爆, 宇宙线是长期慢损伤。设定层: 书的硬科幻生命维持与食物储存按同一套账本写, 标 fiction。",
+   "use": "引流长答, 指向 book.html, 不注入 lore 页"
+  },
+  {
+   "question": "How does the oscillatory amplitude of water in a cup vary with the depth of the cup?",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/879182/how-does-the-oscillatory-amplitude-of-water-in-a-cup-vary-with-the-depth-of-the",
+   "heat": "10 points, 2 answers, 483 views, open (SE API recheck 2026-12-19; asked 2026-12-09; site=physics)",
+   "why": "10 分, 酒杯晃动是经典受迫表面波模态, 深度决定本征频率与共振响应, 天然接周期驱动与 Floquet 画面。",
+   "map_to": "floquet-temporal-matter",
+   "answer_angle": "真实层: 液面晃动是重力表面波模态, 本征频率由深度, 容器宽度与重力加速度决定; 外部驱动频率落在某阶模态附近时响应被放大, 稳态振幅同时取决于阻尼与驱动历史, 这就是受迫周期驱动系统的典型行为。设定层: Floquet 时间晶体式材料靠周期驱动维持非平衡物态, 属虚构材料设定, 标 fiction。",
+   "use": "不注入, floquet-temporal-matter 页 11-03 刚注入过, 留作下一轮首选"
+  },
+  {
+   "question": "Can the deployable liquid radiator system measuring 160 square meters in a Starmind satellite properly cool down a Kyber Galaxy?",
+   "source": "Space Exploration StackExchange",
+   "source_url": "https://space.stackexchange.com/questions/70821/can-the-deployable-liquid-radiator-system-measuring-160-square-meters-in-a-starm",
+   "heat": "10 points, 1 answers, 1124 views, open (SE API recheck 2026-12-19; asked 2026-12-07; site=space)",
+   "why": "10 分 1124 浏览, 设定党自带 160 平方米面积参数, 可直接用斯特藩-玻尔兹曼反算散热上限, 是 11-06 太空散热议题的量化续集。",
+   "map_to": "qm-tether-exosuit",
+   "answer_angle": "真实层: 真空只走辐射, P = emissivity * sigma * A * T^4, 面积与冷端温度共同决定上限; 真正卡人的是冷端温度, 泵功与废热品质, 温度降一半面积要乘十六。设定层: 封闭装甲与卫星共用同一散热账本, 规格写成虚构设计表, 标 fiction。",
+   "use": "不注入, 可做散热量化长图, 内链 cooperative-resonance-torsion"
+  },
+  {
+   "question": "What if a planet took turns orbiting two suns?",
+   "source": "X (@RossDynamicsLab)",
+   "source_url": "https://x.com/RossDynamicsLab/status/2131756205827932374",
+   "heat": "X post by Shane Ross (@RossDynamicsLab) dated 2026-12-12 per PJ Media science column 2026-12-15; engagement counts not available. Companion paper arXiv:2606.29189 v3 (submitted 2026-06-28, revised 2026-11-03), title and abstract verified on arxiv.org 2026-12-19.",
+   "why": "真实三体力学新结果加可视化双星天空, 与 arena-tripartite-architecture 的三体近似与稳定性同构; 今日唯一 X 侧可核实议题。",
+   "map_to": "arena-tripartite-architecture",
+   "answer_angle": "真实层: 圆型限制性三体问题里确实存在稳定周期 cycler 族, 论文用 L1 李雅普诺夫轨道的稳定与不稳定流形管交集构造对称轨道, 覆盖太阳-木星质量比到等质量比; 稳定分成平面内与平面外两支, 只经孤立参数共振失稳。帖子把其中一族画在以 Gaia DR4 双星 HD 18195 为背景的假设类地行星上, 说明绕一颗星三圈绕另一颗四圈每 203 天重复; 行星是演示不是观测。设定层: 三分架构把三子系统当一个稳定问题设计, 稳定性裕度写虚构规格。",
+   "use": "qa 注入主条 -> arena-tripartite-architecture, 内链 floquet-temporal-matter"
+  },
+  {
+   "question": "Superconductivity in high-pressure hydrides confirmed near the ice point",
+   "source": "Hacker News (link to Max Planck Institute for Chemistry press release)",
+   "source_url": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides",
+   "heat": "145 points, 104 comments on HN (raw crawl 2026-12-19; HN item posted 2026-12-16). Press release dated 2026-12-16, body fetched 2026-12-19.",
+   "why": "今日 HN 最高分且评论过百; 同日另有两条超导新闻 (6 分与 5 分) 构成话题簇。内容是可复现性争议的收敛, 适合硬科幻固态材料题。",
+   "map_to": "cooperative-resonance-torsion",
+   "answer_angle": "真实层: 富氢化合物靠电子-声子耦合配对, 常压下不稳定, 实验只能在金刚石对顶砧里做; MPIC 2026-12-16 新闻稿称用计算机控制的微加工制样在镧-钪氢化物中重复观察到约 270 K 的超导转变, 此前同类实验复现性有争议。设定层: cooperative resonance 把共振配对写成虚构固态机制, 标 fiction。",
+   "use": "热点选题, 长图与推文; 非提问形态, 不注入"
+  },
+  {
+   "question": "Help developing a navigational tool for a disc world",
+   "source": "Worldbuilding StackExchange",
+   "source_url": "https://worldbuilding.stackexchange.com/questions/276205/help-developing-a-navigational-tool-for-a-disc-world",
+   "heat": "7 points, 9 answers, 1031 views, open (SE API recheck 2026-12-19; asked 2026-12-09; site=worldbuilding)",
+   "why": "9 答 1031 浏览, 讨论量高; 把几何投影与导航工具绑定, 与全息投影/渲染页的画面设定同构。",
+   "map_to": "holographic-kpz-projection",
+   "answer_angle": "真实层: 在非球面世界做导航, 等价于在非球面上定义测地线与等距坐标, 任何平面地图都要付投影畸变代价; 仪器只能测局地量再积分成全局坐标, 误差随路径曲率累积。设定层: holographic KPZ 投影作为渲染与导航的虚构层级, 标 fiction。",
+   "use": "不注入, 留作 holographic-kpz-projection 页备选"
+  },
+  {
+   "question": "In a world where belief can become reality, why do airships crash?",
+   "source": "Worldbuilding StackExchange",
+   "source_url": "https://worldbuilding.stackexchange.com/questions/277277/in-a-world-where-belief-can-become-reality-why-do-airships-crash",
+   "heat": "7 points, 9 answers, 1217 views, open (SE API recheck 2026-12-19; asked 2026-12-15; site=worldbuilding)",
+   "why": "9 答 1217 浏览, 设定自带规则漏洞的反问, 适合讨论渲染层级与一致性约束。",
+   "map_to": "kpz-reality-rendering",
+   "answer_angle": "真实层: 这类设定在逻辑上要求一个全局一致的物理规则映射, 否则局部例外会让系统测度崩塌; 现实里的类比是模型误差与共识边界, 但没有可信的客观统计可引, 只能讲结构。设定层: 页面里的现实渲染机制是虚构引擎, 规则优先级写成设定文档, 标 fiction。",
+   "use": "不注入, 适合 kpz-reality-rendering 页与书页互动话题"
+  },
+  {
+   "question": "What if everyone pointed a laser at the moon?",
+   "source": "TikTok (@user3999972428627)",
+   "source_url": "https://tiktok.com/@user3999972428627/video/7715069508611771670",
+   "heat": "TikTok video dated 2026-12-03 per search result snippet; view and like counts not available (page not opened). Not a same-day post.",
+   "why": "集体激光指向月球是 xkcd 式经典题, 与稀疏孔径阵列与相位叠加的画面同构; 今日社交侧仅此一条有日期的条目。",
+   "map_to": "type2-superlattice-radar",
+   "answer_angle": "真实层: 每个手电或激光笔的辉度有上限, 非相干功率只是相加, 相位不锁定就没有指向性增益; 真正能放大到远场亮度的只有相干合成孔径, 而大气闪烁与指向误差破坏相干。设定层: Type-II 超晶格雷达阵列是虚构接收/发射结构, 标 fiction。",
+   "use": "社交侧辅料, 不注入; 本题非当日帖且互动数拿不到, 已标注"
+  },
+  {
+   "question": "What is a Schwarzschild observer?",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/880335/what-is-a-schwarzschild-observer",
+   "heat": "4 points, 2 answers, 416 views, open (SE API recheck 2026-12-19; asked 2026-12-17; site=physics)",
+   "why": "4 分 416 浏览, 概念题, 牵出坐标观察者与静态观察者的区别, 适合做全息与弯曲时空的科普入口。",
+   "map_to": "holographic-kpz-projection",
+   "answer_angle": "真实层: 静态观察者在引力场中悬停, 四加速度不为零; 自由落体观察者沿测地线, 局地感受不到引力; 史瓦西坐标在视界处发散是坐标效应, 物理观察者在有限固有时内穿越视界。设定层: holographic KPZ 投影把边界信息映射成体时空, 是虚构层级, 标 fiction。",
+   "use": "不注入, 留作 holographic-kpz-projection 页科普备选"
+  }
+ ]
+}

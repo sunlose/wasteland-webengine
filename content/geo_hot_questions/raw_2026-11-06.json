@@ -1,0 +1,539 @@
+{
+  "_ts": "2026-11-06T01:58:35.847520",
+  "_date": "2026-11-06",
+  "counts": {
+    "stackexchange": 58,
+    "reddit_rss": 0,
+    "hackernews": 8,
+    "questions": 44,
+    "total": 52
+  },
+  "errors": [
+    "reddit/r/collapse: URLError <urlopen error timed out>",
+    "reddit/r/selfpublish: URLError <urlopen error timed out>",
+    "reddit/r/printSF: URLError <urlopen error timed out>",
+    "reddit/r/scifi: URLError <urlopen error timed out>"
+  ],
+  "candidates": [
+    {
+      "title": "Why can horsehair worms untie themselves?",
+      "url": "https://physics.stackexchange.com/questions/877343/why-can-horsehair-worms-untie-themselves",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 18,
+      "comments": 2,
+      "ts": "2026-10-31T01:14",
+      "is_question": true
+    },
+    {
+      "title": "How do the Guestarians know?",
+      "url": "https://worldbuilding.stackexchange.com/questions/274842/how-do-the-guestarians-know",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": 13,
+      "comments": 11,
+      "ts": "2026-10-25T22:03",
+      "is_question": true
+    },
+    {
+      "title": "Does Actinium-225 glow due to Cherenkov radiation?",
+      "url": "https://physics.stackexchange.com/questions/877220/does-actinium-225-glow-due-to-cherenkov-radiation",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 14,
+      "comments": 3,
+      "ts": "2026-10-25T20:01",
+      "is_question": true
+    },
+    {
+      "title": "I need food spoilage to be a consistent problem in a setting where techniques like; vacuum packing, canning and flash freezing all exist",
+      "url": "https://worldbuilding.stackexchange.com/questions/274840/i-need-food-spoilage-to-be-a-consistent-problem-in-a-setting-where-techniques-li",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": 10,
+      "comments": 11,
+      "ts": "2026-10-25T20:43",
+      "is_question": true
+    },
+    {
+      "title": "Why are 2- and 3-body approximations useful?",
+      "url": "https://physics.stackexchange.com/questions/877225/why-are-2-and-3-body-approximations-useful",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 13,
+      "comments": 5,
+      "ts": "2026-10-26T07:24",
+      "is_question": true
+    },
+    {
+      "title": "How do I reduce charge on my glassware before weighing?",
+      "url": "https://physics.stackexchange.com/questions/877264/how-do-i-reduce-charge-on-my-glassware-before-weighing",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 13,
+      "comments": 4,
+      "ts": "2026-10-28T00:51",
+      "is_question": true
+    },
+    {
+      "title": "High school physics question on rotational equilibrium",
+      "url": "https://physics.stackexchange.com/questions/877191/high-school-physics-question-on-rotational-equilibrium",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 12,
+      "comments": 6,
+      "ts": "2026-10-24T19:41",
+      "is_question": true
+    },
+    {
+      "title": "Can gravitational fields snap and reconnect like magnetic fields?",
+      "url": "https://physics.stackexchange.com/questions/877255/can-gravitational-fields-snap-and-reconnect-like-magnetic-fields",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 13,
+      "comments": 1,
+      "ts": "2026-10-27T15:11",
+      "is_question": true
+    },
+    {
+      "title": "The government has just injected massive amounts of cash into the economy via infrastructure spending. Why is the economy not inflating?",
+      "url": "https://worldbuilding.stackexchange.com/questions/274825/the-government-has-just-injected-massive-amounts-of-cash-into-the-economy-via-in",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": 8,
+      "comments": 10,
+      "ts": "2026-10-23T05:38",
+      "is_question": true
+    },
+    {
+      "title": "The legendary crossing of the strait: could it have actually happened?",
+      "url": "https://worldbuilding.stackexchange.com/questions/274877/the-legendary-crossing-of-the-strait-could-it-have-actually-happened",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": 10,
+      "comments": 5,
+      "ts": "2026-10-28T00:41",
+      "is_question": true
+    },
+    {
+      "title": "How to stop a bacteriophage naturally evolving",
+      "url": "https://worldbuilding.stackexchange.com/questions/274911/how-to-stop-a-bacteriophage-naturally-evolving",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": 8,
+      "comments": 3,
+      "ts": "2026-11-01T07:50",
+      "is_question": true
+    },
+    {
+      "title": "Can you hide a dwarf planet/planet in the Solar System?",
+      "url": "https://worldbuilding.stackexchange.com/questions/274920/can-you-hide-a-dwarf-planet-planet-in-the-solar-system",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": 8,
+      "comments": 3,
+      "ts": "2026-11-03T00:01",
+      "is_question": true
+    },
+    {
+      "title": "How to fake torture/ mistreatment",
+      "url": "https://worldbuilding.stackexchange.com/questions/274896/how-to-fake-torture-mistreatment",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": 8,
+      "comments": 2,
+      "ts": "2026-10-29T22:33",
+      "is_question": true
+    },
+    {
+      "title": "Planet with cycle: Day — Night — Dusk — Night",
+      "url": "https://worldbuilding.stackexchange.com/questions/274829/planet-with-cycle-day-night-dusk-night",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": 6,
+      "comments": 4,
+      "ts": "2026-10-23T09:54",
+      "is_question": true
+    },
+    {
+      "title": "In absence of lowest potential energy law, will a water droplet still form a spherical shape?",
+      "url": "https://physics.stackexchange.com/questions/877252/in-absence-of-lowest-potential-energy-law-will-a-water-droplet-still-form-a-sph",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 7,
+      "comments": 2,
+      "ts": "2026-10-27T10:33",
+      "is_question": true
+    },
+    {
+      "title": "Why do $Z=$119 and 120 decay bottlenecks coincide with the relativistic $6d^{10}$ (${\\rm Cn}, Z=112$) and $6d/5f^{14}$ (Rf/No) subshell boundaries?",
+      "url": "https://physics.stackexchange.com/questions/877184/why-do-z-119-and-120-decay-bottlenecks-coincide-with-the-relativistic-6d10",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 7,
+      "comments": 1,
+      "ts": "2026-10-24T14:37",
+      "is_question": true
+    },
+    {
+      "title": "How could a poison cause patches of black hair on someone&#39;s scalp?",
+      "url": "https://worldbuilding.stackexchange.com/questions/274919/how-could-a-poison-cause-patches-of-black-hair-on-someones-scalp",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": 6,
+      "comments": 1,
+      "ts": "2026-11-02T23:04",
+      "is_question": true
+    },
+    {
+      "title": "How did NASA choose which orbiter would fly a given mission?",
+      "url": "https://space.stackexchange.com/questions/70769/how-did-nasa-choose-which-orbiter-would-fly-a-given-mission",
+      "source": "stackexchange/space",
+      "note": "航天/天文问答(高票)",
+      "points": 6,
+      "comments": 0,
+      "ts": "2026-10-22T18:44",
+      "is_question": true
+    },
+    {
+      "title": "How much food do humanoids need to power their forehead radio for daily use?",
+      "url": "https://worldbuilding.stackexchange.com/questions/274932/how-much-food-do-humanoids-need-to-power-their-forehead-radio-for-daily-use",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": 4,
+      "comments": 2,
+      "ts": "2026-11-04T15:22",
+      "is_question": true
+    },
+    {
+      "title": "Can I make power armor that is resistant to magnetic fields?",
+      "url": "https://worldbuilding.stackexchange.com/questions/274841/can-i-make-power-armor-that-is-resistant-to-magnetic-fields",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观·科学依据类 · #science-based",
+      "points": 3,
+      "comments": 3,
+      "ts": "2026-10-25T22:03",
+      "is_question": true
+    },
+    {
+      "title": "Would life that used sulfuric acid in place of water also have to be silicon based?",
+      "url": "https://worldbuilding.stackexchange.com/questions/274931/would-life-that-used-sulfuric-acid-in-place-of-water-also-have-to-be-silicon-bas",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": 3,
+      "comments": 2,
+      "ts": "2026-11-04T01:50",
+      "is_question": true
+    },
+    {
+      "title": "What effect would a “Starfish Prime” test have on Starlink?",
+      "url": "https://space.stackexchange.com/questions/70772/what-effect-would-a-starfish-prime-test-have-on-starlink",
+      "source": "stackexchange/space",
+      "note": "航天/天文问答(高票)",
+      "points": 4,
+      "comments": 0,
+      "ts": "2026-10-24T18:24",
+      "is_question": true
+    },
+    {
+      "title": "How is the Apoapsis and Periapsis calculated for a gaseous planet?",
+      "url": "https://space.stackexchange.com/questions/70787/how-is-the-apoapsis-and-periapsis-calculated-for-a-gaseous-planet",
+      "source": "stackexchange/space",
+      "note": "航天/天文问答(高票)",
+      "points": 3,
+      "comments": 1,
+      "ts": "2026-11-04T15:33",
+      "is_question": true
+    },
+    {
+      "title": "Why did GOES-19 go into safehold?",
+      "url": "https://space.stackexchange.com/questions/70771/why-did-goes-19-go-into-safehold",
+      "source": "stackexchange/space",
+      "note": "航天/天文问答(高票)",
+      "points": 3,
+      "comments": 0,
+      "ts": "2026-10-22T23:09",
+      "is_question": true
+    },
+    {
+      "title": "Does a particle on Earth&#39;s surface follow a geodesic in the Sun-Earth system?",
+      "url": "https://physics.stackexchange.com/questions/877454/does-a-particle-on-earths-surface-follow-a-geodesic-in-the-sun-earth-system",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 2,
+      "comments": 2,
+      "ts": "2026-11-04T19:13",
+      "is_question": true
+    },
+    {
+      "title": "Why is the probability of finding an electron at Fermi Energy at 0K 50%?",
+      "url": "https://physics.stackexchange.com/questions/877468/why-is-the-probability-of-finding-an-electron-at-fermi-energy-at-0k-50",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 2,
+      "comments": 1,
+      "ts": "2026-11-05T08:04",
+      "is_question": true
+    },
+    {
+      "title": "Ablatively Cooled Combustion Chambers for LOX-Based Liquid Rocket Engines",
+      "url": "https://space.stackexchange.com/questions/70774/ablatively-cooled-combustion-chambers-for-lox-based-liquid-rocket-engines",
+      "source": "stackexchange/space",
+      "note": "航天/天文问答(高票)",
+      "points": 2,
+      "comments": 0,
+      "ts": "2026-10-26T05:30",
+      "is_question": true
+    },
+    {
+      "title": "How would power-hungary implants be powered long term?",
+      "url": "https://worldbuilding.stackexchange.com/questions/274942/how-would-power-hungary-implants-be-powered-long-term",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": 1,
+      "comments": 1,
+      "ts": "2026-11-05T16:31",
+      "is_question": true
+    },
+    {
+      "title": "Could SpaceX approach to testing Starship be why the Raptor is still unreliable in flight?",
+      "url": "https://space.stackexchange.com/questions/70784/could-spacex-approach-to-testing-starship-be-why-the-raptor-is-still-unreliable",
+      "source": "stackexchange/space",
+      "note": "航天/天文问答(高票)",
+      "points": 1,
+      "comments": 0,
+      "ts": "2026-11-03T15:18",
+      "is_question": true
+    },
+    {
+      "title": "Proof that the variation of an operator relates to the Noether Charge of the transformation",
+      "url": "https://physics.stackexchange.com/questions/877475/proof-that-the-variation-of-an-operator-relates-to-the-noether-charge-of-the-tra",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 1,
+      "comments": 0,
+      "ts": "2026-11-05T15:12",
+      "is_question": true
+    },
+    {
+      "title": "Why resistance is constant under constant temperature? (in metals)",
+      "url": "https://physics.stackexchange.com/questions/877474/why-resistance-is-constant-under-constant-temperature-in-metals",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 0,
+      "comments": 2,
+      "ts": "2026-11-05T14:43",
+      "is_question": true
+    },
+    {
+      "title": "Cultural Influences leading to a Metaphorical Association between Good Health and Duplicity",
+      "url": "https://worldbuilding.stackexchange.com/questions/274938/cultural-influences-leading-to-a-metaphorical-association-between-good-health-an",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": 0,
+      "comments": 0,
+      "ts": "2026-11-04T22:29",
+      "is_question": true
+    },
+    {
+      "title": "What different planet biome combinations are scientifically possible?",
+      "url": "https://worldbuilding.stackexchange.com/questions/274866/what-different-planet-biome-combinations-are-scientifically-possible",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观·科学依据类 · #science-based",
+      "points": 0,
+      "comments": 0,
+      "ts": "2026-10-27T03:04",
+      "is_question": true
+    },
+    {
+      "title": "Do most female astronauts urinate while sitting or standing?",
+      "url": "https://space.stackexchange.com/questions/70778/do-most-female-astronauts-urinate-while-sitting-or-standing",
+      "source": "stackexchange/space",
+      "note": "航天/天文问答(高票)",
+      "points": 0,
+      "comments": 0,
+      "ts": "2026-10-31T08:17",
+      "is_question": true
+    },
+    {
+      "title": "Engine Orientation and clustering in Multi-Engine First-Stage Configurations",
+      "url": "https://space.stackexchange.com/questions/70783/engine-orientation-and-clustering-in-multi-engine-first-stage-configurations",
+      "source": "stackexchange/space",
+      "note": "航天/天文问答(高票)",
+      "points": 0,
+      "comments": 0,
+      "ts": "2026-11-03T14:51",
+      "is_question": true
+    },
+    {
+      "title": "Resource recomendations for a mathematical treatment of QFT",
+      "url": "https://physics.stackexchange.com/questions/877476/resource-recomendations-for-a-mathematical-treatment-of-qft",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 0,
+      "comments": 0,
+      "ts": "2026-11-05T16:23",
+      "is_question": true
+    },
+    {
+      "title": "Recommended continuiations of Singer&#39;s Hydrogen atom book",
+      "url": "https://physics.stackexchange.com/questions/877465/recommended-continuiations-of-singers-hydrogen-atom-book",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 0,
+      "comments": 0,
+      "ts": "2026-11-05T01:02",
+      "is_question": true
+    },
+    {
+      "title": "Logical way of hospital discovering infant abduction case of a teenager",
+      "url": "https://worldbuilding.stackexchange.com/questions/274941/logical-way-of-hospital-discovering-infant-abduction-case-of-a-teenager",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": -1,
+      "comments": 0,
+      "ts": "2026-11-05T12:57",
+      "is_question": true
+    },
+    {
+      "title": "Could any life survive into the black hole era of the universe?",
+      "url": "https://worldbuilding.stackexchange.com/questions/274939/could-any-life-survive-into-the-black-hole-era-of-the-universe",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": -1,
+      "comments": 0,
+      "ts": "2026-11-05T02:45",
+      "is_question": true
+    },
+    {
+      "title": "Machine-learning corrections to SGP4 orbit propagation",
+      "url": "https://space.stackexchange.com/questions/70773/machine-learning-corrections-to-sgp4-orbit-propagation",
+      "source": "stackexchange/space",
+      "note": "航天/天文问答(高票)",
+      "points": -1,
+      "comments": 0,
+      "ts": "2026-10-25T13:29",
+      "is_question": true
+    },
+    {
+      "title": "Colonizing the galaxy by star hopping",
+      "url": "https://space.stackexchange.com/questions/70780/colonizing-the-galaxy-by-star-hopping",
+      "source": "stackexchange/space",
+      "note": "航天/天文问答(高票)",
+      "points": -2,
+      "comments": 0,
+      "ts": "2026-11-02T09:01",
+      "is_question": true
+    },
+    {
+      "title": "Circular Angled track artificial gravity",
+      "url": "https://space.stackexchange.com/questions/70781/circular-angled-track-artificial-gravity",
+      "source": "stackexchange/space",
+      "note": "航天/天文问答(高票)",
+      "points": -3,
+      "comments": 1,
+      "ts": "2026-11-02T09:56",
+      "is_question": true
+    },
+    {
+      "title": "Does this break the laws of conservation?",
+      "url": "https://physics.stackexchange.com/questions/877460/does-this-break-the-laws-of-conservation",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": -4,
+      "comments": 1,
+      "ts": "2026-11-04T20:08",
+      "is_question": true
+    },
+    {
+      "title": "Measuring gravity",
+      "url": "https://physics.stackexchange.com/questions/877457/measuring-gravity",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": -8,
+      "comments": 0,
+      "ts": "2026-11-04T19:38",
+      "is_question": true
+    },
+    {
+      "title": "Lenovo's 'encrypted' fingerprint USB is just an unencrypted SD card in a case",
+      "url": "https://www.reddit.com/r/technology/comments/1xl2pr3/lenovos_encrypted_fingerprint_usb_drive_is_just/",
+      "source": "hn",
+      "note": "kw=entropy",
+      "points": 578,
+      "comments": 182,
+      "ts": "2026-11-01T14:34",
+      "is_question": false
+    },
+    {
+      "title": "Police chief unplugs cameras after Flock ignores contract cancellation",
+      "url": "https://www.thedrive.com/news/my-city-canceled-flocks-contract-flock-ignored-it-so-the-police-chief-unplugged-the-cameras",
+      "source": "hn",
+      "note": "kw=entropy",
+      "points": 476,
+      "comments": 164,
+      "ts": "2026-11-01T14:36",
+      "is_question": false
+    },
+    {
+      "title": "Show HN: Spooler – a simple, managed message queue",
+      "url": "https://spooler.sh/",
+      "source": "hn",
+      "note": "kw=entropy",
+      "points": 9,
+      "comments": 6,
+      "ts": "2026-11-04T00:02",
+      "is_question": false
+    },
+    {
+      "title": "Runs Scored in World Baseball Classic",
+      "url": "https://entropicthoughts.com/sums-of-overdispersed-counts",
+      "source": "hn",
+      "note": "kw=entropy",
+      "points": 9,
+      "comments": 0,
+      "ts": "2026-11-03T12:25",
+      "is_question": false
+    },
+    {
+      "title": "Florida jet crash victims IDd as tech entrepreneur, toddler kids, wife and nanny",
+      "url": "https://nypost.com/2026/11/02/us-news/florida-learjet-crash-victims-idd-as-tech-entrepreneur-toddler-kids-wife-nanny/",
+      "source": "hn",
+      "note": "kw=entropy",
+      "points": 7,
+      "comments": 1,
+      "ts": "2026-11-02T20:48",
+      "is_question": false
+    },
+    {
+      "title": "The Entropy Law and the Economic Process (1971)",
+      "url": "https://en.wikipedia.org/wiki/Nicholas_Georgescu-Roegen",
+      "source": "hn",
+      "note": "kw=entropy",
+      "points": 4,
+      "comments": 0,
+      "ts": "2026-11-05T00:21",
+      "is_question": false
+    },
+    {
+      "title": "A new take on the Fermi paradox",
+      "url": "https://news.ycombinator.com/item?id=50348178",
+      "source": "hn",
+      "note": "kw=fermi paradox",
+      "points": 2,
+      "comments": 3,
+      "ts": "2026-11-03T04:44",
+      "is_question": false
+    },
+    {
+      "title": "Preventing the Collapse of Civilization (2019) [video]",
+      "url": "https://www.youtube.com/watch?v=ZSRHeXYDLko",
+      "source": "hn",
+      "note": "kw=civilization collapse",
+      "points": 1,
+      "comments": 0,
+      "ts": "2026-11-01T10:01",
+      "is_question": false
+    }
+  ]
+}

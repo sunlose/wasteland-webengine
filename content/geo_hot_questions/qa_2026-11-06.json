@@ -1,0 +1,27 @@
+{
+ "date": "2026-11-06",
+ "entries": [
+  {
+   "slug": "obstructed-atomic-phantom-grid",
+   "question": "Can you hide a dwarf planet/planet in the Solar System?",
+   "source": "Worldbuilding StackExchange",
+   "source_url": "https://worldbuilding.stackexchange.com/questions/274920/can-you-hide-a-dwarf-planet-planet-in-the-solar-system",
+   "heat": "8 points, 3 answers, 1105 views (SE API 2026-11-06; asked 2026-11-03)",
+   "answer_md": "Covering up a planet means suppressing three separate channels, and only the reflected-light one can really be suppressed. A low-albedo surface dims that channel, but thermal emission cannot be switched off: at 40 AU a body sits near **43 K** with a peak near **67 micrometres**, and at 100 AU it falls to about **27 K** and **106 micrometres**, both inside bands that infrared all-sky surveys already cover. Gravity is the channel that cannot be hidden at all, because a planet-mass object perturbs the orbits of everything else, which is how such bodies are usually inferred before they are ever imaged, so a secret survives only for a small, distant, low-albedo object and only until a deeper survey reaches its flux limit. In this project the concealment layer is an **obstructed atomic phase** coating that cancels scattered amplitude across a band, and that coating is fiction while the three-channel accounting is ordinary radiative physics. Related reading: <a href='type2-superlattice-radar.html'>Type-II superlattice radar</a>.",
+   "links": [
+    "type2-superlattice-radar"
+   ]
+  },
+  {
+   "slug": "artificial-kondo-lattice",
+   "question": "Why is the probability of finding an electron at Fermi Energy at 0K 50%?",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/877468/why-is-the-probability-of-finding-an-electron-at-fermi-energy-at-0k-50",
+   "heat": "2 points, 1 answer, 112 views (SE API 2026-11-06; asked 2026-11-05)",
+   "answer_md": "The 50 percent is a value of the distribution at one point, not a claim about any particular electron. At zero temperature the Fermi-Dirac function is a step, one below the chemical potential and zero above it, and exactly at **E = mu** the exponent vanishes so f = 1/(1+1) = **0.5**. The loose phrase is highest occupied level: occupancy is defined per state, and the boundary state is the one where the average occupation crosses from one to zero, which in a metal is the thin shell that carries transport and heat capacity. In this project the **Kondo lattice** picture is a setting device for a material whose low-energy excitations lock to a lattice of local moments, and that material is fiction while the step function is textbook statistics. Related reading: <a href='semi-dirac-mass-nullification.html'>Semi-Dirac mass nullification</a>.",
+   "links": [
+    "semi-dirac-mass-nullification"
+   ]
+  }
+ ]
+}

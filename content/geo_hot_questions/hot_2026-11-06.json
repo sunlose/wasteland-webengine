@@ -1,0 +1,149 @@
+{
+ "date": "2026-11-06",
+ "generated": "2026-11-06T02:03:27",
+ "site": "https://parkergenesis008-commits.github.io/wasteland-webengine/",
+ "source_raw": "content/geo_hot_questions/raw_2026-11-06.json",
+ "sources_health": {
+  "stackexchange": 58,
+  "reddit_rss": 0,
+  "hackernews": 8,
+  "dedup": 52,
+  "question_form": 44,
+  "errors": [
+   "reddit/r/collapse: URLError <urlopen error timed out>",
+   "reddit/r/selfpublish: URLError <urlopen error timed out>",
+   "reddit/r/printSF: URLError <urlopen error timed out>",
+   "reddit/r/scifi: URLError <urlopen error timed out>"
+  ],
+  "note": "Reddit 4 个板块全部超时, reddit_rss 今日 0 条 → 该源今日不可用; HackerNews 8 条中 7 条为工程/商业/统计向, 仅费米悖论讨论入选"
+ },
+ "x_tiktok": {
+  "x": "1 次 web_search 命中 2026-11-03 起的太空散热争论, thegraze.co 直连 200 取到正文, India Today 2026-11-03 报道独立印证; 互动数拿不到 → 采信议题不采信数值",
+  "tiktok": "1 次 web_search 只回趋势聚合页与 2026-10 旧视频, 无当日视频 ID → 判今日抓取失败, 未编造帖子",
+  "verified": "partial"
+ },
+ "heat_verification": "12 条中 10 条热度为本次 api.stackexchange.com 2.3 逐条实测 (score/answer_count/view_count, 2026-11-06 调用, quota 287→276); 1 条 X 议题来自 thegraze.co 正文加 India Today 交叉报道, 互动数拿不到; 1 条 HackerNews 取本次 raw 抓取的 points/comments。无编造数值。",
+ "dedup_note": "与 2026-11-05 清单重叠 0 条; 与 11-04 重叠 2 条 (274920, 274911), 均为当时列出但从未注入的 backlog; 12 条经账本 373 个 URL 键比对, 全部未进入任何 qa 文件; 排除 877191 (标题改过致账本漏配, 已于 10-28 注入), 877220 与 877255 (分别于 10-27 / 10-28 注入), 877184 (10-25 注入), 274829 与 70772 (10-03 / 10-04 注入)",
+ "entries": [
+  {
+   "question": "Musk says cooling is easier in space than on Earth. Is he right?",
+   "source": "X (thread, via The Graze)",
+   "source_url": "https://thegraze.co/a/musk-cooling-in-space-spacex-ai-satellites-radiators",
+   "heat": "X thread from 2026-11-03; participants include Jan Broersen, Phil Metzger, Shaun Maguire; engagement counts not verifiable",
+   "why": "11-03 起在 X 上跨圈发酵的争论, 两位具名人士给出对立论证, 天然带一条硬事实: 真空切断传导与对流, 但不切断辐射。与 exosuit 页的封闭系统散热设定同构。",
+   "map_to": "qm-tether-exosuit",
+   "answer_angle": "真实层: 斯特藩-玻尔兹曼 T^4, 深空背景约 3 K, 散热靠大面积低温辐射器, 争论在工程规模不在物理可行性。设定层: 封闭装甲的废热规格写成设计表, 标 fiction。",
+   "use": "长图与推文钩子, 目标页 qm-tether-exosuit; 不注入 qa (来源非提问形态, 互动数拿不到)。"
+  },
+  {
+   "question": "Can you hide a dwarf planet/planet in the Solar System?",
+   "source": "Worldbuilding StackExchange",
+   "source_url": "https://worldbuilding.stackexchange.com/questions/274920/can-you-hide-a-dwarf-planet-planet-in-the-solar-system",
+   "heat": "8 points, 3 answers, 1105 views (SE API 2026-11-06; asked 2026-11-03)",
+   "why": "提问者自带完整设定: 团队发现 Planet Nine 后要对外保密。反照率、热辐射、引力摄动三条泄漏通道可以逐条量化, 是全库少见的保密可行性硬问题。",
+   "map_to": "obstructed-atomic-phantom-grid",
+   "answer_angle": "真实层: 反照率可压低, 热辐射关不掉, 40 AU 约 43 K 峰值 67 微米, 100 AU 约 27 K 峰值 106 微米, 仍在红外巡天波段内; 引力摄动不可隐藏。设定层: obstructed atomic phase 当作散射相消涂层, 标 fiction。",
+   "use": "qa 注入主条, 目标页 obstructed-atomic-phantom-grid (近 12 天 0 次注入), 内链 type2-superlattice-radar。"
+  },
+  {
+   "question": "Why is the probability of finding an electron at Fermi Energy at 0K 50%?",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/877468/why-is-the-probability-of-finding-an-electron-at-fermi-energy-at-0k-50",
+   "heat": "2 points, 1 answer, 112 views (SE API 2026-11-06; asked 2026-11-05)",
+   "why": "提问者公式写对了, 卡在费米能级到底占不占电子这个语义混淆上。一句阶跃函数就能解开, 是可直接转发的短答案。",
+   "map_to": "artificial-kondo-lattice",
+   "answer_angle": "真实层: T=0 时费米-狄拉克函数是阶跃, E=mu 处指数为零故 f=0.5; 最高占据能级是松散说法, 占据按态定义, 边界态是平均占据从 1 跨到 0 的那一点。设定层: Kondo 点阵只借低能激发被局域矩锁定这一图像, 标 fiction。",
+   "use": "qa 注入次条, 目标页 artificial-kondo-lattice (近 12 天仅 1 次注入), 内链 semi-dirac-mass-nullification。"
+  },
+  {
+   "question": "How much food do humanoids need to power their forehead radio for daily use?",
+   "source": "Worldbuilding StackExchange",
+   "source_url": "https://worldbuilding.stackexchange.com/questions/274932/how-much-food-do-humanoids-need-to-power-their-forehead-radio-for-daily-use",
+   "heat": "4 points, 2 answers, 476 views (SE API 2026-11-06; asked 2026-11-04)",
+   "why": "给定 590-620 kHz、16 cm 螺旋天线、视距内广播, 是可算的功率预算题。人体代谢功率与天线辐射电阻之间差好几个数量级, 结论反直觉。",
+   "map_to": "qm-tether-exosuit",
+   "answer_angle": "真实层: 小环天线辐射电阻随尺寸与波长之比的四次方下降, 16 cm 对 500 m 波长效率极低; 夜间靠电离层反射只改传播路径, 不改发射功率。设定层: 供能纹路与天线一体化, 标 fiction。",
+   "use": "worldbuilding 侧长文, 目标页 qm-tether-exosuit, 内链 electromagnetic-theater-override。"
+  },
+  {
+   "question": "Does a particle on Earth's surface follow a geodesic in the Sun-Earth system?",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/877454/does-a-particle-on-earths-surface-follow-a-geodesic-in-the-sun-earth-system",
+   "heat": "2 points, 2 answers, 208 views (SE API 2026-11-06; asked 2026-11-04)",
+   "why": "问的是整体系统里到底谁走测地线, 正好踩在等效原理与挠率几何的分界上。有挠率时自由下落走 autoparallel 而不是 geodesic, 这是 torsion 页最硬的一条真实物理。",
+   "map_to": "cooperative-resonance-torsion",
+   "answer_angle": "真实层: 地表粒子受支撑有固有加速度, 不走测地线; 地球质心走测地线; 引入挠率后 autoparallel 与 geodesic 分离, 只有无挠的 Levi-Civita 联络下两者重合。设定层: 扭率阵列改写局部联络, 标 fiction。",
+   "use": "物理深度文, 目标页 cooperative-resonance-torsion, 内链 semi-dirac-mass-nullification。"
+  },
+  {
+   "question": "Why resistance is constant under constant temperature? (in metals)",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/877474/why-resistance-is-constant-under-constant-temperature",
+   "heat": "0 points, 2 answers, 55 views (SE API 2026-11-06; asked 2026-11-05)",
+   "why": "提问者的模型是电子撞内层电子, 错得很典型。直流电阻来自声子与缺陷散射, 温度固定则散射率固定; 而 Kondo 效应正好给出温度降低电阻反而升高的反例。",
+   "map_to": "artificial-kondo-lattice",
+   "answer_angle": "真实层: 欧姆区漂移速度远小于费米速度, 散射率由声子数与杂质浓度决定, 与外加场几乎无关; 温度不变则电阻率不变, 电压升高只增加电流。设定层: Kondo 电阻极小值当设定素材, 标 fiction。",
+   "use": "科普反驳文, 目标页 artificial-kondo-lattice, 内链 electromagnetic-theater-override。"
+  },
+  {
+   "question": "Proof that the variation of an operator relates to the Noether Charge of the transformation",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/877475/proof-that-the-variation-of-an-operator-relates-to-the-noether-charge-of-the-transformation",
+   "heat": "1 point, 0 answers, 28 views (SE API 2026-11-06; asked 2026-11-05)",
+   "why": "0 答的纯形式问题, 但答案很短: 算符变分就是与 Noether 荷的对易子, 即荷生成该变换。与 Floquet 页周期驱动下准能量守恒正好对接。",
+   "map_to": "floquet-temporal-matter",
+   "answer_angle": "真实层: delta phi = i[Q, phi] 由正则对易关系直接得到, 不是额外假设; 周期驱动系统能量不守恒, 但准能量守恒。设定层: 驱动场相位当可编程参数, 标 fiction。",
+   "use": "物理向长文, 目标页 floquet-temporal-matter, 内链 artificial-kondo-lattice。"
+  },
+  {
+   "question": "How would power-hungry implants be powered long term?",
+   "source": "Worldbuilding StackExchange",
+   "source_url": "https://worldbuilding.stackexchange.com/questions/274942/how-would-power-hungary-implants-be-powered-long-term",
+   "heat": "1 point, 1 answer, 17 views (SE API 2026-11-06; asked 2026-11-05)",
+   "why": "把赛博植入体长期供能逼到功率密度与热耗散上, 是设备物理题而不是口味题。感应耦合效率随距离与线圈尺寸比下降, 可给数量级。",
+   "map_to": "electromagnetic-theater-override",
+   "answer_angle": "真实层: 植入体功率上限由组织散热能力与电池体积共同限制, 体内不能靠远场辐射供能, 近场耦合的容差对位移极敏感。设定层: 近场耦合腔当供能层, 标 fiction。",
+   "use": "产品向科普, 目标页 electromagnetic-theater-override, 内链 qm-tether-exosuit。"
+  },
+  {
+   "question": "How to stop a bacteriophage naturally evolving",
+   "source": "Worldbuilding StackExchange",
+   "source_url": "https://worldbuilding.stackexchange.com/questions/274911/how-to-stop-a-bacteriophage-naturally-evolving",
+   "heat": "8 points, 3 answers, 843 views (SE API 2026-11-06; asked 2026-11-01)",
+   "why": "噬菌体疗法与细菌的军备竞赛是真实临床议题。提问者要的是能不能冻结演化, 答案是不能, 只能轮换与组合, 与 arena 页的多体对抗架构同构。",
+   "map_to": "arena-tripartite-architecture",
+   "answer_angle": "真实层: 共演化无法停止, 细菌的 CRISPR、流产感染与表面修饰会快速富集; 可行手段是鸡尾酒轮换、窄谱配对与耐药监测, 不是抑制突变。设定层: 多体对抗竞技场当叙事框架, 标 fiction。",
+   "use": "生物向长文, 目标页 arena-tripartite-architecture, 引 book.html。"
+  },
+  {
+   "question": "Why did GOES-19 go into safehold?",
+   "source": "Space StackExchange",
+   "source_url": "https://space.stackexchange.com/questions/70771/why-did-goes-19-go-into-safehold",
+   "heat": "3 points, 0 answers, 109 views (SE API 2026-11-06; asked 2026-10-22)",
+   "why": "0 答的具体在轨故障, 时间点与恢复过程都写明, 官方未公布原因。正好可以写静电充电与空间天气的通用诊断框架, 不必编造结论。",
+   "map_to": "electromagnetic-theater-override",
+   "answer_angle": "真实层: 地球同步卫星进 safehold 常见诱因是表面与深层充电、单粒子翻转、推进与姿控异常; 官方未给结论前只能列假设并说明如何排除。设定层: kagome 自旋流场屏蔽只作虚构设定。",
+   "use": "航天向科普, 目标页 electromagnetic-theater-override, 内链 type2-superlattice-radar。"
+  },
+  {
+   "question": "Could any life survive into the black hole era of the universe?",
+   "source": "Worldbuilding StackExchange",
+   "source_url": "https://worldbuilding.stackexchange.com/questions/274939/could-any-life-survive-into-the-black-hole-era-of-the-universe",
+   "heat": "-1 point, 0 answers, 40 views (SE API 2026-11-06; asked 2026-11-05)",
+   "why": "把后重子生命逼到质子衰变与黑洞蒸发的时间尺度上, 是硬科幻读者最吃的题材, 与书的长时段设定直接同构。负分说明设定圈不买, 但读者盘在科普侧。",
+   "map_to": "book",
+   "answer_angle": "真实层: 质子寿命的实验下限已在 10^34 年量级, 之后只剩黑洞与稀薄辐射; 任何信息处理都受朗道尔极限与可用自由能约束, 不给具体文明结局。设定层: 书里的深层时间文明只作虚构推演。",
+   "use": "书页引流, 目标页 book.html, 内链 cooperative-resonance-torsion。"
+  },
+  {
+   "question": "A new take on the Fermi paradox",
+   "source": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=50348178",
+   "heat": "2 points, 3 comments (Hacker News, raw 2026-11-06; 非提问形态)",
+   "why": "当日 HN 的费米悖论讨论, 非提问形态但评论真实可数。与书的主题直接对口, 适合做长文引言而不必复述原帖论点。",
+   "map_to": "book",
+   "answer_angle": "真实层: 费米悖论的约束来自观测上限, 热辐射、可见光与射电泄漏三道门都要先过; 只借议题, 不评价原帖结论。设定层: 书里的沉默宇宙设定标 fiction。",
+   "use": "book.html 引流长文, 内链 type2-superlattice-radar。"
+  }
+ ]
+}

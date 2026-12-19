@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-19",
+ "entries": [
+  {
+   "slug": "electromagnetic-theater-override",
+   "question": "Can a paper plane survive atmospheric reentry from orbit, e.g. the ISS?",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/880303/can-a-paper-plane-survive-atmospheric-reentry-from-orbit-e-g-the-iss",
+   "heat": "20 points, 3 answers, 1942 views, open (SE API recheck 2026-12-19; asked 2026-12-15)",
+   "answer_md": "Reentry heating does not come from friction with air in the simple sense; it comes from the vehicle riding its own bow shock, where the gas ahead is compressed and shock-heated and then loads the surface by convection and radiation. The kinetic energy that has to be shed is fixed by the entry speed, about **30 MJ per kilogram** at orbital velocity, so the question is whether the object has the heat capacity or the ablator to carry that load, and a paper sheet has neither. A thin, low-mass body also loses its shape early, and once the surface is hot enough the material pyrolyses and the plane stops being a plane. One more thing fails first for anything carrying electronics: the ionized sheath around a hypersonic body blocks radio, which is the direct cause of the communications blackout during capsule return. In this project the **electromagnetic theater override** treats that plasma layer as something that can be tuned to trade sensor or radio access against protection, and that control mechanism is fiction while the shock-heating and blackout physics is standard. Related reading: <a href='type2-superlattice-radar.html'>Type-II superlattice radar</a>.",
+   "links": [
+    "type2-superlattice-radar"
+   ]
+  },
+  {
+   "slug": "arena-tripartite-architecture",
+   "question": "What if a planet took turns orbiting two suns?",
+   "source": "X (@RossDynamicsLab)",
+   "source_url": "https://x.com/RossDynamicsLab/status/2131756205827932374",
+   "heat": "X post dated 2026-12-12 per PJ Media science column 2026-12-15; engagement counts not available. Companion paper arXiv:2606.29189 v3 (abs page verified 2026-12-19).",
+   "answer_md": "A world that alternates between two stars is not one of the textbook periodic solutions, but it is now a computed family rather than a hand-wave. The paper behind the post (arXiv:2606.29189, **Stable Ballistic Prograde Cyclers in the Three-Body Problem**) reports continuous families of stable, ballistic, prograde cycler orbits in the circular restricted three-body problem: periodic trajectories that are temporarily captured by one star and then by the other, built from intersections of the stable and unstable manifold tubes of the L1 Lyapunov orbit. The authors exhibit stable members from the Sun-Jupiter mass ratio down to equal masses, and show that stability splits into an in-plane part, created through a saddle-center bifurcation, and an out-of-plane part that fails only at isolated parametric resonances. The post illustrates one member with a hypothetical Earth-like planet in the real binary HD 18195, described there as a Gaia DR4 binary, with the sky looping three times around one star and four around the other every 203 days; the planet is a demonstration of the orbit family, not an observed world. In this project the **tripartite arena architecture** treats three subsystems as a single stability problem, and that engineering framing is fiction while the restricted three-body dynamics is real. Related reading: <a href='floquet-temporal-matter.html'>Floquet temporal matter</a>.",
+   "links": [
+    "floquet-temporal-matter"
+   ]
+  }
+ ]
+}

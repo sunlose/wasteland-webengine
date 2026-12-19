@@ -1,0 +1,44 @@
+{
+  "slug": "electromagnetic-theater-override",
+  "question": "Can a paper plane survive atmospheric reentry from orbit, e.g. the ISS?",
+  "rank": 1,
+  "source": "source: Physics StackExchange https://physics.stackexchange.com/questions/880303/can-a-paper-plane-survive-atmospheric-reentry-from-orbit-e-g-the-iss, 20 points, 3 answers, 1942 views, open (SE API recheck 2026-12-19; asked 2026-12-15; site=physics",
+  "weight": 50,
+  "relevance": 40,
+  "score": 90,
+  "breakdown": [
+    "队列名次#1 +30",
+    "来源热度 20 → +20",
+    "已有问答答案 +15",
+    "lore 页存在 +10",
+    "答案含站内内链 +8",
+    "问题关键词命中 lore(paper,plane,survive) +7"
+  ],
+  "has_answer": true,
+  "date": "2026-12-19",
+  "fallback_date": false,
+  "candidates": 3,
+  "all": [
+    {
+      "slug": "electromagnetic-theater-override",
+      "score": 90,
+      "weight": 50,
+      "relevance": 40,
+      "rank": 1
+    },
+    {
+      "slug": "arena-tripartite-architecture",
+      "score": 53,
+      "weight": 20,
+      "relevance": 33,
+      "rank": 2
+    },
+    {
+      "slug": "cooperative-resonance-torsion",
+      "score": 47,
+      "weight": 30,
+      "relevance": 17,
+      "rank": 3
+    }
+  ]
+}
