@@ -1,0 +1,509 @@
+{
+  "_ts": "2026-12-20T01:57:18.162917",
+  "_date": "2026-12-20",
+  "counts": {
+    "stackexchange": 52,
+    "reddit_rss": 0,
+    "hackernews": 13,
+    "questions": 36,
+    "total": 49
+  },
+  "errors": [
+    "reddit/r/AskPhysics: HTTPError HTTP Error 404: Not Found",
+    "reddit/r/artificial: HTTPError HTTP Error 429: Too Many Requests",
+    "reddit/r/singularity: HTTPError HTTP Error 429: Too Many Requests",
+    "reddit/r/postapocalyptic: HTTPError HTTP Error 404: Not Found"
+  ],
+  "candidates": [
+    {
+      "title": "Can a paper plane survive atmospheric reentry from orbit, e.g. the ISS?",
+      "url": "https://physics.stackexchange.com/questions/880303/can-a-paper-plane-survive-atmospheric-reentry-from-orbit-e-g-the-iss",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 22,
+      "comments": 3,
+      "ts": "2026-12-15T18:14",
+      "is_question": true
+    },
+    {
+      "title": "Can we throw the Ising model on a sphere?",
+      "url": "https://physics.stackexchange.com/questions/879160/can-we-throw-the-ising-model-on-a-sphere",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 17,
+      "comments": 4,
+      "ts": "2026-12-07T17:54",
+      "is_question": true
+    },
+    {
+      "title": "Why does heavy water have a smaller refractive index than light water?",
+      "url": "https://physics.stackexchange.com/questions/880306/why-does-heavy-water-have-a-smaller-refractive-index-than-light-water",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 15,
+      "comments": 2,
+      "ts": "2026-12-15T19:07",
+      "is_question": true
+    },
+    {
+      "title": "What would happen to a potato if it was in outer space?",
+      "url": "https://physics.stackexchange.com/questions/880282/what-would-happen-to-a-potato-if-it-was-in-outer-space",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 12,
+      "comments": 2,
+      "ts": "2026-12-15T02:17",
+      "is_question": true
+    },
+    {
+      "title": "Short-term and long-term effects of being bitten and dragged by a wolf",
+      "url": "https://worldbuilding.stackexchange.com/questions/277293/short-term-and-long-term-effects-of-being-bitten-and-dragged-by-a-wolf",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": 10,
+      "comments": 5,
+      "ts": "2026-12-17T05:43",
+      "is_question": true
+    },
+    {
+      "title": "Terminal illness possibly resulting from repeated vampire bites over decades",
+      "url": "https://worldbuilding.stackexchange.com/questions/277303/terminal-illness-possibly-resulting-from-repeated-vampire-bites-over-decades",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": 10,
+      "comments": 5,
+      "ts": "2026-12-17T20:28",
+      "is_question": true
+    },
+    {
+      "title": "Does hot tea cool faster if you dunk a biscuit in it?",
+      "url": "https://physics.stackexchange.com/questions/880197/does-hot-tea-cool-faster-if-you-dunk-a-biscuit-in-it",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 11,
+      "comments": 3,
+      "ts": "2026-12-10T01:32",
+      "is_question": true
+    },
+    {
+      "title": "Help developing a navigational tool for a disc world",
+      "url": "https://worldbuilding.stackexchange.com/questions/276205/help-developing-a-navigational-tool-for-a-disc-world",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": 7,
+      "comments": 9,
+      "ts": "2026-12-09T04:15",
+      "is_question": true
+    },
+    {
+      "title": "How does the oscillatory amplitude of water in a cup vary with the depth of the cup?",
+      "url": "https://physics.stackexchange.com/questions/879182/how-does-the-oscillatory-amplitude-of-water-in-a-cup-vary-with-the-depth-of-the",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 10,
+      "comments": 2,
+      "ts": "2026-12-09T08:55",
+      "is_question": true
+    },
+    {
+      "title": "Can the deployable liquid radiator system measuring 160 square meters in a Starmind satellite properly cool down a Kyber Galaxy?",
+      "url": "https://space.stackexchange.com/questions/70821/can-the-deployable-liquid-radiator-system-measuring-160-square-meters-in-a-starm",
+      "source": "stackexchange/space",
+      "note": "航天/天文问答(高票)",
+      "points": 10,
+      "comments": 1,
+      "ts": "2026-12-07T02:11",
+      "is_question": true
+    },
+    {
+      "title": "Following orbital bombardment, could there be a rapid tidal locking of the targeted planet?",
+      "url": "https://worldbuilding.stackexchange.com/questions/276202/following-orbital-bombardment-could-there-be-a-rapid-tidal-locking-of-the-targe",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": 9,
+      "comments": 3,
+      "ts": "2026-12-08T21:22",
+      "is_question": true
+    },
+    {
+      "title": "Visualising the Retrograde motion of Mars",
+      "url": "https://physics.stackexchange.com/questions/880245/visualising-the-retrograde-motion-of-mars",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 9,
+      "comments": 2,
+      "ts": "2026-12-13T18:55",
+      "is_question": true
+    },
+    {
+      "title": "Trying to find a suitable location for a tropical island inhabited mainly by English-speakers",
+      "url": "https://worldbuilding.stackexchange.com/questions/277269/trying-to-find-a-suitable-location-for-a-tropical-island-inhabited-mainly-by-eng",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": 8,
+      "comments": 3,
+      "ts": "2026-12-14T23:34",
+      "is_question": true
+    },
+    {
+      "title": "How do I make the climates of binary planets radically different?",
+      "url": "https://worldbuilding.stackexchange.com/questions/277288/how-do-i-make-the-climates-of-binary-planets-radically-different",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": 8,
+      "comments": 3,
+      "ts": "2026-12-16T19:19",
+      "is_question": true
+    },
+    {
+      "title": "Is it possible for a planet&#39;s rings to orbit on a different axis than the planet&#39;s rotation?",
+      "url": "https://worldbuilding.stackexchange.com/questions/276196/is-it-possible-for-a-planets-rings-to-orbit-on-a-different-axis-than-the-planet",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": 7,
+      "comments": 4,
+      "ts": "2026-12-06T05:11",
+      "is_question": true
+    },
+    {
+      "title": "Are the tectonics on my world correct?",
+      "url": "https://worldbuilding.stackexchange.com/questions/277250/are-the-tectonics-on-my-world-correct",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": 7,
+      "comments": 1,
+      "ts": "2026-12-13T20:23",
+      "is_question": true
+    },
+    {
+      "title": "Is it physically possible for a plant species to bear fruit in sub-zero temperatures",
+      "url": "https://worldbuilding.stackexchange.com/questions/277301/is-it-physically-possible-for-a-plant-species-to-bear-fruit-in-sub-zero-temperat",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": 5,
+      "comments": 4,
+      "ts": "2026-12-17T17:26",
+      "is_question": true
+    },
+    {
+      "title": "Could high atmosphere high speed winds evenly distribute heat across a tidaly locked planet?",
+      "url": "https://worldbuilding.stackexchange.com/questions/277223/could-high-atmosphere-high-speed-winds-evenly-distribute-heat-across-a-tidaly-lo",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观·科学依据类 · #science-based",
+      "points": 6,
+      "comments": 2,
+      "ts": "2026-12-11T14:47",
+      "is_question": true
+    },
+    {
+      "title": "Why does it always take exactly 12 minutes to cook rice?",
+      "url": "https://physics.stackexchange.com/questions/879140/why-does-it-always-take-exactly-12-minutes-to-cook-rice",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 6,
+      "comments": 2,
+      "ts": "2026-12-06T10:44",
+      "is_question": true
+    },
+    {
+      "title": "Speculative evolution - what comes after mammals",
+      "url": "https://worldbuilding.stackexchange.com/questions/277231/speculative-evolution-what-comes-after-mammals",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观·科学依据类 · #science-based",
+      "points": 4,
+      "comments": 4,
+      "ts": "2026-12-12T18:12",
+      "is_question": true
+    },
+    {
+      "title": "Methods for Quickly Traversing an Orbital Ring",
+      "url": "https://worldbuilding.stackexchange.com/questions/277295/methods-for-quickly-traversing-an-orbital-ring",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": 4,
+      "comments": 3,
+      "ts": "2026-12-17T07:10",
+      "is_question": true
+    },
+    {
+      "title": "Can electron-phonon coupling determine whether a Wannier-Stark model gives Ohmic transport?",
+      "url": "https://physics.stackexchange.com/questions/880362/can-electron-phonon-coupling-determine-whether-a-wannier-stark-model-gives-ohmic",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 2,
+      "comments": 0,
+      "ts": "2026-12-18T21:53",
+      "is_question": true
+    },
+    {
+      "title": "Why would dragons evolve to get longer?",
+      "url": "https://worldbuilding.stackexchange.com/questions/277324/why-would-dragons-evolve-to-get-longer",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": 0,
+      "comments": 2,
+      "ts": "2026-12-19T16:59",
+      "is_question": true
+    },
+    {
+      "title": "In quantum mechanics, can the whole potential affect a particle?",
+      "url": "https://physics.stackexchange.com/questions/880360/in-quantum-mechanics-can-the-whole-potential-affect-a-particle",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 0,
+      "comments": 2,
+      "ts": "2026-12-18T18:50",
+      "is_question": true
+    },
+    {
+      "title": "An m class planet in a different universe, with a sun and three moons",
+      "url": "https://worldbuilding.stackexchange.com/questions/277308/an-m-class-planet-in-a-different-universe-with-a-sun-and-three-moons",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": 0,
+      "comments": 0,
+      "ts": "2026-12-18T03:10",
+      "is_question": true
+    },
+    {
+      "title": "Which path would this world&#39;s ITCZ follow?",
+      "url": "https://worldbuilding.stackexchange.com/questions/277298/which-path-would-this-worlds-itcz-follow",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": 0,
+      "comments": 0,
+      "ts": "2026-12-17T13:22",
+      "is_question": true
+    },
+    {
+      "title": "TRIAD with a Sun sensor and magnetometer: which vector comes first, and how much does a weighted Wahba solver help?",
+      "url": "https://space.stackexchange.com/questions/70832/triad-with-a-sun-sensor-and-magnetometer-which-vector-comes-first-and-how-much",
+      "source": "stackexchange/space",
+      "note": "航天/天文问答(高票)",
+      "points": 0,
+      "comments": 0,
+      "ts": "2026-12-19T14:13",
+      "is_question": true
+    },
+    {
+      "title": "How do Sun-synchronous missions budget inclination manoeuvres to maintain local time at the ascending node?",
+      "url": "https://space.stackexchange.com/questions/70833/how-do-sun-synchronous-missions-budget-inclination-manoeuvres-to-maintain-local",
+      "source": "stackexchange/space",
+      "note": "航天/天文问答(高票)",
+      "points": 0,
+      "comments": 0,
+      "ts": "2026-12-19T15:28",
+      "is_question": true
+    },
+    {
+      "title": "Is a Galilean transformation in a Riemann flat universe still &quot;inertial&quot;?",
+      "url": "https://physics.stackexchange.com/questions/880379/is-a-galilean-transformation-in-a-riemann-flat-universe-still-inertial",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 0,
+      "comments": 0,
+      "ts": "2026-12-19T14:45",
+      "is_question": true
+    },
+    {
+      "title": "How big radiator must be for heat-based generator on theoretical space ship per unit of power?",
+      "url": "https://physics.stackexchange.com/questions/880375/how-big-radiator-must-be-for-heat-based-generator-on-theoretical-space-ship-per",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 0,
+      "comments": 0,
+      "ts": "2026-12-19T13:44",
+      "is_question": true
+    },
+    {
+      "title": "From local gauge $\\mathbb{Z}_2$ invariance to Kitaev honeycomb spin liquid model",
+      "url": "https://physics.stackexchange.com/questions/880369/from-local-gauge-mathbbz-2-invariance-to-kitaev-honeycomb-spin-liquid-model",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 0,
+      "comments": 0,
+      "ts": "2026-12-19T09:49",
+      "is_question": true
+    },
+    {
+      "title": "How do you correct IMU sensor data for spin, and calculate velocity?",
+      "url": "https://physics.stackexchange.com/questions/880365/how-do-you-correct-imu-sensor-data-for-spin-and-calculate-velocity",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 0,
+      "comments": 0,
+      "ts": "2026-12-19T00:06",
+      "is_question": true
+    },
+    {
+      "title": "Difference between stories of relationship between handicapped person marriage parents and inheritance",
+      "url": "https://worldbuilding.stackexchange.com/questions/277323/difference-between-stories-of-relationship-between-handicapped-person-marriage-p",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": -1,
+      "comments": 0,
+      "ts": "2026-12-19T16:25",
+      "is_question": true
+    },
+    {
+      "title": "Special relativity combined with conservation of both energy and momentum yields a powerful law. Why?",
+      "url": "https://physics.stackexchange.com/questions/880377/special-relativity-combined-with-conservation-of-both-energy-and-momentum-yields",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": -4,
+      "comments": 1,
+      "ts": "2026-12-19T14:21",
+      "is_question": true
+    },
+    {
+      "title": "Can we use super glue to seal the broken hull of the spacecraft?",
+      "url": "https://space.stackexchange.com/questions/70823/can-we-use-super-glue-to-seal-the-broken-hull-of-the-spacecraft",
+      "source": "stackexchange/space",
+      "note": "航天/天文问答(高票)",
+      "points": -4,
+      "comments": 0,
+      "ts": "2026-12-10T09:00",
+      "is_question": true
+    },
+    {
+      "title": "We know the past, but QM gives probabilities even for configuration of the system in past",
+      "url": "https://physics.stackexchange.com/questions/880363/we-know-the-past-but-qm-gives-probabilities-even-for-configuration-of-the-syste",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": -5,
+      "comments": 1,
+      "ts": "2026-12-18T22:50",
+      "is_question": true
+    },
+    {
+      "title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
+      "url": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides",
+      "source": "hn",
+      "note": "kw=superconductor",
+      "points": 152,
+      "comments": 109,
+      "ts": "2026-12-16T23:36",
+      "is_question": false
+    },
+    {
+      "title": "A newly discovered material superconducts at a record-breaking 0°C",
+      "url": "https://www.economist.com/science-and-technology/2026/12/16/a-newly-discovered-material-superconducts-at-a-record-breaking-0c",
+      "source": "hn",
+      "note": "kw=superconductor",
+      "points": 85,
+      "comments": 1,
+      "ts": "2026-12-17T17:45",
+      "is_question": false
+    },
+    {
+      "title": "World leaders warn of AI-driven catastrophe within months, possibly weeks",
+      "url": "https://www.politico.eu/article/finland-alexander-stubb-predicts-ai-catastrophe-within-next-6-months/",
+      "source": "hn",
+      "note": "kw=warp drive",
+      "points": 18,
+      "comments": 3,
+      "ts": "2026-12-16T17:52",
+      "is_question": false
+    },
+    {
+      "title": "Show HN: Goldfish – A –$20 open-source Bitcoin signer from off-the-shelf parts",
+      "url": "https://goldfish.getalby.com/",
+      "source": "hn",
+      "note": "kw=entropy",
+      "points": 7,
+      "comments": 1,
+      "ts": "2026-12-16T07:39",
+      "is_question": false
+    },
+    {
+      "title": "Superconductors achieve room temperature milestone after decades",
+      "url": "https://www.nature.com/articles/d41586-026-04102-y",
+      "source": "hn",
+      "note": "kw=superconductor",
+      "points": 6,
+      "comments": 1,
+      "ts": "2026-12-17T12:09",
+      "is_question": false
+    },
+    {
+      "title": "China scientists make major breakthrough in search of superconductor holy grail",
+      "url": "https://www.independent.co.uk/news/science/room-temperature-superconductor-china-breakthrough-b3104327.html",
+      "source": "hn",
+      "note": "kw=superconductor",
+      "points": 5,
+      "comments": 0,
+      "ts": "2026-12-17T13:37",
+      "is_question": false
+    },
+    {
+      "title": "LLMs Set Alert Thresholds",
+      "url": "https://entropicthoughts.com/llms-set-alert-thresholds",
+      "source": "hn",
+      "note": "kw=entropy",
+      "points": 4,
+      "comments": 0,
+      "ts": "2026-12-15T12:04",
+      "is_question": false
+    },
+    {
+      "title": "Subtraction and Context Entropy in Agent Loops",
+      "url": "https://www.digetiers.com/en/insights/blog/helpful-forgetting-ai-agents-context",
+      "source": "hn",
+      "note": "kw=entropy",
+      "points": 3,
+      "comments": 1,
+      "ts": "2026-12-16T16:28",
+      "is_question": false
+    },
+    {
+      "title": "Superconductors achieve temperature milestone after decades",
+      "url": "https://www.nature.com/articles/d41586-026-04102-y",
+      "source": "hn",
+      "note": "kw=superconductor",
+      "points": 3,
+      "comments": 0,
+      "ts": "2026-12-18T22:23",
+      "is_question": false
+    },
+    {
+      "title": "Show HN: Stanfordbunny.com – a little interactive pop-up shop for nerdy domains",
+      "url": "https://stanfordbunny.com/",
+      "source": "hn",
+      "note": "kw=entropy",
+      "points": 2,
+      "comments": 0,
+      "ts": "2026-12-16T15:39",
+      "is_question": false
+    },
+    {
+      "title": "Show HN: Entrpy – Social Memory for AI",
+      "url": "https://entrpy.dev/explore",
+      "source": "hn",
+      "note": "kw=entropy",
+      "points": 2,
+      "comments": 0,
+      "ts": "2026-12-15T17:31",
+      "is_question": false
+    },
+    {
+      "title": "Happy Makers Day",
+      "url": "https://news.ycombinator.com/item?id=50937945",
+      "source": "hn",
+      "note": "kw=entropy",
+      "points": 1,
+      "comments": 0,
+      "ts": "2026-12-17T16:07",
+      "is_question": false
+    },
+    {
+      "title": "VEIR and the Superconducting Future of AI Data Center Power",
+      "url": "https://www.datacenterfrontier.com/energy/article/55420023/veir-and-the-superconducting-future-of-ai-data-center-power",
+      "source": "hn",
+      "note": "kw=superconductor",
+      "points": 1,
+      "comments": 0,
+      "ts": "2026-12-18T14:15",
+      "is_question": false
+    }
+  ]
+}
