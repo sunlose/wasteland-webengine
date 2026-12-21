@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-21",
+ "entries": [
+  {
+   "slug": "electromagnetic-theater-override",
+   "question": "Following orbital bombardment, could there be a rapid tidal locking of the targeted planet?",
+   "source": "Worldbuilding StackExchange",
+   "source_url": "https://worldbuilding.stackexchange.com/questions/276202/following-orbital-bombardment-could-there-be-a-rapid-tidal-locking-of-the-targe",
+   "heat": "9 points, 3 answers, 879 views, open (SE API recheck 2026-12-21; asked 2026-12-08)",
+   "answer_md": "Every impactor carries angular momentum, so a single large strike can change a planet's spin, but the natural tidal-locking time grows steeply with orbital distance and is usually millions to billions of years. A rapid lock would need an impact mass close to the planet's own rotational angular momentum budget, or a sustained torque far beyond any plausible barrage, so bombardment works better at stripping air, melting crust and resetting surfaces than at braking rotation. In this project the **electromagnetic theater override** is a fictional field-control layer for the arena, while the orbital-mechanics bound above is standard physics and not a claim about real hardware. Related reading: <a href='arena-tripartite-architecture.html'>arena tripartite architecture</a>.",
+   "links": [
+    "arena-tripartite-architecture"
+   ]
+  },
+  {
+   "slug": "floquet-temporal-matter",
+   "question": "How do I make the climates of binary planets radically different?",
+   "source": "Worldbuilding StackExchange",
+   "source_url": "https://worldbuilding.stackexchange.com/questions/277288/how-do-i-make-the-climates-of-binary-planets-radically-different",
+   "heat": "8 points, 3 answers, 655 views, open (SE API recheck 2026-12-21; asked 2026-12-16)",
+   "answer_md": "A planet lit by two stars receives illumination that varies periodically with orbital phase, and when the stars differ in brightness or the orbit is eccentric that forcing produces large seasonal swings. Climate then depends on the ratio of the forcing period to the planet's thermal and ocean response times, plus obliquity and orbital geometry, so two planets in the same binary can end up with very different mean temperatures and season amplitudes. In this project **Floquet temporal matter** borrows the picture of a system driven periodically away from equilibrium, and that material layer is fiction while the orbital forcing and thermal response are standard astrophysics. Related reading: <a href='arena-tripartite-architecture.html'>arena tripartite architecture</a>.",
+   "links": [
+    "arena-tripartite-architecture"
+   ]
+  }
+ ]
+}

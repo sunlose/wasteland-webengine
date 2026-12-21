@@ -1,0 +1,44 @@
+{
+  "slug": "electromagnetic-theater-override",
+  "question": "Following orbital bombardment, could there be a rapid tidal locking of the targeted planet?",
+  "rank": 1,
+  "source": "source: Worldbuilding StackExchange https://worldbuilding.stackexchange.com/questions/276202/following-orbital-bombardment-could-there-be-a-rapid-tidal-locking-of-the-targe, 9 points, 3 answers, 879 views, open (SE API recheck 2026-12-21; asked 2026-12-08; site=worldbuilding",
+  "weight": 50,
+  "relevance": 40,
+  "score": 90,
+  "breakdown": [
+    "队列名次#1 +30",
+    "来源热度 9 → +20",
+    "已有问答答案 +15",
+    "lore 页存在 +10",
+    "答案含站内内链 +8",
+    "问题关键词命中 lore(following,orbital,bombardment) +7"
+  ],
+  "has_answer": true,
+  "date": "2026-12-21",
+  "fallback_date": false,
+  "candidates": 3,
+  "all": [
+    {
+      "slug": "electromagnetic-theater-override",
+      "score": 90,
+      "weight": 50,
+      "relevance": 40,
+      "rank": 1
+    },
+    {
+      "slug": "floquet-temporal-matter",
+      "score": 73,
+      "weight": 40,
+      "relevance": 33,
+      "rank": 2
+    },
+    {
+      "slug": "book",
+      "score": 40,
+      "weight": 40,
+      "relevance": 0,
+      "rank": 3
+    }
+  ]
+}
