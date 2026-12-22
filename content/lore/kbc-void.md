@@ -33,3 +33,5 @@ Until those converge, the honest description is: **a local underdensity is suppo
 In *Shepherd's Wasteland*, the KBC Void is not a curiosity in a survey catalogue; it is the reason the map of the solar neighbourhood is wrong. Navigation systems that assume a smooth background density accumulate positional error the further they reach, and the deeper the story's ships go, the more the correction terms matter.
 
 That is fiction built on a real ambiguity: the same distance errors that make the void hard to measure are what the story turns into a navigational hazard. The novel does not claim the void has been mapped precisely, and it does not claim the Hubble tension has been solved — it uses the uncertainty as terrain.
+
+<!-- Last fresh: 2026-12-22 20:34 UTC -->
