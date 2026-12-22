@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-22",
+ "entries": [
+  {
+   "slug": "artificial-kondo-lattice",
+   "question": "A conductor with a rigid lattice consisting of negative charge carriers and free positive charge carriers?",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/880241/a-conductor-with-a-rigid-lattice-consisting-of-negative-charge-carriers-and-free",
+   "heat": "5 points, 2 answers, 445 views, open (SE API recheck 2026-12-22; asked 2026-12-13; site=physics)",
+   "answer_md": "Real metals are built the other way round: the fixed lattice is made of positively charged ions and the mobile carriers are electrons. A rigid array of negative carriers with free positive carriers would be a low-density electron solid, the Wigner-crystal limit seen in very clean two-dimensional electron gases, and the positive carriers would have to be holes, since positrons annihilate almost immediately inside a solid. Hole-doped Mott and Kondo systems are the closest real analogue, where localized spins and itinerant carriers coexist in one lattice. In this project the **artificial Kondo lattice** is a fictional engineered version of that coexistence, not a claim about a real device. Related reading: <a href='obstructed-atomic-phantom-grid.html'>obstructed atomic phantom grid</a>.",
+   "links": [
+    "obstructed-atomic-phantom-grid"
+   ]
+  },
+  {
+   "slug": "type2-superlattice-radar",
+   "question": "TRIAD with a Sun sensor and magnetometer: which vector comes first, and how much does a weighted Wahba solver help?",
+   "source": "Space Exploration StackExchange",
+   "source_url": "https://space.stackexchange.com/questions/70832/triad-with-a-sun-sensor-and-magnetometer-which-vector-comes-first-and-how-much",
+   "heat": "0 points, 1 answer, 31 views, open (SE API recheck 2026-12-22; asked 2026-12-19; site=space)",
+   "answer_md": "TRIAD needs two non-parallel reference vectors, matches the first one exactly and uses the second only to fix the remaining rotation, so the order decides which axis carries the error. A sun sensor has small angular error while a magnetometer is disturbed by field distortion and thermal drift, so putting the sun vector first and weighting the magnetometer lower is the usual reasoning. A Wahba solver spreads the residual over all measured vectors by weighted least squares through an SVD or q-method solution, which only pays off once there is redundancy or a defensible weight per sensor. In this project the **type-II superlattice radar** is a fictional sensing layer, while the attitude-determination result above is standard spacecraft engineering. Related reading: <a href='artificial-kondo-lattice.html'>artificial kondo lattice</a>.",
+   "links": [
+    "artificial-kondo-lattice"
+   ]
+  }
+ ]
+}

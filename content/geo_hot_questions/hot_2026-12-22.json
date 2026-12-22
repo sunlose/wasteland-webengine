@@ -1,0 +1,150 @@
+{
+ "date": "2026-12-22",
+ "generated": "2026-12-22T02:06:01",
+ "site": "https://parkergenesis008-commits.github.io/wasteland-webengine/",
+ "source_raw": "content/geo_hot_questions/raw_2026-12-22.json",
+ "sources_health": {
+  "stackexchange": 52,
+  "reddit_rss": 0,
+  "hackernews": 12,
+  "dedup": 48,
+  "question_form": 36,
+  "errors": [
+   "reddit/r/singularity: HTTPError HTTP Error 404: Not Found",
+   "reddit/r/postapocalyptic: HTTPError HTTP Error 429: Too Many Requests",
+   "reddit/r/collapse: HTTPError HTTP Error 404: Not Found",
+   "reddit/r/selfpublish: HTTPError HTTP Error 429: Too Many Requests"
+  ],
+  "note": "Reddit 4 个板块全部失败 (2 个 404, 2 个 429) → 该源今日不可用"
+ },
+ "x_tiktok": {
+  "x": "2 次 web_search: 命中 @QuantumStateX 时间晶体帖 (2026-12-03, 互动数拿不到, 未核实) 与 @Jakob_Wahlberg 精细结构常数帖 (民科向, 不采信); 选 1 条候选",
+  "tiktok": "1 次 web_search: @shatterphysics 超固体视频 7717310334461054241, 摘要显示 23h ago, 互动数未核实, 入选 1 条",
+  "verified": "partial"
+ },
+ "heat_verification": "9 条 StackExchange 为本次 api.stackexchange.com 2.3 批量实测 (21 题: score/answer_count/view_count/closed_reason, 落盘 se_recheck_2026-12-22.json, quota 287/286/285), 全部 open; 1 条 Reddit r/HardSciFi 与 1 条 TikTok 互动数均拿不到, 1 条 X 帖日期仅搜索摘要, 未编造任何数值",
+ "dedup_note": "账本 hot_*.json 共 552 条 + qa_*.json 共 110 条; 12-19 与 12-21 已列或已注入题全部剔除 (含 880303, 880306, 880282, 880197, 276205, 879182, 880245, 276202, 277288, 277223, 879174, 277295, 880398, MPIC 稿); 本日 12 条全部来自未收录池",
+ "backlog_note": "今日新题池偏薄: 未收录 SE 题里 5 分以上仅 1 条 (880241); 其余为 12-17 至 12-21 新发低分题 (0-8 分), heat 字段逐条实标分数与浏览, 未伪称全是当日热题",
+ "entries": [
+  {
+   "question": "A conductor with a rigid lattice consisting of negative charge carriers and free positive charge carriers?",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/880241/a-conductor-with-a-rigid-lattice-consisting-of-negative-charge-carriers-and-free",
+   "heat": "5 points, 2 answers, 445 views, open (SE API recheck 2026-12-22; asked 2026-12-13; site=physics)",
+   "why": "5 分 2 答 445 浏览, 新题池里物理向最高分。把晶格与载流子的角色对调, 直接逼出局域与巡游共存的老问题, 是本项目 artificial-kondo-lattice 页的正题。",
+   "map_to": "artificial-kondo-lattice",
+   "answer_angle": "真实层: 普通金属是正离子实构成固定晶格、电子在间隙里巡游; 要让负电荷载体组成刚性晶格, 物理上对应低密度电子固化的 Wigner 晶体极限, 二维电子气在足够清洁低密度下确有观测; 自由正载体在固体里只能是空穴, 不是正电子, 正电子在固体中会迅速与电子湮灭; 空穴掺杂的 Mott 与 Kondo 体系是最近的真实类比, 局域自旋与巡游载流子共存于同一晶格。设定层: Artificial Kondo Lattice 页把局域-巡游共存写成可工程化的虚构点阵, 标 fiction。",
+   "use": "qa 注入主条 -> artificial-kondo-lattice, 内链 obstructed-atomic-phantom-grid"
+  },
+  {
+   "question": "TRIAD with a Sun sensor and magnetometer: which vector comes first, and how much does a weighted Wahba solver help?",
+   "source": "Space Exploration StackExchange",
+   "source_url": "https://space.stackexchange.com/questions/70832/triad-with-a-sun-sensor-and-magnetometer-which-vector-comes-first-and-how-much",
+   "heat": "0 points, 1 answer, 31 views, open (SE API recheck 2026-12-22; asked 2026-12-19; site=space)",
+   "why": "热度低但映射最准, 且 type2-superlattice-radar 页自 10-29 未注入。姿态确定里 TRIAD 的先后顺序与加权最小二乘是可直接科普讲透的工程细节。",
+   "map_to": "type2-superlattice-radar",
+   "answer_angle": "真实层: TRIAD 需要两个不平行参考矢量, 第一个精确配准, 第二个只补剩余旋转, 顺序决定误差落在哪根轴上, 所以太阳敏感器误差小一般放第一, 磁强计受磁场畸变与温度漂移影响放第二; Wahba 问题把所有观测矢量按权重做最小二乘, 可用 SVD 或 Davenport q 方法求解, 有冗余矢量时才比 TRIAD 更稳, 加权才有意义。设定层: Type-II 超晶格雷达页是虚构的被动感知层, 姿态确定与传感器融合属真实航天工程, 标 fiction。",
+   "use": "qa 注入次条 -> type2-superlattice-radar, 内链 artificial-kondo-lattice"
+  },
+  {
+   "question": "Terminal illness possibly resulting from repeated vampire bites over decades",
+   "source": "Worldbuilding StackExchange",
+   "source_url": "https://worldbuilding.stackexchange.com/questions/277303/terminal-illness-possibly-resulting-from-repeated-vampire-bites",
+   "heat": "12 points, 5 answers, 731 views, open (SE API recheck 2026-12-22; asked 2026-12-17; site=worldbuilding)",
+   "why": "12 分 5 答, 本日未收录池分数最高。长期反复创伤加失血的慢性病程题, 卫生与输血医学向, 适合当书里外勤伤情设定的引流长答。",
+   "map_to": "book",
+   "answer_angle": "真实层: 数十年反复失血会先走缺铁性贫血, 多器官低灌注与感染风险叠加; 咬伤本身带来混合菌感染与慢性炎症; 长期结果取决于失血量与恢复周期, 没有单一标准的致死路径。设定层: 书里外勤舰队的创伤分级与慢性伤处置按同一套临床逻辑写, 标 fiction, 不引任何虚构统计。",
+   "use": "引流长答 -> book.html, 不注入 lore 页"
+  },
+  {
+   "question": "Short-term and long-term effects of being bitten and dragged by a wolf",
+   "source": "Worldbuilding StackExchange",
+   "source_url": "https://worldbuilding.stackexchange.com/questions/277293/short-term-and-long-term-effects-of-being-bitten-and-dragged-by-a-wolf",
+   "heat": "11 points, 5 answers, 923 views, open (SE API recheck 2026-12-22; asked 2026-12-17; site=worldbuilding)",
+   "why": "11 分 5 答 923 浏览, 创伤外科硬核题。短时压迫伤, 撕脱, 感染与后期神经损伤都有真实文献可讲, 与 qm-tether-exosuit 的外勤防护设定天然相连。",
+   "map_to": "qm-tether-exosuit",
+   "answer_angle": "真实层: 咬伤是压迫加撕脱的复合伤, 短时风险是动脉损伤, 挤压伤与感染, 长时风险是组织缺损, 瘢痕挛缩与神经功能缺损; 拖拽还会叠加钝性多发伤。设定层: qm-tether-exosuit 的护甲伤口应急分级写成虚构规格, 临床病理属真实经验。",
+   "use": "qm-tether-exosuit 页素材, 不注入"
+  },
+  {
+   "question": "Is it physically possible for a plant species to bear fruit in sub-zero temperatures",
+   "source": "Worldbuilding StackExchange",
+   "source_url": "https://worldbuilding.stackexchange.com/questions/277301/is-it-physically-possible-for-a-plant-species-to-bear-fruit-in-sub-zero-temperatures",
+   "heat": "8 points, 4 answers, 725 views, open (SE API recheck 2026-12-22; asked 2026-12-17; site=worldbuilding)",
+   "why": "8 分 4 答, 低温生物物理题。冰点下细胞水结冰的渗透与表面成核, 抗冻蛋白与过冷液都是真实研究, 可当外勤农业设定的科普入口。",
+   "map_to": "qm-tether-exosuit",
+   "answer_angle": "真实层: 冰点以下果实失水结冰是核心障碍, 植物靠抗冻蛋白, 过冷液与高渗溶质把冰晶成核压住, 但成熟组织的过冷能力有限, 能否结果取决于冰点下能维持多长时间; 真实植物在零下结果只有靠过冷却与胞外结冰策略的个别例子。设定层: qm-tether-exosuit 之外勤口粮与低温栽培写成虚构工程规格, 标 fiction。",
+   "use": "qm-tether-exosuit 页长图素材"
+  },
+  {
+   "question": "Are the tectonics on my world correct?",
+   "source": "Worldbuilding StackExchange",
+   "source_url": "https://worldbuilding.stackexchange.com/questions/277250/are-the-tectonics-on-my-world-correct",
+   "heat": "7 points, 1 answer, 753 views, open (SE API recheck 2026-12-22; asked 2026-12-13; site=worldbuilding)",
+   "why": "7 分 753 浏览, 板块构造自洽性核查题。地幔对流, 板块边界类型与热点轨迹都是可量化判断的, 适合做设定自洽性的范例长答。",
+   "map_to": "book",
+   "answer_angle": "真实层: 板块构造要自洽, 需说明驱动力来自地幔对流与板片重力下沉, 边界类型与俯冲带分布要闭合, 热点轨迹要跟板块运动方向一致, 热量预算与放射性衰变比例不能前后矛盾。设定层: 书里的行星地质按自洽但虚构的尺度表写, 标 fiction。",
+   "use": "引流长答 -> book.html"
+  },
+  {
+   "question": "Why would dragons evolve to get longer?",
+   "source": "Worldbuilding StackExchange",
+   "source_url": "https://worldbuilding.stackexchange.com/questions/277324/why-would-dragons-evolve-to-get-longer",
+   "heat": "7 points, 8 answers, 539 views, open (SE API recheck 2026-12-22; asked 2026-12-19; site=worldbuilding)",
+   "why": "7 分 8 答, 本日回答数最多。体型延长的选择压力题, 涉及流体阻力, 散热表面积与飞行力学, 讨论度高。",
+   "map_to": "book",
+   "answer_angle": "真实层: 体长增加会带来飞行所需的升力面积与结构质量的不同标度, 也会改变散热面积与容积比, 选择压力必须指出具体收益, 如拾取距离, 体型威慑或姿态控制冗余, 否则单说变大没有机制。设定层: 书里的外星生态按虚构谱系描述, 标 fiction。",
+   "use": "引流长答 -> book.html"
+  },
+  {
+   "question": "Where is the flaw in this apparent second-law violation with thermionic electrons in a magnetic field?",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/880408/where-is-the-flaw-in-this-apparent-second-law-violation-with-thermionic-electrons",
+   "heat": "1 point, 1 answer, 60 views, open (SE API recheck 2026-12-22; asked 2026-12-21; site=physics)",
+   "why": "低分但当日新发, 概念干净: 磁场剪裁热电子发射锥被误当成单向阀。适合写磁场不做功与熵账的科普短文。",
+   "map_to": "electromagnetic-theater-override",
+   "answer_angle": "真实层: 磁场不做功, 只把电子轨迹弯成回旋, 强场下垂直磁力线的热电子被磁绝缘挡住, 这是真实热离子转换器要解决的问题; 表观永动漏掉的是电极功函数差, 回流路径与磁绝缘下损失的电流, 熵账仍增。设定层: electromagnetic theater override 把场控电子发射写成虚构战场层, 标 fiction。",
+   "use": "electromagnetic-theater-override 页备选"
+  },
+  {
+   "question": "How do Sun-synchronous missions budget inclination manoeuvres to maintain local time at the ascending node?",
+   "source": "Space Exploration StackExchange",
+   "source_url": "https://space.stackexchange.com/questions/70833/how-do-sun-synchronous-missions-budget-inclination-manoeuvres-to-maintain-local",
+   "heat": "1 point, 0 answers, 28 views, open (SE API recheck 2026-12-22; asked 2026-12-19; site=space)",
+   "why": "零回答的新题, 轨道工程向。太阳同步要求升交点进动率与地球公转匹配, 倾角与高度决定进动, 维护成本可算。",
+   "map_to": "arena-tripartite-architecture",
+   "answer_angle": "真实层: 太阳同步轨道靠地球扁率 J2 摄动产生升交点进动, 要求进动率约为每天 0.99 度, 由倾角与轨道高度共同决定, 偏心率也参与; 倾角修正的 delta-v 按 2v sin(Δi/2) 估算, 低轨速度在 7.5 km/s 量级, 大气阻力掉高还需要重抬升。设定层: arena tripartite architecture 的三体轨道架构是虚构设定, 标 fiction。",
+   "use": "arena-tripartite-architecture 页素材"
+  },
+  {
+   "question": "What if your spaceship didn't move: but the universe brought the target to you? (mass-nullification drive thread)",
+   "source": "Reddit r/HardSciFi",
+   "source_url": "https://reddit.com/r/HardSciFi/comments/1rm11p8/what_if_your_spaceship_didnt_movebut_the_universe",
+   "heat": "互动数与发帖日期拿不到 (web_search 摘要可见正文与评论, reddit 页面直取被拦)",
+   "why": "硬科幻原创设定帖, 直接把零有效质量驱动器当世界观核心, 与本项目 semi-dirac-mass-nullification 页几乎同题; 评论里已有动量守恒的反驳, 天然是双层表述的素材。",
+   "map_to": "semi-dirac-mass-nullification",
+   "answer_angle": "真实层: 有效质量为零的准粒子在真实凝聚态能带里存在, 半狄拉克点就是例子, 但那是晶格布里渊区里的准粒子性质, 不是宏观物体惯性质量归零; 负质量或负能量密度需违反能动条件, 目前没有可实现的物理解; 动量守恒下把 '宇宙把目标拉近' 当成等效变换是坐标重选, 不改变相对运动。设定层: Semi-Dirac mass nullification 页把零有效质量写成虚构能带工程, 标 fiction。",
+   "use": "qa 备选 -> semi-dirac-mass-nullification, 内链 artificial-kondo-lattice"
+  },
+  {
+   "question": "What is a supersolid, a rigid crystal and a frictionless superfluid at the same time?",
+   "source": "TikTok @shatterphysics (video 7717310334461054241)",
+   "source_url": "https://www.tiktok.com/@shatterphysics/video/7717310334461054241",
+   "heat": "搜索摘要显示 23h ago, 互动数与发布日未独立核实, 摘要只出现一个 2 不是点赞数, 未采信",
+   "why": "今日 TikTok 侧唯一命中的量子物态科普视频。超固体同时破缺平移对称与相位对称, 是双层设定很好用的科普钩子。",
+   "map_to": "obstructed-atomic-phantom-grid",
+   "answer_angle": "真实层: 超固体要同时具备晶格的空间有序与超流的相位相干, 即自发破缺两个对称性; 实验上超冷原子与极化激元平台近年有相关报道, 视频里 '2026 年光波导极化激元超固体' 只是摘要措辞, 未核实, 不引用具体数值。设定层: obstructed atomic phantom grid 的间隙电子拓扑态是被写成虚构的工程化设定, 标 fiction。",
+   "use": "TikTok 短文案与 obstructed-atomic-phantom-grid 页素材"
+  },
+  {
+   "question": "What if the fine-structure constant and particle mass ratios emerge from the same recursive geometry? (时间晶体与基本常数两条 X 帖候选)",
+   "source": "X (@QuantumStateX, time crystal post; @Jakob_Wahlberg, fine-structure thread)",
+   "source_url": "https://x.com/QuantumStateX/status/2128526265623691372",
+   "heat": "搜索摘要日期 2026-12-03 (QuantumStateX 帖), 互动数拿不到; 未独立核实",
+   "why": "X 侧 2 次检索只命中 2 条可引用帖, 其中时间晶体帖与本项目 floquet-temporal-matter 页同题; 另一条常数几何帖是民科向, 不采信结论。",
+   "map_to": "floquet-temporal-matter",
+   "answer_angle": "真实层: 时间晶体是离散时间平移对称自发破缺的物态, 已在周期驱动的里德堡原子与自旋体系等平台观测; 无驱动基态时间晶体长期受 no-go 定理限制, 2026-12-08 arXiv:2612.13670 (Chernodub 与 Wilczek) 用负惯性矩的模型尝试绕开, 属尚未实验验证的理论预印本。设定层: Floquet temporal matter 页把周期驱动材料写成虚构设定, 标 fiction。",
+   "use": "floquet-temporal-matter 页备选"
+  }
+ ]
+}

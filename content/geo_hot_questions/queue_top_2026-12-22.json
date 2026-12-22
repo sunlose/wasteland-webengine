@@ -1,0 +1,43 @@
+{
+  "slug": "artificial-kondo-lattice",
+  "question": "A conductor with a rigid lattice consisting of negative charge carriers and free positive charge carriers?",
+  "rank": 1,
+  "source": "source: Physics StackExchange https://physics.stackexchange.com/questions/880241/a-conductor-with-a-rigid-lattice-consisting-of-negative-charge-carriers-and-free, 5 分 / 2 答 / 445 浏览, open, SE API 2026-12-22 实测, asked 2026-12-13",
+  "weight": 30,
+  "relevance": 40,
+  "score": 70,
+  "breakdown": [
+    "队列名次#1 +30",
+    "已有问答答案 +15",
+    "lore 页存在 +10",
+    "答案含站内内链 +8",
+    "问题关键词命中 lore(conductor,rigid,lattice) +7"
+  ],
+  "has_answer": true,
+  "date": "2026-12-22",
+  "fallback_date": false,
+  "candidates": 3,
+  "all": [
+    {
+      "slug": "artificial-kondo-lattice",
+      "score": 70,
+      "weight": 30,
+      "relevance": 40,
+      "rank": 1
+    },
+    {
+      "slug": "type2-superlattice-radar",
+      "score": 53,
+      "weight": 20,
+      "relevance": 33,
+      "rank": 2
+    },
+    {
+      "slug": "book",
+      "score": 27,
+      "weight": 20,
+      "relevance": 7,
+      "rank": 3
+    }
+  ]
+}
