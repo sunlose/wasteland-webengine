@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-23",
+ "entries": [
+  {
+   "slug": "arena-tripartite-architecture",
+   "question": "From local gauge $\\mathbb{Z}_2$ invariance to Kitaev honeycomb spin liquid model",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/880369/from-local-gauge-mathbbz-2-invariance-to-kitaev-honeycomb-spin-liquid-model",
+   "heat": "1 point, 1 answer, 106 views, open (SE API recheck 2026-12-23, quota 282/281/280; asked 2026-12-19; site=physics)",
+   "answer_md": "In Kitaev's honeycomb model each spin-1/2 is written as four Majorana operators with a local constraint, and the bond-dependent couplings become static Z2 gauge fields on the links. The flux operator on every hexagon commutes with the Hamiltonian, so the model is solved sector by sector, and in the vortex-free sector the remaining Majorana fermions see a static Z2 field and form a gapless Dirac cone. A Zeeman field opens that gap and produces non-Abelian Ising anyons, which is why this is the standard exactly solvable example of a Z2 spin liquid with fractionalized excitations. A derivation from a free-fermion Lagrangian that covers every gapped and gapless phase is a research-level question, not textbook material. In this project the **tripartite Computational Arena** is a fictional architecture built on anyons, braiding and Majorana modes. Related reading: <a href='artificial-kondo-lattice.html'>artificial Kondo lattice</a>.",
+   "links": [
+    "artificial-kondo-lattice"
+   ]
+  },
+  {
+   "slug": "semi-dirac-mass-nullification",
+   "question": "Understanding the crystal momentum from wave perspective in semiclassical approximation",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/880261/understanding-the-crystal-momentum-from-wave-perspective-in-semiclassical-approximation",
+   "heat": "3 points, 1 answer, 419 views, open (SE API recheck 2026-12-23; asked 2026-12-14; site=physics)",
+   "answer_md": "**Crystal momentum** is not mechanical momentum: it is the quantum number of discrete lattice translations, so Bloch's theorem gives a wavepacket a group velocity equal to (1/hbar) dE/dk. In the semiclassical approximation an external force changes hbar k at the rate set by that force, while the band structure supplies the effective-mass tensor that links k to real-space acceleration. Crystal momentum is defined only up to a reciprocal-lattice vector and is carried by the whole periodic lattice, not by the electron alone. In this project **semi-Dirac fermions**, quasiparticles with a linear dispersion along one axis and quadratic along the other, are the real starting point, and the mass-nullification layer built on them is explicitly fiction: a zero effective mass inside a crystal never makes a macroscopic object lighter. Related reading: <a href='artificial-kondo-lattice.html'>artificial Kondo lattice</a>.",
+   "links": [
+    "artificial-kondo-lattice"
+   ]
+  }
+ ]
+}

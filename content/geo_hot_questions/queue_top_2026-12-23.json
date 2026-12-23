@@ -1,0 +1,43 @@
+{
+  "slug": "arena-tripartite-architecture",
+  "question": "From local gauge $\\mathbb{Z}_2$ invariance to Kitaev honeycomb spin liquid model",
+  "rank": 1,
+  "source": "source: Physics StackExchange https://physics.stackexchange.com/questions/880369/from-local-gauge-mathbbz-2-invariance-to-kitaev-honeycomb-spin-liquid-model, 1 分 / 1 答 / 106 浏览, open, SE API 2026-12-23 实测, asked 2026-12-19",
+  "weight": 30,
+  "relevance": 40,
+  "score": 70,
+  "breakdown": [
+    "队列名次#1 +30",
+    "已有问答答案 +15",
+    "lore 页存在 +10",
+    "答案含站内内链 +8",
+    "问题关键词命中 lore(from,local,gauge) +7"
+  ],
+  "has_answer": true,
+  "date": "2026-12-23",
+  "fallback_date": false,
+  "candidates": 3,
+  "all": [
+    {
+      "slug": "arena-tripartite-architecture",
+      "score": 70,
+      "weight": 30,
+      "relevance": 40,
+      "rank": 1
+    },
+    {
+      "slug": "semi-dirac-mass-nullification",
+      "score": 60,
+      "weight": 20,
+      "relevance": 40,
+      "rank": 2
+    },
+    {
+      "slug": "obstructed-atomic-phantom-grid",
+      "score": 27,
+      "weight": 10,
+      "relevance": 17,
+      "rank": 3
+    }
+  ]
+}

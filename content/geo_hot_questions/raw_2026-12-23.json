@@ -1,0 +1,449 @@
+{
+  "_ts": "2026-12-23T02:44:01.078158",
+  "_date": "2026-12-23",
+  "counts": {
+    "stackexchange": 50,
+    "reddit_rss": 0,
+    "hackernews": 8,
+    "questions": 35,
+    "total": 43
+  },
+  "errors": [
+    "reddit/r/postapocalyptic: HTTPError HTTP Error 404: Not Found",
+    "reddit/r/collapse: HTTPError HTTP Error 429: Too Many Requests",
+    "reddit/r/selfpublish: HTTPError HTTP Error 429: Too Many Requests",
+    "reddit/r/printSF: HTTPError HTTP Error 429: Too Many Requests"
+  ],
+  "candidates": [
+    {
+      "title": "Can a paper plane survive atmospheric reentry from orbit, e.g. the ISS?",
+      "url": "https://physics.stackexchange.com/questions/880303/can-a-paper-plane-survive-atmospheric-reentry-from-orbit-e-g-the-iss",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 23,
+      "comments": 3,
+      "ts": "2026-12-15T18:14",
+      "is_question": true
+    },
+    {
+      "title": "Why does heavy water have a smaller refractive index than light water?",
+      "url": "https://physics.stackexchange.com/questions/880306/why-does-heavy-water-have-a-smaller-refractive-index-than-light-water",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 16,
+      "comments": 2,
+      "ts": "2026-12-15T19:07",
+      "is_question": true
+    },
+    {
+      "title": "What would happen to a potato if it was in outer space?",
+      "url": "https://physics.stackexchange.com/questions/880282/what-would-happen-to-a-potato-if-it-was-in-outer-space",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 14,
+      "comments": 2,
+      "ts": "2026-12-15T02:17",
+      "is_question": true
+    },
+    {
+      "title": "Terminal illness possibly resulting from repeated vampire bites over decades",
+      "url": "https://worldbuilding.stackexchange.com/questions/277303/terminal-illness-possibly-resulting-from-repeated-vampire-bites-over-decades",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": 12,
+      "comments": 5,
+      "ts": "2026-12-17T20:28",
+      "is_question": true
+    },
+    {
+      "title": "Short-term and long-term effects of being bitten and dragged by a wolf",
+      "url": "https://worldbuilding.stackexchange.com/questions/277293/short-term-and-long-term-effects-of-being-bitten-and-dragged-by-a-wolf",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": 11,
+      "comments": 5,
+      "ts": "2026-12-17T05:43",
+      "is_question": true
+    },
+    {
+      "title": "Why would dragons evolve to get longer?",
+      "url": "https://worldbuilding.stackexchange.com/questions/277324/why-would-dragons-evolve-to-get-longer",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": 8,
+      "comments": 9,
+      "ts": "2026-12-19T16:59",
+      "is_question": true
+    },
+    {
+      "title": "Does hot tea cool faster if you dunk a biscuit in it?",
+      "url": "https://physics.stackexchange.com/questions/880197/does-hot-tea-cool-faster-if-you-dunk-a-biscuit-in-it",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 11,
+      "comments": 3,
+      "ts": "2026-12-10T01:32",
+      "is_question": true
+    },
+    {
+      "title": "Help developing a navigational tool for a disc world",
+      "url": "https://worldbuilding.stackexchange.com/questions/276205/help-developing-a-navigational-tool-for-a-disc-world",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": 7,
+      "comments": 9,
+      "ts": "2026-12-09T04:15",
+      "is_question": true
+    },
+    {
+      "title": "Is it physically possible for a plant species to bear fruit in sub-zero temperatures",
+      "url": "https://worldbuilding.stackexchange.com/questions/277301/is-it-physically-possible-for-a-plant-species-to-bear-fruit-in-sub-zero-temperat",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": 9,
+      "comments": 4,
+      "ts": "2026-12-17T17:26",
+      "is_question": true
+    },
+    {
+      "title": "How does the oscillatory amplitude of water in a cup vary with the depth of the cup?",
+      "url": "https://physics.stackexchange.com/questions/879182/how-does-the-oscillatory-amplitude-of-water-in-a-cup-vary-with-the-depth-of-the",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 10,
+      "comments": 2,
+      "ts": "2026-12-09T08:55",
+      "is_question": true
+    },
+    {
+      "title": "Visualising the Retrograde motion of Mars",
+      "url": "https://physics.stackexchange.com/questions/880245/visualising-the-retrograde-motion-of-mars",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 10,
+      "comments": 1,
+      "ts": "2026-12-13T18:55",
+      "is_question": true
+    },
+    {
+      "title": "Following orbital bombardment, could there be a rapid tidal locking of the targeted planet?",
+      "url": "https://worldbuilding.stackexchange.com/questions/276202/following-orbital-bombardment-could-there-be-a-rapid-tidal-locking-of-the-targe",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": 9,
+      "comments": 3,
+      "ts": "2026-12-08T21:22",
+      "is_question": true
+    },
+    {
+      "title": "Trying to find a suitable location for a tropical island inhabited mainly by English-speakers",
+      "url": "https://worldbuilding.stackexchange.com/questions/277269/trying-to-find-a-suitable-location-for-a-tropical-island-inhabited-mainly-by-eng",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": 8,
+      "comments": 3,
+      "ts": "2026-12-14T23:34",
+      "is_question": true
+    },
+    {
+      "title": "How do I make the climates of binary planets radically different?",
+      "url": "https://worldbuilding.stackexchange.com/questions/277288/how-do-i-make-the-climates-of-binary-planets-radically-different",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": 8,
+      "comments": 3,
+      "ts": "2026-12-16T19:19",
+      "is_question": true
+    },
+    {
+      "title": "What can cause &quot;Don&#39;t shoot until you can see the whites of their eyes&quot; to be a standing order on both sides of a &#39;modern day&#39; conflict?",
+      "url": "https://worldbuilding.stackexchange.com/questions/277335/what-can-cause-dont-shoot-until-you-can-see-the-whites-of-their-eyes-to-be-a",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": 3,
+      "comments": 8,
+      "ts": "2026-12-21T03:04",
+      "is_question": true
+    },
+    {
+      "title": "Could high atmosphere high speed winds evenly distribute heat across a tidaly locked planet?",
+      "url": "https://worldbuilding.stackexchange.com/questions/277223/could-high-atmosphere-high-speed-winds-evenly-distribute-heat-across-a-tidaly-lo",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观·科学依据类 · #science-based",
+      "points": 6,
+      "comments": 2,
+      "ts": "2026-12-11T14:47",
+      "is_question": true
+    },
+    {
+      "title": "Methods for Quickly Traversing an Orbital Ring",
+      "url": "https://worldbuilding.stackexchange.com/questions/277295/methods-for-quickly-traversing-an-orbital-ring",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观·科学依据类 · #science-based",
+      "points": 5,
+      "comments": 3,
+      "ts": "2026-12-17T07:10",
+      "is_question": true
+    },
+    {
+      "title": "A conductor with a rigid lattice consisting of negative charge carriers and free positive charge carriers?",
+      "url": "https://physics.stackexchange.com/questions/880241/a-conductor-with-a-rigid-lattice-consisting-of-negative-charge-carriers-and-free",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 5,
+      "comments": 2,
+      "ts": "2026-12-13T13:27",
+      "is_question": true
+    },
+    {
+      "title": "What is a Schwarzschild observer?",
+      "url": "https://physics.stackexchange.com/questions/880335/what-is-a-schwarzschild-observer",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 5,
+      "comments": 2,
+      "ts": "2026-12-17T02:11",
+      "is_question": true
+    },
+    {
+      "title": "Speculative evolution - what comes after mammals",
+      "url": "https://worldbuilding.stackexchange.com/questions/277231/speculative-evolution-what-comes-after-mammals",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观·科学依据类 · #science-based",
+      "points": 4,
+      "comments": 4,
+      "ts": "2026-12-12T18:12",
+      "is_question": true
+    },
+    {
+      "title": "How can historians from the future only observe and report with a clear conscience?",
+      "url": "https://worldbuilding.stackexchange.com/questions/277345/how-can-historians-from-the-future-only-observe-and-report-with-a-clear-conscien",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": 2,
+      "comments": 7,
+      "ts": "2026-12-22T03:54",
+      "is_question": true
+    },
+    {
+      "title": "Where is the flaw in this apparent second-law violation with thermionic electrons in a magnetic field?",
+      "url": "https://physics.stackexchange.com/questions/880408/where-is-the-flaw-in-this-apparent-second-law-violation-with-thermionic-electron",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 2,
+      "comments": 1,
+      "ts": "2026-12-21T13:36",
+      "is_question": true
+    },
+    {
+      "title": "Which path would this world&#39;s ITCZ follow?",
+      "url": "https://worldbuilding.stackexchange.com/questions/277298/which-path-would-this-worlds-itcz-follow",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观·科学依据类 · #science-based",
+      "points": 1,
+      "comments": 0,
+      "ts": "2026-12-17T13:22",
+      "is_question": true
+    },
+    {
+      "title": "How do Sun-synchronous missions budget inclination manoeuvres to maintain local time at the ascending node?",
+      "url": "https://space.stackexchange.com/questions/70833/how-do-sun-synchronous-missions-budget-inclination-manoeuvres-to-maintain-local",
+      "source": "stackexchange/space",
+      "note": "航天/天文问答(高票)",
+      "points": 1,
+      "comments": 0,
+      "ts": "2026-12-19T15:28",
+      "is_question": true
+    },
+    {
+      "title": "Ghosting Image Issue and unwanted reflection in AR optic design",
+      "url": "https://physics.stackexchange.com/questions/880403/ghosting-image-issue-and-unwanted-reflection-in-ar-optic-design",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 0,
+      "comments": 0,
+      "ts": "2026-12-21T01:55",
+      "is_question": true
+    },
+    {
+      "title": "What are some good conceptual mechanics problems for an advanced high school class?",
+      "url": "https://physics.stackexchange.com/questions/880402/what-are-some-good-conceptual-mechanics-problems-for-an-advanced-high-school-cla",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 0,
+      "comments": 0,
+      "ts": "2026-12-21T00:20",
+      "is_question": true
+    },
+    {
+      "title": "How would life on other inhabitable planets be different from ours?",
+      "url": "https://worldbuilding.stackexchange.com/questions/277334/how-would-life-on-other-inhabitable-planets-be-different-from-ours",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": -1,
+      "comments": 1,
+      "ts": "2026-12-20T20:09",
+      "is_question": true
+    },
+    {
+      "title": "An m class planet in a different universe, with a sun and three moons",
+      "url": "https://worldbuilding.stackexchange.com/questions/277308/an-m-class-planet-in-a-different-universe-with-a-sun-and-three-moons",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": -1,
+      "comments": 0,
+      "ts": "2026-12-18T03:10",
+      "is_question": true
+    },
+    {
+      "title": "When can a Galilean boost recover an electromagnetic &quot;ether frame&quot;?",
+      "url": "https://physics.stackexchange.com/questions/880415/when-can-a-galilean-boost-recover-an-electromagnetic-ether-frame",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": -1,
+      "comments": 0,
+      "ts": "2026-12-21T18:18",
+      "is_question": true
+    },
+    {
+      "title": "Work done by atmosphere",
+      "url": "https://physics.stackexchange.com/questions/880414/work-done-by-atmosphere",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": -1,
+      "comments": 0,
+      "ts": "2026-12-21T18:17",
+      "is_question": true
+    },
+    {
+      "title": "Difference between stories of relationship between handicapped person marriage parents and inheritance",
+      "url": "https://worldbuilding.stackexchange.com/questions/277323/difference-between-stories-of-relationship-between-handicapped-person-marriage-p",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": -2,
+      "comments": 0,
+      "ts": "2026-12-19T16:25",
+      "is_question": true
+    },
+    {
+      "title": "Where &amp; what is inertia in a physical &amp; conceptual sense?",
+      "url": "https://physics.stackexchange.com/questions/880425/where-what-is-inertia-in-a-physical-conceptual-sense",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": -3,
+      "comments": 1,
+      "ts": "2026-12-22T15:36",
+      "is_question": true
+    },
+    {
+      "title": "Can we use super glue to seal the broken hull of the spacecraft?",
+      "url": "https://space.stackexchange.com/questions/70823/can-we-use-super-glue-to-seal-the-broken-hull-of-the-spacecraft",
+      "source": "stackexchange/space",
+      "note": "航天/天文问答(高票)",
+      "points": -4,
+      "comments": 0,
+      "ts": "2026-12-10T09:00",
+      "is_question": true
+    },
+    {
+      "title": "Nonperturbative renormalized coupling $\\phi^4$ in $d=3,4$",
+      "url": "https://physics.stackexchange.com/questions/880416/nonperturbative-renormalized-coupling-phi4-in-d-3-4",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": -5,
+      "comments": 0,
+      "ts": "2026-12-21T18:27",
+      "is_question": true
+    },
+    {
+      "title": "A SMALL PROBLEM I FEEL WITH PHOTO ELECTRIC EFFECT",
+      "url": "https://physics.stackexchange.com/questions/880412/a-small-problem-i-feel-with-photo-electric-effect",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": -7,
+      "comments": 0,
+      "ts": "2026-12-21T18:04",
+      "is_question": true
+    },
+    {
+      "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+      "url": "https://news.ycombinator.com/item?id=50983558",
+      "source": "hn",
+      "note": "kw=entropy",
+      "points": 121,
+      "comments": 48,
+      "ts": "2026-12-21T00:30",
+      "is_question": false
+    },
+    {
+      "title": "I though AI could build anything and I was happy to be wrong",
+      "url": "https://news.ycombinator.com/item?id=50984099",
+      "source": "hn",
+      "note": "kw=entropy",
+      "points": 20,
+      "comments": 17,
+      "ts": "2026-12-21T01:39",
+      "is_question": false
+    },
+    {
+      "title": "Blackbox: A live benchmark for autonomous offensive-security agents",
+      "url": "https://blackbox.entropicsystems.net/",
+      "source": "hn",
+      "note": "kw=entropy",
+      "points": 3,
+      "comments": 0,
+      "ts": "2026-12-19T03:16",
+      "is_question": false
+    },
+    {
+      "title": "Superconductors achieve temperature milestone after decades",
+      "url": "https://www.nature.com/articles/d41586-026-04102-y",
+      "source": "hn",
+      "note": "kw=superconductor",
+      "points": 3,
+      "comments": 0,
+      "ts": "2026-12-18T22:23",
+      "is_question": false
+    },
+    {
+      "title": "VC Time Travelling in Emacs",
+      "url": "https://entropicthoughts.com/time-travelling-with-vc-mode",
+      "source": "hn",
+      "note": "kw=entropy",
+      "points": 2,
+      "comments": 0,
+      "ts": "2026-12-22T11:57",
+      "is_question": false
+    },
+    {
+      "title": "Shell.app – Shopify's attempt at malleable software",
+      "url": "https://shell.app/",
+      "source": "hn",
+      "note": "kw=entropy",
+      "points": 1,
+      "comments": 1,
+      "ts": "2026-12-21T17:06",
+      "is_question": false
+    },
+    {
+      "title": "Tell HN: Read \"Valuable Humans in Transit\", Qntm",
+      "url": "https://news.ycombinator.com/item?id=50990615",
+      "source": "hn",
+      "note": "kw=AI consciousness",
+      "points": 1,
+      "comments": 1,
+      "ts": "2026-12-21T13:52",
+      "is_question": false
+    },
+    {
+      "title": "The Determinants of and Returns to Entrepreneurship [pdf]",
+      "url": "https://owenzidar.com/files/papers/cdsvzz-creating-new-businesses-compressed.pdf",
+      "source": "hn",
+      "note": "kw=entropy",
+      "points": 1,
+      "comments": 0,
+      "ts": "2026-12-18T16:17",
+      "is_question": false
+    }
+  ]
+}
