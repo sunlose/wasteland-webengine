@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-24",
+ "entries": [
+  {
+   "slug": "kpz-reality-rendering",
+   "question": "Are background starfields depicted accurately in popular science fiction?",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/880305/are-background-starfields-depicted-accurately-in-popular-science-fiction",
+   "heat": "0 分 / 1 答 / 128 浏览, open, SE API 2026-12-24 实测, asked 2026-12-15",
+   "answer_md": "Real astrophotography and film renders differ from the sky the eye sees, because a camera integrates light for seconds or minutes and then stretches the contrast, so nebula colors and dense starfields are exaggerations of a dim scene. A dark-sky naked-eye view holds only a few thousand stars, the Milky Way reads as a faint band rather than a painted cloud, stars do not twinkle outside the atmosphere, and the spikes on bright stars are artifacts of the telescope rather than something present in the sky. Popular science fiction also compresses distances so the background looks busier behind a spacecraft than any real viewpoint would. In this project **KPZ reality rendering** is the fictional layer that treats a rendered scene as a physical field that can be reshaped, and it is declared setting material, not a claim about real imaging. Related reading: <a href='holographic-kpz-projection.html'>holographic KPZ projection</a>.",
+   "links": [
+    "holographic-kpz-projection"
+   ]
+  },
+  {
+   "slug": "qm-tether-exosuit",
+   "question": "What were the margins on breathable air and fuel cell fuel in an Apollo lunar landing mission?",
+   "source": "Space Exploration StackExchange",
+   "source_url": "https://space.stackexchange.com/questions/70842/what-were-the-margins-on-breathable-air-and-fuel-cell-fuel-in-an-apollo-lunar-la",
+   "heat": "4 分 / 0 答 / 37 浏览, open, SE API 2026-12-24 实测, asked 2026-12-22",
+   "answer_md": "Apollo mission planning carried formal consumable budgets for oxygen, water, propellant and electrical power, and the lunar module split those supplies between the descent and ascent stages because the descent stage stayed on the surface. Electrical power for the descent stage came from fuel cells while the ascent stage ran on batteries, so the margin question is really two separate budget books tied to one crew timeline. The exact tank and cell numbers live in the mission planning documents rather than in popular summaries, and Apollo 13 became the standard case study of what happens when a failure eats the margin. In this project the **QM tether exosuit** is the fictional layer that borrows the idea of hard consumable budgets and closes them with a hypothetical active tether. Related reading: <a href='arena-tripartite-architecture.html'>tripartite arena architecture</a>.",
+   "links": [
+    "arena-tripartite-architecture"
+   ]
+  }
+ ]
+}

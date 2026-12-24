@@ -1,0 +1,306 @@
+{
+ "physics": [
+  {
+   "tags": [
+    "electric-circuits",
+    "voltage",
+    "semiconductor-physics",
+    "photoelectric-effect",
+    "solar-cells"
+   ],
+   "owner": {
+    "account_id": 12196633,
+    "reputation": 127,
+    "user_id": 314388,
+    "user_type": "registered",
+    "profile_image": "https://i.sstatic.net/TvFIm.jpg?s=256",
+    "display_name": "FlatAssembler",
+    "link": "https://physics.stackexchange.com/users/314388/flatassembler"
+   },
+   "is_answered": true,
+   "view_count": 21,
+   "accepted_answer_id": 880444,
+   "answer_count": 1,
+   "score": 0,
+   "last_activity_date": 1798046357,
+   "creation_date": 1798045292,
+   "last_edit_date": 1798045973,
+   "question_id": 880442,
+   "content_license": "CC BY-SA 4.0",
+   "link": "https://physics.stackexchange.com/questions/880442/why-cannot-the-solar-panels-simply-control-the-voltage-by-putting-an-uv-filter-o",
+   "title": "Why cannot the solar panels simply control the voltage by putting an UV filter on top of them?"
+  },
+  {
+   "tags": [
+    "fluid-dynamics",
+    "rotational-dynamics",
+    "flow",
+    "centrifugal-force",
+    "viscosity"
+   ],
+   "owner": {
+    "account_id": 4283453,
+    "reputation": 21165,
+    "user_id": 93729,
+    "user_type": "registered",
+    "profile_image": "https://www.gravatar.com/avatar/3c899dd74335891c2c8c098dc008840f?s=256&d=identicon&r=PG&f=y&so-version=2",
+    "display_name": "AccidentalTaylorExpansion",
+    "link": "https://physics.stackexchange.com/users/93729/accidentaltaylorexpansion"
+   },
+   "is_answered": false,
+   "view_count": 46,
+   "answer_count": 2,
+   "score": 3,
+   "last_activity_date": 1798041106,
+   "creation_date": 1798023929,
+   "last_edit_date": 1798041106,
+   "question_id": 880436,
+   "content_license": "CC BY-SA 4.0",
+   "link": "https://physics.stackexchange.com/questions/880436/why-does-spin-coating-produce-level-surfaces",
+   "title": "Why does spin coating produce level surfaces?"
+  },
+  {
+   "tags": [
+    "thermodynamics",
+    "magnetic-fields",
+    "entropy"
+   ],
+   "owner": {
+    "account_id": 45053202,
+    "reputation": 39,
+    "user_id": 600150,
+    "user_type": "registered",
+    "profile_image": "https://www.gravatar.com/avatar/7a6c304cdb4a58f9288af2a2df1f32f4?s=256&d=identicon&r=PG&f=y&so-version=2",
+    "display_name": "yurisvb",
+    "link": "https://physics.stackexchange.com/users/600150/yurisvb"
+   },
+   "is_answered": true,
+   "view_count": 396,
+   "answer_count": 1,
+   "score": 3,
+   "last_activity_date": 1797956634,
+   "creation_date": 1797860205,
+   "last_edit_date": 1797956634,
+   "question_id": 880408,
+   "content_license": "CC BY-SA 4.0",
+   "link": "https://physics.stackexchange.com/questions/880408/where-is-the-flaw-in-this-apparent-second-law-violation-with-thermionic-electron",
+   "title": "Where is the flaw in this apparent second-law violation with thermionic electrons in a magnetic field?"
+  },
+  {
+   "tags": [
+    "quantum-mechanics",
+    "statistical-mechanics",
+    "x-rays",
+    "photonics"
+   ],
+   "owner": {
+    "account_id": 13820989,
+    "reputation": 3613,
+    "user_id": 209383,
+    "user_type": "registered",
+    "profile_image": "https://i.sstatic.net/sCksl.jpg?s=256",
+    "display_name": "ShoutOutAndCalculate",
+    "link": "https://physics.stackexchange.com/users/209383/shoutoutandcalculate"
+   },
+   "is_answered": false,
+   "view_count": 45,
+   "answer_count": 0,
+   "score": 1,
+   "last_activity_date": 1797775721,
+   "creation_date": 1797775721,
+   "question_id": 880395,
+   "content_license": "CC BY-SA 4.0",
+   "link": "https://physics.stackexchange.com/questions/880395/explain-the-engineering-challange-from-soft-x-ray-to-hard-x-ray-lithography",
+   "title": "Explain the engineering challange from soft x-ray to hard x-ray lithography"
+  },
+  {
+   "tags": [
+    "nuclear-physics",
+    "radiation"
+   ],
+   "owner": {
+    "account_id": 2048637,
+    "reputation": 163,
+    "user_id": 203282,
+    "user_type": "registered",
+    "profile_image": "https://www.gravatar.com/avatar/3c400be9ca62d6b8245c19b065148666?s=256&d=identicon&r=PG",
+    "display_name": "Stu Smith",
+    "link": "https://physics.stackexchange.com/users/203282/stu-smith"
+   },
+   "is_answered": false,
+   "view_count": 61,
+   "answer_count": 0,
+   "score": 1,
+   "last_activity_date": 1797756193,
+   "creation_date": 1797754072,
+   "last_edit_date": 1797756193,
+   "question_id": 880392,
+   "content_license": "CC BY-SA 4.0",
+   "link": "https://physics.stackexchange.com/questions/880392/alpha-particles-trying-to-understand-the-difference-between-penetrating-ability",
+   "title": "Alpha particles: trying to understand the difference between penetrating ability and ionizing ability"
+  },
+  {
+   "tags": [
+    "special-relativity",
+    "spacetime",
+    "reference-frames",
+    "inertial-frames",
+    "galilean-relativity"
+   ],
+   "owner": {
+    "account_id": 5896219,
+    "reputation": 2734,
+    "user_id": 89952,
+    "user_type": "registered",
+    "accept_rate": 50,
+    "profile_image": "https://www.gravatar.com/avatar/ae9941ed29af47770740a8d9fdf7adc5?s=256&d=identicon&r=PG&f=y&so-version=2",
+    "display_name": "Markus Klyver",
+    "link": "https://physics.stackexchange.com/users/89952/markus-klyver"
+   },
+   "is_answered": true,
+   "view_count": 412,
+   "answer_count": 2,
+   "score": 3,
+   "last_activity_date": 1797706564,
+   "creation_date": 1797691536,
+   "last_edit_date": 1797694901,
+   "question_id": 880379,
+   "content_license": "CC BY-SA 4.0",
+   "link": "https://physics.stackexchange.com/questions/880379/is-a-galilean-transformation-in-a-riemann-flat-universe-still-inertial",
+   "title": "Is a Galilean transformation in a Riemann flat universe still &quot;inertial&quot;?"
+  },
+  {
+   "tags": [
+    "thermodynamics",
+    "thermal-radiation"
+   ],
+   "owner": {
+    "account_id": 41842619,
+    "reputation": 63,
+    "user_id": 513930,
+    "user_type": "registered",
+    "profile_image": "https://www.gravatar.com/avatar/3bed9bf5d3859cbe79f2492aa65930b2?s=256&d=identicon&r=PG&f=y&so-version=2",
+    "display_name": "Red Eagle",
+    "link": "https://physics.stackexchange.com/users/513930/red-eagle"
+   },
+   "is_answered": false,
+   "view_count": 49,
+   "answer_count": 0,
+   "score": 0,
+   "last_activity_date": 1797687850,
+   "creation_date": 1797687850,
+   "question_id": 880375,
+   "content_license": "CC BY-SA 4.0",
+   "link": "https://physics.stackexchange.com/questions/880375/how-big-radiator-must-be-for-heat-based-generator-on-theoretical-space-ship-per",
+   "title": "How big radiator must be for heat-based generator on theoretical space ship per unit of power?"
+  },
+  {
+   "tags": [
+    "causality",
+    "classical-field-theory",
+    "bells-inequality"
+   ],
+   "owner": {
+    "account_id": 29829000,
+    "reputation": 25,
+    "user_id": 582987,
+    "user_type": "registered",
+    "profile_image": "https://lh3.googleusercontent.com/a/ACg8ocJnHxLwebm0xvqrpkMbVoQ_4lTo89-ZfvJw50U8ZYZmUw=k-s256",
+    "display_name": "Sougata Ghosh",
+    "link": "https://physics.stackexchange.com/users/582987/sougata-ghosh"
+   },
+   "is_answered": true,
+   "view_count": 89,
+   "accepted_answer_id": 880329,
+   "answer_count": 1,
+   "score": 1,
+   "last_activity_date": 1797452858,
+   "creation_date": 1797414530,
+   "last_edit_date": 1797415392,
+   "question_id": 880319,
+   "content_license": "CC BY-SA 4.0",
+   "link": "https://physics.stackexchange.com/questions/880319/bells-local-causality-for-random-fields-why-doesnt-the-common-past-overlap-sc",
+   "title": "Bell&#39;s local causality for random fields: why doesn&#39;t the common-past overlap screen off the two wings?"
+  },
+  {
+   "tags": [
+    "astronomy",
+    "galaxies",
+    "visualization"
+   ],
+   "owner": {
+    "account_id": 13933679,
+    "reputation": 1064,
+    "user_id": 249165,
+    "user_type": "registered",
+    "profile_image": "https://lh6.googleusercontent.com/-Li66VYt7GRc/AAAAAAAAAAI/AAAAAAAABTA/94x9B9bEMmY/s256-rj/photo.jpg",
+    "display_name": "Eric Baird",
+    "link": "https://physics.stackexchange.com/users/249165/eric-baird"
+   },
+   "is_answered": true,
+   "view_count": 128,
+   "answer_count": 1,
+   "score": 0,
+   "last_activity_date": 1797448949,
+   "creation_date": 1797361127,
+   "last_edit_date": 1797368527,
+   "question_id": 880305,
+   "content_license": "CC BY-SA 4.0",
+   "link": "https://physics.stackexchange.com/questions/880305/are-background-starfields-depicted-accurately-in-popular-science-fiction",
+   "title": "Are background starfields depicted accurately in popular science fiction?"
+  }
+ ],
+ "worldbuilding": [
+  {
+   "tags": [
+    "science-based",
+    "climate"
+   ],
+   "owner": {
+    "account_id": 41312099,
+    "reputation": 6095,
+    "user_id": 128063,
+    "user_type": "registered",
+    "profile_image": "https://www.gravatar.com/avatar/816e37a670dcf226b02d87f027153b3f?s=256&d=identicon&r=PG&f=y&so-version=2",
+    "display_name": "Klyis",
+    "link": "https://worldbuilding.stackexchange.com/users/128063/klyis"
+   },
+   "is_answered": false,
+   "view_count": 49,
+   "answer_count": 0,
+   "score": 1,
+   "last_activity_date": 1797513741,
+   "creation_date": 1797513741,
+   "question_id": 277298,
+   "content_license": "CC BY-SA 4.0",
+   "link": "https://worldbuilding.stackexchange.com/questions/277298/which-path-would-this-worlds-itcz-follow",
+   "title": "Which path would this world&#39;s ITCZ follow?"
+  }
+ ],
+ "space": [
+  {
+   "tags": [
+    "apollo-program"
+   ],
+   "owner": {
+    "account_id": 6379999,
+    "reputation": 6640,
+    "user_id": 21424,
+    "user_type": "registered",
+    "profile_image": "https://lh5.googleusercontent.com/-a-UIp5V6iDM/AAAAAAAAAAI/AAAAAAAAABk/pXUQzjM0qCg/s256-rj/photo.jpg",
+    "display_name": "Michael Stachowsky",
+    "link": "https://space.stackexchange.com/users/21424/michael-stachowsky"
+   },
+   "is_answered": false,
+   "view_count": 37,
+   "answer_count": 0,
+   "score": 4,
+   "last_activity_date": 1797966285,
+   "creation_date": 1797966285,
+   "question_id": 70842,
+   "content_license": "CC BY-SA 4.0",
+   "link": "https://space.stackexchange.com/questions/70842/what-were-the-margins-on-breathable-air-and-fuel-cell-fuel-in-an-apollo-lunar-la",
+   "title": "What were the margins on breathable air and fuel cell fuel in an Apollo lunar landing mission?"
+  }
+ ]
+}

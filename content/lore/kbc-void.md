@@ -34,4 +34,4 @@ In *Shepherd's Wasteland*, the KBC Void is not a curiosity in a survey catalogue
 
 That is fiction built on a real ambiguity: the same distance errors that make the void hard to measure are what the story turns into a navigational hazard. The novel does not claim the void has been mapped precisely, and it does not claim the Hubble tension has been solved — it uses the uncertainty as terrain.
 
-<!-- Last fresh: 2026-12-22 20:34 UTC -->
+<!-- Last fresh: 2026-12-24 11:29 UTC -->
