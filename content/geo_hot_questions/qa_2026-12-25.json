@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-25",
+ "entries": [
+  {
+   "slug": "artificial-kondo-lattice",
+   "question": "Is there a fundamental physical law forbidding macroscopic quantum coherence at room temperature, or only practical decoherence limits?",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/878971/is-there-a-fundamental-physical-law-forbidding-macroscopic-quantum-coherence-at",
+   "heat": "9 分 / 3 答 / 928 浏览, open, SE API 2026-12-25 实测, asked 2026-11-27",
+   "answer_md": "No fundamental law forbids macroscopic quantum coherence at room temperature. What limits it is environmental decoherence: the loss rate of a superposition grows with bath temperature, with the size of the superposition, and with the coupling to that bath, and the einselection and thermal-decoherence estimates in the literature quantify that practical ceiling rather than a prohibition. Systems push back by encoding quantum information in decoherence-free subspaces, by exploiting non-Markovian baths, by driven-dissipative stabilization, or by storing coherence in internal degrees of freedom instead of center-of-mass position. In this project the **artificial Kondo lattice** is the fictional layer that turns that program into an engineered topological zero mode, and it is declared setting material, not a claim about real hardware. Related reading: <a href='floquet-temporal-matter.html'>Floquet engineering and temporally programmed matter</a>.",
+   "links": [
+    "floquet-temporal-matter"
+   ]
+  },
+  {
+   "slug": "floquet-temporal-matter",
+   "question": "How to Create Realistic Climate Zones on a Slow-Rotating Planet (180-Hour Rotation)?",
+   "source": "Worldbuilding StackExchange",
+   "source_url": "https://worldbuilding.stackexchange.com/questions/277230/how-to-create-realistic-climate-zones-on-a-slow-rotating-planet-180-hour-rotati",
+   "heat": "3 分 / 2 答 / 538 浏览, open, SE API 2026-12-25 实测, asked 2026-12-12",
+   "answer_md": "A 180-hour rotation turns the day-night cycle into 90 hours of light and 90 hours of dark, and it lowers the Coriolis parameter by a factor of 7.5 relative to Earth. The Rossby number rises, so narrow zonal jets give way to one large day-side to night-side overturning cell, and moisture transport, cloud feedback and ocean heat storage all respond to that periodic forcing. A practical recipe is to build the map around the substellar region and the night-side cooling, then let a simplified energy-balance model and finally a general circulation model relax to a steady cycle. In this project **Floquet temporal matter** is the fictional layer that treats a periodically driven system as programmable material, and it is declared setting material. Related reading: <a href='arena-tripartite-architecture.html'>the tripartite computational arena</a>.",
+   "links": [
+    "arena-tripartite-architecture"
+   ]
+  }
+ ]
+}

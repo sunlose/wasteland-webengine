@@ -1,0 +1,151 @@
+{
+ "date": "2026-12-25",
+ "generated": "2026-12-25T02:04:57",
+ "site": "https://parkergenesis008-commits.github.io/wasteland-webengine/",
+ "source_raw": "content/geo_hot_questions/raw_2026-12-25.json",
+ "sources_health": {
+  "stackexchange": 46,
+  "reddit_rss": 0,
+  "hackernews": 7,
+  "dedup": 41,
+  "question_form": 35,
+  "errors": [
+   "reddit/r/selfpublish: HTTPError HTTP Error 404: Not Found",
+   "reddit/r/printSF: HTTPError HTTP Error 429: Too Many Requests",
+   "reddit/r/scifi: HTTPError HTTP Error 404: Not Found",
+   "reddit/r/booksuggestions: HTTPError HTTP Error 429: Too Many Requests"
+  ],
+  "note": "Reddit 4 个板块全部失败 (2 个 404, 2 个 429) → Reddit 该源今日不可用"
+ },
+ "x_tiktok": {
+  "x": "2 次 web_search: 命中 6 条带雪花 ID 可算 UTC 日期的 x.com 帖: 2026-11-24 @PhilipJohnston(@Starcloud_) 问真空里芯片废热怎么散 (2125260331333411268) 与 @kunchenguid 反问热能否穿真空 (2125282481230565699), 2026-12-04 @amazing_physics 讲 Gaia BH21 最近恒星级黑洞 (2128655663316258930), 2026-12-08 @matterasmachine 宣称物理将重写 (2130287622132281507, 搜索摘要称 55.8K 浏览未核实), 2026-12-16 @timbidefi 用 GPT-6.3 猜骰子 (2133287294731702302), 2026-12-18 @kimmonismus 用 Gemini Helium 建太阳系仿真, 海王星 165 年公转误差 70.10° vs 70.14° (2133964118118072355)。最新一条为 12-18, 无 2026-12-25 当日帖; 互动数除 @matterasmachine 一条来自搜索摘要外全部拿不到; 未编造帖子, 均未入选 12 条池。",
+  "tiktok": "2 次 web_search: 命中 4 条带视频 ID 的 TikTok 链接, 按 ID>>32 算发布日期: 7719341685544717581 = 2026-12-15 (电子排斥, 从未真正接触), 7720344019779226910 = 2026-12-17 (光在玻璃中为何变慢), 7711786461967797518 = 2026-11-24 (下千年雨的物理模拟), 7704785711462993185 = 2026-11-05 (质子消失 5 秒); 另有 7576436733626092822 = 2025-11-24 (月球消失); 无 2026-12-25 当日帖, 互动数未核实, 未入选。",
+  "verified": "partial",
+  "note": "X/TikTok 均无当日(2026-12-25)新帖, 记为今日该侧无当日候选, 未用记忆或想象补齐"
+ },
+ "heat_verification": "12 条 StackExchange 全部经 api.stackexchange.com 2.3 实测 (落盘 se_recheck_2026-12-25.json, 含 body, quota 299→279), 12 条全部 open 且无 closed_reason; 无 X/TikTok/ HN 条入选。",
+ "dedup_note": "对照账本 hot_*.json + qa_*.json 全部 question id (348 键), 今日 raw 41 条候选里 30 条为已收录题 (880303, 880306, 880282, 277303, 277293, 277324, 277301, 277277, 277335, 880245, 277269, 277288, 277345, 880436, 277250, 880408, 277223, 277295, 880241, 880335, 70842, 880442, 277298, 880379, 880305 等) 全部回避; 12 条 source_url 与 question id 与账本零重叠。",
+ "backlog_note": "raw 新题池极薄: 未收录且 open 正分的 SE 题只有 880449, 880454, 880460, 880437, 277361 五条; 经 SE API 按近 30 天按票数再查 7 站 (physics/worldbuilding/space/astronomy/quantumcomputing/chemistry/engineering, 落盘 /tmp/se_pool30_2026-12-25.json) 补到 9 条; closed (277231, 277334, 277308, 277323, 880437 duplicate, 880455, 880458) 与负分题剔除; HN 7 条非提问形态且与 lore 关联弱 (最高 122 分 Windows NT 彩蛋, 非提问), 未入选。",
+ "entries": [
+  {
+   "question": "Is there a fundamental physical law forbidding macroscopic quantum coherence at room temperature, or only practical decoherence limits?",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/878971/is-there-a-fundamental-physical-law-forbidding-macroscopic-quantum-coherence-at",
+   "heat": "9 分 / 3 答 / 928 浏览, open, SE API 2026-12-25 实测, asked 2026-11-27",
+   "why": "室温宏观相干性是量子工程与硬科幻的核心张力, 题面自带 Zurek/Tegmark 文献线索, 9 分 928 浏览是本日未收录池最高, 3 答可对照; 与 Kondo 点阵页开篇“退相干是终极挑战”直接对接。",
+   "map_to": "artificial-kondo-lattice",
+   "answer_angle": "真实层: 没有基本原理禁止室温宏观相干, 限制来自与环境热库耦合的退相干速率随温度和叠加尺度增长, 可行路线是无退相干子空间、非马尔可夫浴、驱动耗散稳态、把相干放进内部自由度; 设定层: 人工 Kondo 点阵把拓扑零模当抗噪逻辑单元, 标 fiction。",
+   "use": "qa 注入主条 + 站点 FAQ"
+  },
+  {
+   "question": "How to Create Realistic Climate Zones on a Slow-Rotating Planet (180-Hour Rotation)?",
+   "source": "Worldbuilding StackExchange",
+   "source_url": "https://worldbuilding.stackexchange.com/questions/277230/how-to-create-realistic-climate-zones-on-a-slow-rotating-planet-180-hour-rotati",
+   "heat": "3 分 / 2 答 / 538 浏览, open, SE API 2026-12-25 实测, asked 2026-12-12",
+   "why": "180 小时自转等于 90 小时昼 90 小时夜, 是典型的周期强迫系统, 与 Floquet 时变物质的周期驱动图像同构, 且可定量算, 2 答可对照。",
+   "map_to": "floquet-temporal-matter",
+   "answer_angle": "真实层: 自转慢 7.5 倍使科里奥利参数下降、罗斯贝数上升, 纬向急流让位给日下点到夜面的跨昼夜环流, 蒸发-输运-云反馈按周期强迫响应, 先用能量平衡模型再用环流模型收敛; 设定层: Floquet 时变物质标 fiction。",
+   "use": "qa 注入次条 + lore 页 FAQ"
+  },
+  {
+   "question": "Why is it so hard to lift a wet bar of soap off a smooth tiled floor?",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/879000/why-is-it-so-hard-to-lift-a-wet-bar-of-soap-off-a-smooth-tiled-floor",
+   "heat": "16 分 / 2 答 / 2273 浏览, open, SE API 2026-12-25 实测, asked 2026-11-28",
+   "why": "本日未收录池最高分题, 2273 浏览; 日常现象里考接触力与液膜, 与电磁剧场页“所谓压碎钢块只是电磁相互作用”的开篇论直接接上。",
+   "map_to": "electromagnetic-theater-override",
+   "answer_angle": "真实层: 皂片与瓷砖之间夹着薄水膜, 抬起的阻力主要是膜内负压 (大气压撑住边缘) 与液膜黏性拉伸, 不是范德华力, 膜越薄阻力越大; 设定层: 电磁剧场覆写标 fiction。",
+   "use": "lore 长答, 不注入"
+  },
+  {
+   "question": "Containers that can fool X-ray scanners",
+   "source": "Worldbuilding StackExchange",
+   "source_url": "https://worldbuilding.stackexchange.com/questions/277236/containers-that-can-fool-x-ray-scanners",
+   "heat": "6 分 / 7 答 / 1430 浏览, open, SE API 2026-12-25 实测, asked 2026-12-13",
+   "why": "7 答 1430 浏览, 近未来伪装对抗题, 考的是成像衰减系数与有效原子序数反演, 与受阻原子网格页“电子定位在原子坐标之间”的隐蔽结构同题。",
+   "map_to": "obstructed-atomic-phantom-grid",
+   "answer_angle": "真实层: X 射线透照与双能 CT 反演的是有效原子序数与面密度, 光电吸收随原子序数约三次方增长, 只用低原子序数材料加厚会与边界条件自相矛盾而被断层识破, 现实中的反制是散射与衍射; 设定层: 受阻原子声子网格标 fiction。",
+   "use": "lore 长答, 不注入"
+  },
+  {
+   "question": "Could an approaching two-solar-mass black hole be detected gravitationally at 21,000 AU from any direction?",
+   "source": "Astronomy StackExchange",
+   "source_url": "https://astronomy.stackexchange.com/questions/62677/could-an-approaching-two-solar-mass-black-hole-be-detected-gravitationally-at-21",
+   "heat": "0 分 / 2 答 / 310 浏览, open, SE API 2026-12-25 实测, asked 2026-11-27",
+   "why": "硬科幻预警题, 把引力摄动探测与行星历表精度摆在一起, 与超晶格雷达页“突破电磁探测极限”的立论同题, 2 答可对照, 0 答不属此条。",
+   "map_to": "type2-superlattice-radar",
+   "answer_angle": "真实层: 行星历表与航天器测距测的是引力扰动残差, 2 太阳质量在 21000 AU 产生的加速度极小, 需要数年积分与多个探测器联合, 不利来向会被参数拟合吸收, 题主引用的 arXiv:2212.09594 是这类灵敏度估算的代表; 设定层: II 型超晶格雷达标 fiction。",
+   "use": "lore 长答, 不注入"
+  },
+  {
+   "question": "Is it possible for a planet's rings to orbit on a different axis than the planet's?",
+   "source": "Worldbuilding StackExchange",
+   "source_url": "https://worldbuilding.stackexchange.com/questions/276196/is-it-possible-for-a-planets-rings-to-orbit-on-a-different-axis-than-the-planet",
+   "heat": "7 分 / 4 答 / 1240 浏览, open, SE API 2026-12-25 实测, asked 2026-12-06",
+   "why": "环的赤道共面来自角动量守恒与潮汐耗散, 倾斜环只能靠长期进动共振维持, 与三分架构页的三体耦合稳定裕度话题同构, 4 答 1240 浏览。",
+   "map_to": "arena-tripartite-architecture",
+   "answer_angle": "真实层: 环粒子在行星 J2 势里进动, 倾斜环会因潮汐耗散和卫星共振被驱回赤道面, 要维持大倾角需要持续供给或精确共振锁定; 设定层: 三分架构标 fiction。",
+   "use": "lore 长答, 不注入"
+  },
+  {
+   "question": "Why do objects inside the event horizon of a black hole necessarily move towards the singularity?",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/878979/why-do-objects-inside-the-event-horizon-of-a-black-hole-necessarily-move-towards",
+   "heat": "4 分 / 3 答 / 370 浏览, open, SE API 2026-12-25 实测, asked 2026-11-27",
+   "why": "视界以内径向坐标变类时, 固有时单调指向奇点, 这是全息边界叙事最常用的物理图像, 3 答 370 浏览。",
+   "map_to": "holographic-kpz-projection",
+   "answer_angle": "真实层: 视界内史瓦西坐标里 r 与 t 的角色互换, 未来光锥整体朝 r 减小方向倾斜, 所以任何世界线必然终止于奇点, 与视界可作全息边界描述同一套几何; 设定层: 全息 KPZ 投影把视界当边界屏幕, 标 fiction。",
+   "use": "lore 长答, 不注入"
+  },
+  {
+   "question": "Why do quantum computers need to be kept so cold?",
+   "source": "Quantum Computing StackExchange",
+   "source_url": "https://quantumcomputing.stackexchange.com/questions/46511/why-do-quantum-computers-need-to-be-kept-so-cold",
+   "heat": "1 分 / 1 答 / 151 浏览, open, SE API 2026-12-25 实测, asked 2026-11-29",
+   "why": "超导量子比特的入门必问, 与协同共振页“NV 中心在极低温高场下同步成超辐射”的开篇直接同源, 151 浏览 1 答。",
+   "map_to": "cooperative-resonance-torsion",
+   "answer_angle": "真实层: 量子比特跃迁频率在 GHz 量级, 要让它对热占据不敏感需 kT 远小于 hf, 稀释制冷机做到 10 至 20 mK 同时压制准粒子与介质损耗, 环境热光子数才是主要理由; 设定层: 协同共振与扭转压缩标 fiction。",
+   "use": "lore 长答, 不注入"
+  },
+  {
+   "question": "Can neutrinos stop moving at absolute zero?",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/879023/can-neutrinos-stop-moving-at-absolute-zero",
+   "heat": "4 分 / 1 答 / 1605 浏览, open, SE API 2026-12-25 实测, asked 2026-11-29",
+   "why": "1605 浏览, 极端低温下能动量关系与质量来源的基本题, 与半狄拉克页“质量可被方向性重整”同题。",
+   "map_to": "semi-dirac-mass-nullification",
+   "answer_angle": "真实层: 中微子有质量且是费米子, 温度趋零后仍按费米-狄拉克分布填到有限费米动量, 受泡利原理约束不会凝聚停止, 只有非相对论束缚才能让它们慢下来; 设定层: 半狄拉克方向性质量零化标 fiction。",
+   "use": "lore 长答, 不注入"
+  },
+  {
+   "question": "Does the topology of the configuration space of identical particles imply the coincidence zeros of Laughlin-type wavefunctions?",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/880454/does-the-topology-of-the-configuration-space-of-identical-particles-imply-the-co",
+   "heat": "3 分 / 0 答 / 33 浏览, open, SE API 2026-12-25 实测, asked 2026-12-24",
+   "why": "粒子构型空间的辫群拓扑与 Laughlin 波函数重合零点, 直接落在三分架构页的任意子与拓扑序入口, 0 答可占位。",
+   "map_to": "arena-tripartite-architecture",
+   "answer_angle": "真实层: 二维同等粒子的构型空间基本群是辫群, 交换统计由一维表示给出, 费米统计迫使波函数在同一点重合处为零, Laughlin 波函数的 (z_i-z_j) 因子就是这个约束的体现; 设定层: 三分架构标 fiction。",
+   "use": "lore 长答, 不注入"
+  },
+  {
+   "question": "How could a physical Deutsch CTC be constructed using a quantum computer?",
+   "source": "Quantum Computing StackExchange",
+   "source_url": "https://quantumcomputing.stackexchange.com/questions/47518/how-could-a-physical-deutsch-ctc-be-constructed-using-a-quantum-computer",
+   "heat": "0 分 / 0 答 / 37 浏览, open, SE API 2026-12-25 实测, asked 2026-12-13",
+   "why": "闭合类时曲线如何用量子计算实现, 是硬科幻时间环设定最常被追问的机制题, 0 答可占位。",
+   "map_to": "floquet-temporal-matter",
+   "answer_angle": "真实层: Deutsch 模型对闭合类时曲线要求密度矩阵不动点 ρ=Tr_h[U(ρ⊗ρ_h)U†], 存在性靠 Brouwer 不动点定理, 只有自洽解被保留, 后选择型 P-CTC 改成唯一解但代价是指数低概率; 设定层: Floquet 时变物质标 fiction。",
+   "use": "lore 长答, 不注入"
+  },
+  {
+   "question": "Can a society have income equality but still let people choose their job?",
+   "source": "Worldbuilding StackExchange",
+   "source_url": "https://worldbuilding.stackexchange.com/questions/277361/can-a-society-have-income-equality-but-still-let-people-choose-their-job",
+   "heat": "2 分 / 7 答 / 269 浏览, open, SE API 2026-12-25 实测, asked 2026-12-23",
+   "why": "7 答 269 浏览, 未来学与社会结构题, 与 AI 替代就业的读者议题接壤, 适合引流到 book.html 做长答, 与任何 lore 页无强映射。",
+   "map_to": "book",
+   "answer_angle": "真实层: 收入均等与职业自选在劳动定价上有激励冲突, 现实讨论落在再分配、基本收入与岗位配给三种机制的取舍; 设定层不涉及, 长答只做书评与设定外讨论。",
+   "use": "长答引流 -> book.html, 不注入 lore 页"
+  }
+ ]
+}
