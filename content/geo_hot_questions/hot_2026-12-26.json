@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-26",
+  "generated": "2026-12-26T02:57:47",
+  "site": "https://sunlose.github.io/wasteland-webengine/",
+  "source_raw": "raw_2026-12-26.json",
+  "sources_health": {
+    "stackexchange": 0,
+    "reddit_rss": 0,
+    "hackernews": 0,
+    "questions": 0,
+    "total": 0,
+    "errors": [
+      "stackexchange/worldbuilding[-·votes]: URLError <urlopen error [SSL: UNEXPECTED_EOF",
+      "stackexchange/worldbuilding[-·creation]: URLError <urlopen error [SSL: UNEXPECTED_EOF",
+      "stackexchange/worldbuilding[physics·votes]: URLError <urlopen error [SSL: UNEXPECTED_EOF",
+      "stackexchange/worldbuilding[physics·creation]: URLError <urlopen error [SSL: UNEXPECTED_EOF",
+      "stackexchange/worldbuilding[science-based·votes]: URLError <urlopen error [SSL: UNEXPECTED_EOF",
+      "stackexchange/worldbuilding[science-based·creation]: URLError <urlopen error [SSL: UNEXPECTED_EOF"
+    ],
+    "errors_count": 28,
+    "note": "今日三源全断：stackexchange 12 组查询全部 SSL: UNEXPECTED_EOF 或超时，reddit_rss 全 SSL EOF，hackernews SSL EOF (00:49 脚本首次落盘时记录 28 条源错误)。02:49 人工复测 api.stackexchange.com / api.github.com / arxiv / google 全部 TLS 握手失败 (SSL_ERROR_SYSCALL)。根因为本机出口链路故障，非源站故障。"
+  },
+  "x_tiktok": {
+    "x": "web_search 失败 (Keyless Firecrawl: SSL UNEXPECTED_EOF_WHILE_READING)，今日抓取失败",
+    "tiktok": "同源失败，今日抓取失败"
+  },
+  "heat_verification": "未执行：api.stackexchange.com 不可达，无任何条目入选",
+  "dedup_note": "未策展，无新增条目；账本保持 12-25 状态 (题 440 / URL 451 / question_id 323)",
+  "backlog_note": "尝试用 12-24 与 12-25 raw 池里未收录候选补齐 (共 32 条)：除 277231 外均为 ≤4 分或负分题，且 277231/277334/880455/880458/880437 已在 12-25 复核为 closed 或 duplicate，全部不合格，未用于补位",
+  "entries": []
+}
