@@ -1,0 +1,151 @@
+{
+ "date": "2026-12-28",
+ "generated": "2026-12-28T02:40",
+ "site": "https://sunlose.github.io/wasteland-webengine/",
+ "source_raw": "content/geo_hot_questions/raw_2026-12-28.json",
+ "sources_health": {
+  "stackexchange": 56,
+  "reddit_rss": 0,
+  "hackernews": 9,
+  "dedup": 47,
+  "question_form": 40,
+  "errors": [
+   "reddit/r/booksuggestions: HTTPError HTTP Error 404: Not Found",
+   "reddit/r/suggestmeabook: HTTPError HTTP Error 404: Not Found",
+   "reddit/r/AskScienceFiction: HTTPError HTTP Error 429: Too Many Requests",
+   "reddit/r/physics: HTTPError HTTP Error 429: Too Many Requests"
+  ],
+  "note": "Reddit 4 个板块全部失败 (404 x2, 429 x2) → Reddit 该源今日不可用; StackExchange 与 HN 恢复抓取 (12-26/12-27 两日三源全断后首次恢复)"
+ },
+ "x_tiktok": {
+  "x": "1 次 web_search 成功, 命中 6 条带雪花 ID 的 x.com 帖 (@ExploreCosmos_ 真空能量, @mathemetica 波动方程统一, @PhysInHistory 奇点, @NextScience 引力透镜, @konstructivizm 引力重联, @i Okie_Rancher 暗物质); 搜索摘要未给出互动数与发布日期, 无 2026-12-28 当日帖, 未入选。",
+  "tiktok": "第 2 次 web_search 后端报错 (Keyless Exa search failed), 记为 TikTok 今日抓取部分失败; 第 1 次命中 4 条带视频 ID 链接 (@neildegrassetyson 电子为何不塌缩 7697476238268501261, @ryanjfrench 恒星为何存在 7643649743473741070, @occamsverdict 安全气囊 7697380759254109462, @youllneverguesswhat26 宇航员为何漂浮 7705890832536128790), 按 ID>>32 推发布日期为 2026-10-16 ~ 2026-11-08, 均非近日且互动数未核实, 未入选。",
+  "verified": "partial",
+  "note": "X/TikTok 均无当日候选, 未用记忆或想象补齐"
+ },
+ "heat_verification": "12 条全部经 api.stackexchange.com 2.3 实测 (quota 257→242), 12 条全部 open 且无 closed_reason; 无 X/TikTok/HN 条入选。",
+ "dedup_note": "对照账本 hot_*.json + qa_*.json (seen_urls 451 / seen_q 440), 今日 raw 47 条里 22 条为已收录题全部回避; 12 条 source_url 与账本零重叠。",
+ "backlog_note": "raw 新题池薄: 未收录且正分 SE 题仅 8 条; 经 SE API 按近 30 天按票数补查 6 站 (physics/worldbuilding/space/astronomy/quantumcomputing/scifi, 落盘 /tmp/geo_se_pool30.json) 补 8 条, 剔除负分与故事辨题类 (scifi 全部为 ID 故事求助, 与 lore 关联弱); HN 9 条中 7 条非提问形态且与 lore 关联弱, 最高 8 分帖为 UI 吐槽, 未入选。",
+ "entries": [
+  {
+   "question": "What Are The Actual Methods By Which A Chiral Molecule Rotates Polarized Light?",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/879062/what-are-the-actual-methods-by-which-a-chiral-molecule-rotates-polarized-light",
+   "heat": "9 分 / 1 答 / 256 浏览, open, SE API 2026-12-28 实测, asked 2026-12-01",
+   "why": "9 分 1 答 256 浏览, 本日未收录池最高分物理题; 问题问的是手性分子改变偏振面的实际机制, 是“结构对称性如何写进光学响应”的最佳入口; 与 cooperative-resonance-torsion 页的手性耦合设定直接同构。",
+   "map_to": "cooperative-resonance-torsion",
+   "answer_angle": "真实层: 各向同性介质里旋光来自圆双折射, 左/右旋圆偏振折射率在电子与振动共振附近不同; Rosenfeld 描述里旋光由电偶极与磁偶极跃迁矩干涉的虚部给出, 远离前向还有电偶极-四极项, Drude 图像补上分子尺度上驱动偶极的空间变化; 手性决定这些项不被抵消且符号随对映体反转。设定层: cooperative resonance torsion 标 fiction。",
+   "use": "qa 注入主条 + lore 页 FAQ"
+  },
+  {
+   "question": "Why is Spontaneous Parametric Down-Conversion (SPDC) spontaneous?",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/879187/why-is-spontaneous-parametric-down-conversion-spdc-spontaneous",
+   "heat": "4 分 / 3 答 / 495 浏览, open, SE API 2026-12-28 实测, asked 2026-12-09",
+   "why": "4 分 3 答 495 浏览; “spontaneous” 到底指什么是量子光学最常见的误解, 495 浏览是本日未收录池第二高; 真空态被非线性相互作用起振的机制可直接接 holographic-kpz-projection 页的噪声结构化设定。",
+   "map_to": "holographic-kpz-projection",
+   "answer_angle": "真实层: 自发参量下转换来自非中心对称晶体的二阶非线性极化率, 泵浦光子转为 signal+idler, 两通道初始处于真空态, 过程由真空零点涨落起振而非入射种子; 满足能量守恒与相位匹配, 转换效率低, 通常每 10^10 量级泵浦光子出一对; 不是原子激发后荧光。设定层: holographic KPZ projection 标 fiction。",
+   "use": "qa 注入次条 + lore 页 FAQ"
+  },
+  {
+   "question": "Why is the Meissner-Ochsenfeld effect a property of thermal equilibrium?",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/879039/why-is-the-meissner-ochsenfeld-effect-a-property-of-thermal-equilibrium",
+   "heat": "3 分 / 1 答 / 540 浏览, open, SE API 2026-12-28 实测, asked 2026-11-30",
+   "why": "3 分 1 答 540 浏览; 迈斯纳效应为何被称热力学平衡性质, 是把超导从“零电阻动力学”区分到基态性质的经典混淆点; 可接 artificial-kondo-lattice 页重费米子超导段落。",
+   "map_to": "artificial-kondo-lattice",
+   "answer_angle": "真实层: 迈斯纳态是超导基态在磁场下自由能更低的平衡态结果, 由伦敦方程与自发规范对称性破缺描述, 可逆, 与零电阻不是同一件事; 设定层: artificial Kondo lattice 标 fiction。",
+   "use": "队列推荐 + lore 页 FAQ"
+  },
+  {
+   "question": "How can I write Majorana spinors in the Majorana representation?",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/879122/how-can-i-write-majorana-spinors-in-the-majorana-representation",
+   "heat": "5 分 / 1 答 / 430 浏览, open, SE API 2026-12-28 实测, asked 2026-12-05",
+   "why": "5 分 1 答 430 浏览; Majorana 表示与 Weyl 表示的等价问题, 是马约拉纳零模与拓扑量子计算的技术底座; 与 arena-tripartite-architecture 页的拓扑自由度设定对接。",
+   "map_to": "arena-tripartite-architecture",
+   "answer_angle": "真实层: Majorana 表示与 Weyl 表示只差幺正相似变换, 系数里的 1/2 与 i 来自投影算符和相位约定, 物理内容相同; 设定层: tripartite computational arena 标 fiction。",
+   "use": "队列候选 + lore 页 FAQ"
+  },
+  {
+   "question": "How do we translate a force we observe into a number in classical Newtonian mechanics?",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/879130/how-do-we-translate-a-force-we-observe-into-a-number-in-classical-newtonian-mech",
+   "heat": "5 分 / 3 答 / 660 浏览, open, SE API 2026-12-28 实测, asked 2026-12-05",
+   "why": "5 分 3 答 660 浏览; 观测到的加速度如何定义力的数值、参考系是否惯性如何自标定, 是受力测量的地基问题; 与 qm-tether-exosuit 页力反馈与自校准设定同构。",
+   "map_to": "qm-tether-exosuit",
+   "answer_angle": "真实层: 经典力学里力是惯性系内测得加速度乘质量, 非惯性系需引入惯性力或改用动量守恒守恒律, 可用自由粒子判定参考系; 设定层: QM tether exosuit 标 fiction。",
+   "use": "队列候选 + lore 页 FAQ"
+  },
+  {
+   "question": "Hole effective mass",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/880483/hole-effective-mass",
+   "heat": "2 分 / 1 答 / 145 浏览, open, SE API 2026-12-28 实测, asked 2026-12-26",
+   "why": "2 分 1 答 145 浏览, 12-26 新题; 空穴有效质量为何大于电子, 问的是能否从能带理论推出而不只是观测归纳, 直接落在 semi-dirac-mass-nullification 页“有效质量=带曲率”开篇。",
+   "map_to": "semi-dirac-mass-nullification",
+   "answer_angle": "真实层: 有效质量由能带曲率 1/(d²E/dk²) 定义, 价带顶曲率通常小于导带底曲率, 所以空穴有效质量更大, 这是带结构计算的结果而非纯实验归纳; 设定层: semi-Dirac mass nullification 标 fiction。",
+   "use": "队列候选 + lore 页 FAQ"
+  },
+  {
+   "question": "Why does the electric field pair with $dt$ in $F = B + E\\wedge dt$?",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/880225/why-does-the-electric-field-pair-with-dt-in-f-b-e-wedge-dt",
+   "heat": "1 分 / 2 答 / 232 浏览, open, SE API 2026-12-28 实测, asked 2026-12-12",
+   "why": "1 分 2 答 232 浏览; 微分形式下 F=B+E∧dt 里为何电场配 dt, 问的是电场与磁场只是同一 2-形式按时间切片的分量; 2 答已成型, 是 electromagnetic-theater-override 页的参考系论证入口。",
+   "map_to": "electromagnetic-theater-override",
+   "answer_angle": "真实层: F 的时间面分割取决于选定时间坐标, E=-ι_∂t F 与 B 是同一 2-形式的分量, 换观察者对应洛伦兹变换下分量混合, 角色互换即换参考系; 设定层: electromagnetic theater override 标 fiction。",
+   "use": "队列候选 + lore 页 FAQ"
+  },
+  {
+   "question": "How do I predict the path of a star in a galaxy?",
+   "source": "Astronomy StackExchange",
+   "source_url": "https://astronomy.stackexchange.com/questions/62705/how-do-i-predict-the-path-of-a-star-in-a-galaxy",
+   "heat": "3 分 / 2 答 / 343 浏览, open, SE API 2026-12-28 实测, asked 2026-12-24",
+   "why": "3 分 2 答 343 浏览, 12-24 新题; 恒星绕星系不是开普勒轨道, 要靠势场与旋转曲线数值积分; 与 kpz-reality-rendering 页的星系尺度渲染设定对接。",
+   "map_to": "kpz-reality-rendering",
+   "answer_angle": "真实层: 恒星轨道由星系引力势给定, 常用旋转曲线拟合加数值积分, 垂直方向近似谐振上下振荡, 大尺度或混沌轨道只能数值解; 设定层: KPZ reality rendering 标 fiction。",
+   "use": "队列候选 + lore 页 FAQ"
+  },
+  {
+   "question": "Would all species’ uncrewed space probes look identical given technology optimization?",
+   "source": "Worldbuilding StackExchange",
+   "source_url": "https://worldbuilding.stackexchange.com/questions/277375/would-all-species-uncrewed-space-probes-look-identical-given-technology-optimiz",
+   "heat": "5 分 / 5 答 / 463 浏览, open, SE API 2026-12-28 实测, asked 2026-12-24",
+   "why": "5 分 5 答 463 浏览, 12-24 新题; 不同文明独立优化是否收敛到同一探测器外形, 是约束优化趋同的思辨版; 与 type2-superlattice-radar 页的阵列规格趋同设定同构, 5 答可对照。",
+   "map_to": "type2-superlattice-radar",
+   "answer_angle": "真实层: 物理约束下优化收敛可能但不必然, 通信、推进、热控各有最优区间, 任务指标不同会打破单一最优, 现实同类任务探测器确有外形趋同; 设定层: type-II superlattice radar 标 fiction。",
+   "use": "队列推荐 + lore 页 FAQ"
+  },
+  {
+   "question": "Naive question about antenna $r_{12} \\sim \\sqrt{r_1, r_2}$ common range formula",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/880495/naive-question-about-antenna-r-12-sim-sqrtr-1-r-2-common-range-formula",
+   "heat": "1 分 / 0 答 / 47 浏览, open, SE API 2026-12-28 实测, asked 2026-12-27",
+   "why": "1 分 0 答 47 浏览, 12-27 新题; KSP 的 r12~sqrt(r1 r2) 经验公式原题问能否从第一原理推出, 0 答可占位; 天线链路与 type2-superlattice-radar 页同主题。",
+   "map_to": "type2-superlattice-radar",
+   "answer_angle": "真实层: 由 Friis 传输方程与平方反比关系, 把两端天线都按“对同型号天线的等效距离”定义时, 联程恰好是几何平均 sqrt(r1 r2), 结论依赖距离定义; 设定层: type-II superlattice radar 标 fiction。",
+   "use": "占坑长答候选 + lore 页 FAQ"
+  },
+  {
+   "question": "Differentiating the Berry curvature integral with respect to mass $m$",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/880396/differentiating-the-berry-curvature-integral-with-respect-to-mass-m",
+   "heat": "1 分 / 0 答 / 61 浏览, open, SE API 2026-12-28 实测, asked 2026-12-20",
+   "why": "1 分 0 答 61 浏览, 12-20 题; 对 Berry 曲率积分按质量 m 求导, 核心是 Chern 数只在带隙闭合处跳变; 与 obstructed-atomic-phantom-grid 页的拓扑量子化话题同源。",
+   "map_to": "obstructed-atomic-phantom-grid",
+   "answer_angle": "真实层: 带隙不开闭时 Chern 数对参数的导数为零, 只有经过带隙闭合才可能非零, 直接对参数求导要处理 Berry 联络规范项与非阿贝尔贡献; 设定层: obstructed atomic phantom grid 标 fiction。",
+   "use": "队列候选 + lore 页 FAQ"
+  },
+  {
+   "question": "Mathematical justification and intuition behind scaling approximations of derivatives ($\\partial c/\\partial t\\sim c/\\tau$) in the diffusion equation",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/880496/mathematical-justification-and-intuition-behind-scaling-approximations-of-deriva",
+   "heat": "1 分 / 1 答 / 45 浏览, open, SE API 2026-12-28 实测, asked 2026-12-27",
+   "why": "1 分 1 答 45 浏览, 12-27 新题; 用特征时间 τ 把 ∂c/∂t 换成 c/τ 的量纲论证, 是时间尺度分离的最小说明; 与 floquet-temporal-matter 页的周期驱动多尺度展开同套工具。",
+   "map_to": "floquet-temporal-matter",
+   "answer_angle": "真实层: 量纲分析给 τ~L²/D, 比较 τ 与边界层时间可判准稳态近似是否成立, 尺度替换是阶估而非恒等式, 量级一致; 设定层: Floquet temporal matter 标 fiction。",
+   "use": "占坑长答候选 + lore 页 FAQ"
+  }
+ ]
+}

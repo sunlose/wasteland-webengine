@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-28",
+ "entries": [
+  {
+   "slug": "cooperative-resonance-torsion",
+   "question": "What Are The Actual Methods By Which A Chiral Molecule Rotates Polarized Light?",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/879062/what-are-the-actual-methods-by-which-a-chiral-molecule-rotates-polarized-light",
+   "heat": "9 分 / 1 答 / 256 浏览, open, SE API 2026-12-28 实测, asked 2026-12-01",
+   "answer_md": "Real physics keeps the mechanism narrow: in an isotropic medium the rotation of the plane of polarization comes from circular birefringence, the difference between the refractive indices for left- and right-circularly polarized light near electronic and vibrational resonances. In the Rosenfeld description the rotation is set by the imaginary part of the interference between electric and magnetic transition dipole moments, with electric-dipole-quadrupole terms entering away from the forward direction, and the Drude picture adds the spatial variation of the driven dipole across the molecule. Chirality is what keeps those contributions from cancelling, which is why the sign of the rotation flips for the opposite enantiomer. In this project **cooperative resonance torsion** is the fictional layer that imagines the same handed coupling driven cooperatively between sites, and it is declared setting material rather than a claim about a real material. Related reading: <a href='artificial-kondo-lattice.html'>artificial Kondo lattice</a>.",
+   "links": [
+    "artificial-kondo-lattice"
+   ]
+  },
+  {
+   "slug": "holographic-kpz-projection",
+   "question": "Why is Spontaneous Parametric Down-Conversion (SPDC) spontaneous?",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/879187/why-is-spontaneous-parametric-down-conversion-spdc-spontaneous",
+   "heat": "4 分 / 3 答 / 495 浏览, open, SE API 2026-12-28 实测, asked 2026-12-09",
+   "answer_md": "In SPDC the word spontaneous means that the signal and idler modes contain no seed field: both start in the vacuum state, and the process is driven by vacuum fluctuations rather than by an incoming photon in those channels. The interaction is the second-order nonlinear susceptibility of a non-centrosymmetric crystal, in which one pump photon converts into a signal and an idler photon subject to energy conservation and phase matching of the three wave vectors. It is not an atomic excitation followed by fluorescence; it is the collective response of the crystal to the field, and the conversion stays weak, so a real source still produces a small number of pairs per pulse. In this project **holographic KPZ projection** is the fictional layer that treats that vacuum-driven noise as the source from which a rendered reality is projected, and it is declared setting material. Related reading: <a href='kpz-reality-rendering.html'>KPZ reality rendering</a>.",
+   "links": [
+    "kpz-reality-rendering"
+   ]
+  }
+ ]
+}
