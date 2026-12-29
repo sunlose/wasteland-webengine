@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-29",
+  "generated": "2026-12-29T02:08",
+  "site": "https://sunlose.github.io/wasteland-webengine/",
+  "source_raw": "content/geo_hot_questions/raw_2026-12-29.json",
+  "sources_health": {
+    "stackexchange": 56,
+    "reddit_rss": 0,
+    "hackernews": 9,
+    "dedup": 46,
+    "question_form": 40,
+    "errors": [
+      "reddit/r/suggestmeabook: HTTPError HTTP Error 404: Not Found",
+      "reddit/r/AskScienceFiction: HTTPError HTTP Error 429: Too Many Requests",
+      "reddit/r/physics: HTTPError HTTP Error 429: Too Many Requests",
+      "reddit/r/AskPhysics: HTTPError HTTP Error 404: Not Found"
+    ],
+    "note": "Reddit 4 个板块全部失败 (404 x2, 429 x2) → Reddit 该源今日不可用; StackExchange 56 与 HN 9 正常"
+  },
+  "x_tiktok": {
+    "x": "2 次 web_search (site:x.com 检索 Floquet/time crystal/superlattice), 命中 8 条 x.com 帖, 按雪花 ID>>22+1288834974657 换算发布日期: Hameroff 2026-02-05 (14.6K views), QuantumPapers Floquet 2026-09-07, Sarfatti 2026-04-17, QuantumPapers Floquet dynamics 2026-07-04, JosephJacks 2026-05-30, MarioNawfal 2025-10-06, Rashad 2025-10-27, Hameroff 2026-01-29; 最新 2026-09-07, 无 2026-12 帖, 未入选。",
+    "tiktok": "2 次 web_search (site:tiktok.com), 命中聚合 discover 页 (页面标 last updated 2026-12-21: Why Your Fingers Never Touch 量子排斥/泡利, High Specific Heat, Cherenkov Radiation, Salt on Ice) 与 4 条独立视频链接; 视频 ID>>32 换算日期: veritasium 2026-06-09, veritasium 2026-01-02 (second 定义), neildegrassetyson 2026-08-14 (Doppler), vt.physics 2023-10-25; 无 2026-12 独立帖与可核实指标, 未入选。",
+    "verified": "partial",
+    "note": "X/TikTok 无当日候选, 未用记忆或想象补齐; TikTok discover 聚合页 2026-12-21 更新的 \"Why Your Fingers Never Touch\"(电磁排斥+泡利) 与 electromagnetic-theater-override 页主题重合, 记作趋势观察"
+  },
+  "heat_verification": "12 条全部经 api.stackexchange.com 2.3 实测 (quota 287→245), 12 条全部 open 且无 closed_reason; 全部非已收录题; 无 X/TikTok/HN 条入选。",
+  "dedup_note": "对照账本 hot_*.json + qa_*.json + QUEUE.md (seen_urls 521 / seen_q 517), 今日 raw 46 条里 22 条为已收录题全部回避 (含 12-28 刚用过的 hole effective mass 与 space probes); 12 条 source_url 与账本零重叠。",
+  "backlog_note": "raw 新题池薄: 今日 raw 未收录且正分 SE 题仅 8 条 (最高 3 分, 多为吸血鬼/龙/狼等奇幻设定题), 故经 SE API 近 30 天按票数补查 10 站 (落盘 /tmp/geo_se_pool30_2026-12-29.json, 237 条, 未收录 open 正分 133 条), 并以关键词补查 universality/scaling/driven/Floquet/time crystal 等; 补入 8 条。排除: q881508 (closed), 负分题, scifi 全部为故事辨识题, HN 9 条 (Ask HN 软件工程乐观论 24 分/80 答, 非物理且与 lore 关联弱) 未入选; 今日新题 q881518 (dF=0 拓扑, 2 分/1 答/20 浏览) 与 q881510 (相对湿度, 2 分/1 答/44 浏览) 因热度低且同类已由 879022/879068 覆盖, 未占 12 席。",
+  "entries": [
+    {
+      "question": "Why is the success of satellite navigation (satnav) confirmation of the special relativity?",
+      "source": "Physics StackExchange",
+      "source_url": "https://physics.stackexchange.com/questions/876009/why-is-the-success-of-satellite-navigation-satnav-confirmation-of-the-special",
+      "heat": "18 分 / 8 答 / 4129 浏览, open, SE API 2026-12-29 实测, asked 2026-09-14",
+      "why": "18 分 8 答 4129 浏览, 本日未收录池热度最高; 问的是“卫星导航的成功到底证实了相对论的哪一部分”, 是科普长答的天然入口, 也是硬科幻读者喜欢的“工程如何把物理变成日常”题材。",
+      "map_to": "book",
+      "answer_angle": "真实层: 卫星钟同时受狭义相对论(运速使钟慢, 教材常用值约每天 -7 微秒)与广义相对论(引力势浅使钟快, 约每天 +45 微秒)影响, 净效应约每天 +38 微秒, 系统用相对论修正后的时标与轨道参数; 导航成功检验的是“整套修正后的预测”, 把常数 c 写进方程本身不是对狭义相对论的独立检验, 但时钟读数与定位解算对替代理论的偏离被限定在极小范围。设定层: 本书设定里星际航行同样用这套时标换算, 属小说设定。",
+      "use": "队列推荐 + 书页导航"
+    },
+    {
+      "question": "What is \"nothing\" in cosmology, and how is it different from vacuum?",
+      "source": "Physics StackExchange",
+      "source_url": "https://physics.stackexchange.com/questions/877673/what-is-nothing-in-cosmology-and-how-is-it-different-from-vacuum",
+      "heat": "8 分 / 1 答 / 1389 浏览, open, SE API 2026-12-29 实测, asked 2026-11-14",
+      "why": "8 分 1 答 1389 浏览; 题目直接引用 Witten 1982 气泡 of nothing 与 Vilenkin 从无创生, 带 anti-de Sitter 标签, 是追问“真空不是无”与边界全息话题的现成入口, 与 holographic-kpz-projection 页的 AdS/CFT 边界设定同题。",
+      "map_to": "holographic-kpz-projection",
+      "answer_angle": "真实层: 现代物理里的真空是量子场基态, 有零点涨落与宇宙学常数问题; “绝对的无”在物理上没有严格定义, 只在量子宇宙学的特定解里出现(如 Witten 的气泡 of nothing、Vilenkin 的从无创生); AdS/CFT 里“边界没有体引力自由度但有共形场论”是另一回事, 与“无”不是同一概念。设定层: holographic KPZ projection 把 3D 物质当作 2D 边界的投影, 标 fiction。",
+      "use": "队列候选 + lore 页 FAQ"
+    },
+    {
+      "question": "Are the telegrapher's equations applicable to short lines?",
+      "source": "Physics StackExchange",
+      "source_url": "https://physics.stackexchange.com/questions/879022/are-the-telegraphers-equations-applicable-to-short-lines",
+      "heat": "6 分 / 1 答 / 206 浏览, open, SE API 2026-12-29 实测, asked 2026-11-29",
+      "why": "6 分 1 答 206 浏览; 用三步反射波阶梯图追问 λ/20 经验法则为何不矛盾, 是“同一套麦克斯韦方程在不同时间尺度呈现两种面貌”的清晰示例, 直接落在 electromagnetic-theater-override 页的电磁相互作用主题上。",
+      "map_to": "electromagnetic-theater-override",
+      "answer_angle": "真实层: 失配负载的反射系数 Γ=(Z_L−Z_0)/(Z_L+Z_0), 每次反射按 Γ 衰减成阶梯; λ/20 不是物理分区而是带宽判据, 往返延迟远小于信号上升时间时集总模型给出终值近似, 电报方程依然成立。设定层: electromagnetic theater override 是虚构的体内碰撞网格改写, 标 fiction。",
+      "use": "qa 注入主条 + lore 页 FAQ"
+    },
+    {
+      "question": "Is my understanding of the invariance of the spacetime interval (Landau & Lifshitz, §2) mathematically rigorous, and how can I formalize it better?",
+      "source": "Physics StackExchange",
+      "source_url": "https://physics.stackexchange.com/questions/879068/is-my-understanding-of-the-invariance-of-the-spacetime-interval-landau-lifshi",
+      "heat": "5 分 / 1 答 / 346 浏览, open, SE API 2026-12-29 实测, asked 2026-12-02",
+      "why": "5 分 1 答 346 浏览; 问朗道 §2 用比例因子 a(v) 论证间隔不变这一步的数学严格性, 是“几何量为何由对称性决定”的极佳科普切口, 也与 qm-tether-exosuit 页强调的“量子度规不是时空曲率”形成对照。",
+      "map_to": "qm-tether-exosuit",
+      "answer_angle": "真实层: 惯性系之间只差一个洛伦兹变换, 间隔不变是保持光锥结构的线性映射的直接结果; 比例因子 a(v) 只依赖相对速度, 用三次变换合成与反向变换互逆可推出 a=1, 更严格的表述是把惯性系变换写成共形群中整体为洛伦兹的部分。设定层: qm-tether exosuit 的量子度规是参数空间中量子态之间的距离, 不是时空度规, 标 fiction。",
+      "use": "队列候选 + lore 页 FAQ"
+    },
+    {
+      "question": "A question about the Pauli 4-vector",
+      "source": "Physics StackExchange",
+      "source_url": "https://physics.stackexchange.com/questions/879109/a-question-about-the-pauli-4-vector",
+      "heat": "4 分 / 1 答 / 240 浏览, open, SE API 2026-12-29 实测, asked 2026-12-04",
+      "why": "4 分 1 答 240 浏览; 追问 σ̄^μ=(I,−σ⃗) 与降指标后的 σ_μ 是否本来就相等、bar 记号是否多余, 是清理狄拉克代数记号的最快入口, 与 semi-dirac-mass-nullification 页的半狄拉克费米子设定同源。",
+      "map_to": "semi-dirac-mass-nullification",
+      "answer_angle": "真实层: mostly-minus 度规下降指标得 σ_μ=(I,−σ⃗)=σ̄^μ, 单看四矢量指标 bar 确实多余; 保留 bar 是因为 σ^μ 与 σ̄^μ 在 Weyl 表象里是带点与不带点旋量指标的两张不同映射, 出现在 σ^μ p_μ 与 σ̄^μ p_μ 这类双线性中时结构不同。设定层: 半狄拉克费米子在晶体里沿一轴有效质量为零而宏观物体不变轻, 空化设定标 fiction。",
+      "use": "qa 注入次条 + lore 页 FAQ"
+    },
+    {
+      "question": "Does the particle physics picture of symmetry breaking only makes sense in the context of pertubation theory?",
+      "source": "Physics StackExchange",
+      "source_url": "https://physics.stackexchange.com/questions/879119/does-the-particle-physics-picture-of-symmetry-breaking-only-makes-sense-in-the-c",
+      "heat": "4 分 / 0 答 / 169 浏览, open, SE API 2026-12-29 实测, asked 2026-12-05",
+      "why": "4 分 0 答 169 浏览, 0 答可占位; 问“粒子物理里用微扰展开谈对称性破缺”是否只在微扰框架下才有意义, 与 artificial-kondo-lattice 页里涌现对称性与零模的设定话题相邻。",
+      "map_to": "artificial-kondo-lattice",
+      "answer_angle": "真实层: 对称性自发破缺在非微扰层面可用序参量与有效势定义, 但非阿贝尔规范理论里 Higgs 机制、Goldstone 数与“粒子图像”确实来自逐阶展开与能标分离的表述; 公理化 QFT 里只有真空与场, 对称性破缺表现为守恒荷算子不存在或其代数改变(4 维公理化框架下相变存在亦未被严格证明)。设定层: artificial Kondo lattice 把涌现自由度当作逻辑单元, 是小说设定。",
+      "use": "占坑长答候选 + lore 页 FAQ"
+    },
+    {
+      "question": "Is The Bohmian Explanation of Entanglement Consistent with Swapping Experiments?",
+      "source": "Physics StackExchange",
+      "source_url": "https://physics.stackexchange.com/questions/880236/is-the-bohmian-explanation-of-entanglement-consistent-with-swapping-experiments",
+      "heat": "3 分 / 1 答 / 329 浏览, open, SE API 2026-12-29 实测, asked 2026-12-13",
+      "why": "3 分 1 答 329 浏览; 拿 Ma et al. 2012 光子纠缠交换实验反问玻姆力学“非定域关联一被测就断”的叙述, 是讲清“非定域性不等于超光速信号”的现成争论题, 与 arena-tripartite-architecture 页的纠缠/编织话题相接。",
+      "map_to": "arena-tripartite-architecture",
+      "answer_angle": "真实层: 纠缠交换是对两路独立纠缠对各取一个光子做联合的 Bell 态测量, 结果把另两只从未相互作用的光子投影成纠缠态; 玻姆力学在量子平衡假设下给同一套预测, 导引是因为联合测量重新分配非定域关联而非传信号, 与无信号定理不冲突。设定层: Arena 的任意子编织与 Majorana 零模是真实研究方向, “计算竞技场”是虚构结构。",
+      "use": "队列候选 + lore 页 FAQ"
+    },
+    {
+      "question": "How can we calculate the lattice parameters before optimization on DFT?",
+      "source": "Matter Modeling StackExchange",
+      "source_url": "https://mattermodeling.stackexchange.com/questions/14998/how-can-we-calculate-the-lattice-parameters-before-optimization-on-dft",
+      "heat": "3 分 / 2 答 / 309 浏览, open, SE API 2026-12-29 实测, asked 2026-12-13",
+      "why": "3 分 2 答 309 浏览; 新手问 CASTEP 里没有晶格常数时怎么设, 是“先有结构还是先有计算”的经典入口, 与 obstructed-atomic-phantom-grid 页的晶格几何话题自然相接。",
+      "map_to": "obstructed-atomic-phantom-grid",
+      "answer_angle": "真实层: 无文献值时用同类结构作初始猜测, 先固定空间群做原子弛豫再放开晶胞优化; DFT 总能面对平衡点有极小但初始值过差会落到错误相, 常规做法是查文献/ICSD 值、先 relax 原子再 relax 晶胞、检验 k 点与截断能收敛。设定层: obstructed atomic insulator 里电荷中心落在原子之间是真实能带理论, 幽灵格点是小说设定。",
+      "use": "队列候选 + lore 页 FAQ"
+    },
+    {
+      "question": "What is the reason a handful of metals have distinct colours and are they the same?",
+      "source": "Chemistry StackExchange",
+      "source_url": "https://chemistry.stackexchange.com/questions/197233/what-is-the-reason-a-handful-of-metals-have-distinct-colours-and-are-they-the-sa",
+      "heat": "3 分 / 1 答 / 213 浏览, open, SE API 2026-12-29 实测, asked 2026-12-11",
+      "why": "3 分 1 答 213 浏览; 只问纯块体金属里金、铜、铯三种颜色的不同机制, 能自然带出能带结构决定反射谱, 与 type2-superlattice-radar 页的带隙工程同一批概念。",
+      "map_to": "type2-superlattice-radar",
+      "answer_angle": "真实层: 纯金属颜色由可见光波段的带间跃迁与等离子体边缘位置决定: 金的 5d 带跃迁吸收蓝紫使反射偏黄, 铜的 3d 带位置不同给出红橙, 铯的能带结构同样偏黄; 机制同源(带结构决定带间跃迁阈值), 数值各异。设定层: II 类超晶格红外探测器的带隙裁剪是真实工艺, “雷达”部分是小说设定。",
+      "use": "队列候选 + lore 页 FAQ"
+    },
+    {
+      "question": "What Ising coupling does the $\\phi^4$ coupling correspond to?",
+      "source": "Physics StackExchange",
+      "source_url": "https://physics.stackexchange.com/questions/874025/what-ising-coupling-does-the-phi4-coupling-correspond-to",
+      "heat": "1 分 / 1 答 / 212 浏览, open, SE API 2026-12-29 实测, asked 2026-07-07",
+      "why": "1 分 1 答 212 浏览; 问 φ⁴ 耦合常数如何对应伊辛耦合, 恰是“不同微观模型落进同一普适类”的最小示例, 与 kpz-reality-rendering 页的普适类与标度指数话题同源。",
+      "map_to": "kpz-reality-rendering",
+      "answer_angle": "真实层: 2D 伊辛临界点与 φ⁴ 标量场论属同一普适类, 对应关系只在红外/长波极限成立; 格点耦合与连续参数之间没有简单恒等式, 要靠标度、临界指数与算符乘积系数校准(连续极限的质量参数对应 T−T_c, 场强度对应磁化, 需标度因子归一化)。设定层: KPZ 普适类是真实生长界面的统计物理, “现实渲染”是小说设定。",
+      "use": "队列候选 + lore 页 FAQ"
+    },
+    {
+      "question": "How are Dynamical Zeta Function related to Riemann Zeta Function, and would the possible proof of RH be useful to produce new insights?",
+      "source": "Physics StackExchange",
+      "source_url": "https://physics.stackexchange.com/questions/879086/how-are-dynamical-zeta-function-related-to-riemann-zeta-function-and-would-the",
+      "heat": "1 分 / 0 答 / 148 浏览, open, SE API 2026-12-29 实测, asked 2026-12-03",
+      "why": "1 分 0 答 148 浏览, 0 答可占位; 问动力学 ζ 函数与黎曼 ζ 的关系, 核心是周期轨道乘积与转移算符谱, 与 floquet-temporal-matter 页的周期驱动/准能量谱主题相邻(一周期演化算符的本征值即 Floquet 乘子)。",
+      "map_to": "floquet-temporal-matter",
+      "answer_angle": "真实层: 动力系统的 ζ 函数按周期轨道(素周期)加权乘积, 与黎曼 ζ 的形式同构; 其零点/极点对应转移/演化算符的谱, 是量子混沌里连接经典周期轨道与量子能谱的途径; 黎曼假设未被证明, 其对动力系统的反向启示不等于对黎曼假设本身的贡献。设定层: Floquet 工程用周期驱动调制能带与拓扑相是真实研究方向, “可编程时间物质”是小说设定。",
+      "use": "占坑长答 + lore 页 FAQ"
+    },
+    {
+      "question": "Is the Kerr effect dimensionally correct?",
+      "source": "Physics StackExchange",
+      "source_url": "https://physics.stackexchange.com/questions/881505/is-the-kerr-effect-dimensionally-correct",
+      "heat": "0 分 / 1 答 / 69 浏览, open, SE API 2026-12-29 实测, asked 2026-12-28",
+      "why": "0 分 1 答 69 浏览, 今日新题(asked 2026-12-28); 正文只有一行 n=n0+n2·I 量纲是否成立, 是把非线性折射率与响应函数说清楚的轻量题, 与 cooperative-resonance-torsion 页的光学非线性/相干共振话题相接。",
+      "map_to": "cooperative-resonance-torsion",
+      "answer_angle": "真实层: n=n0+n2·I 量纲成立, n2 单位为 m²/W(也常写作 n2′ 配 |E|²); 微观上来自三阶非线性极化率 χ⁽³⁾ 的实部, 与双光子吸收(虚部)成对出现; 电子云机制约飞秒级, 热与取向机制在纳秒以上, 适用时间尺度取决于机制。设定层: cooperative resonance torsion 把相干共振耦合写成宏观扭转, 是小说设定。",
+      "use": "队列候选 + lore 页 FAQ"
+    }
+  ]
+}

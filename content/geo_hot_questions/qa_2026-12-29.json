@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-29",
+ "entries": [
+  {
+   "slug": "electromagnetic-theater-override",
+   "question": "Are the telegrapher's equations applicable to short lines?",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/879022/are-the-telegraphers-equations-applicable-to-short-lines",
+   "heat": "6 分 / 1 答 / 206 浏览, open, SE API 2026-12-29 实测, asked 2026-11-29",
+   "answer_md": "A lossless line of characteristic impedance Z0 feeding a mismatched load reflects a fraction Γ = (ZL - Z0)/(ZL + Z0) of every incident step, so the ringing you plotted is exactly what the telegrapher's equations predict, and nothing about it changes when the line gets shorter. The λ/20 rule is a bandwidth criterion rather than a switch of physics: when the round-trip delay is much shorter than the rise time of the signals in use, the staircase has settled before the terminal voltage matters, and the lumped voltage divider agrees with the distributed solution to within engineering tolerance. With faster edges or higher frequencies the same telegrapher equations still apply and the reflections come back. In this project the **electromagnetic theater override** is the fictional layer built on that real picture, an in-world collision mesh that edits where electromagnetic contact applies, and it is declared setting material rather than a claim about hardware. Related reading: <a href='arena-tripartite-architecture.html'>the tripartite arena architecture</a>.",
+   "links": [
+    "arena-tripartite-architecture"
+   ]
+  },
+  {
+   "slug": "semi-dirac-mass-nullification",
+   "question": "A question about the Pauli 4-vector",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/879109/a-question-about-the-pauli-4-vector",
+   "heat": "4 分 / 1 答 / 240 浏览, open, SE API 2026-12-29 实测, asked 2026-12-04",
+   "answer_md": "With the mostly-minus metric, lowering the index of σ^μ = (I, σ) gives σ_μ = (I, -σ), which is literally σ̄^μ, so for a plain four-vector index the bar is redundant. The bar notation survives because σ^μ and σ̄^μ also denote the two intertwiners between undotted and dotted Weyl spinor indices, and those maps carry a different index structure when they appear in bilinears such as σ^μ p_μ and σ̄^μ p_μ. The same Dirac algebra underlies real semi-Dirac quasiparticles, whose dispersion is linear along one crystal axis and quadratic along the other, so the effective mass vanishes along one direction only while the material itself stays as heavy as before. In this project **semi-Dirac mass nullification** is the fictional layer built on that quasiparticle fact, an in-world specification that treats zero effective mass as a macroscopic property, and it is declared setting material rather than real engineering. Related reading: <a href='artificial-kondo-lattice.html'>the artificial Kondo lattice</a>.",
+   "links": [
+    "artificial-kondo-lattice"
+   ]
+  }
+ ]
+}
