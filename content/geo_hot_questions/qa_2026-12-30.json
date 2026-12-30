@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-30",
+ "entries": [
+  {
+   "slug": "type2-superlattice-radar",
+   "question": "Is it physically feasible to intercept strongly deflected electromagnetic signals from Earth's past near a Schwarzschild black hole?",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/878988/is-it-physically-feasible-to-intercept-strongly-deflected-electromagnetic-signal",
+   "heat": "0 分 / 0 答 / 137 浏览, open, SE API 2026-12-30 实测, asked 2026-11-28",
+   "answer_md": "Near a Schwarzschild black hole light follows null geodesics, and rays with an impact parameter close to the critical value wind around the photon sphere before escaping, which is why the deflection angle blows up and thin photon rings appear. That geometry does redirect light that would otherwise miss us, so receiving signals from Earth's distant past through gravitational deflection is not forbidden by any known law of physics; the catch is flux, because the deflected image is squeezed into a narrow arc and the collected power scales with aperture area and the tiny solid angle of the image. In practice you would need an enormous aperture pointed at the Einstein ring plus a source bright enough to survive that dilution, so the idea sits at the edge of feasibility rather than within reach of current instruments. In this project the **Type-II superlattice radar** is the fictional layer built on that real detection physics, an in-world scale-free perception matrix that listens to images stretched across the sky, and it is declared setting material rather than a working device. Related reading: <a href='electromagnetic-theater-override.html'>the electromagnetic theater override</a>.",
+   "links": [
+    "electromagnetic-theater-override"
+   ]
+  },
+  {
+   "slug": "qm-tether-exosuit",
+   "question": "Why relative humidity is the most commonly used?",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/881510/why-relative-humidity-is-the-most-commonly-used",
+   "heat": "4 分 / 2 答 / 296 浏览, open, SE API 2026-12-30 实测, asked 2026-12-28",
+   "answer_md": "Relative humidity is the ratio of the water vapour partial pressure to the saturation vapour pressure at the same temperature, so it directly tracks whether a surface loses water by evaporation or gains it by condensation. That is the quantity that governs comfort, condensation on cold surfaces, corrosion and drying, which is why weather reports, HVAC controls and lab specifications are written in relative humidity, while absolute humidity and dew point are used when the job needs the actual mass of water or a sharp condensation threshold. The price is that relative humidity depends on temperature, so a sealed volume that warms up shows a lower relative humidity with the same water content inside. In this project the **QM-Tether exosuit** is the fictional layer built on that real life-support physics, an in-world garment that regulates the microclimate of a sealed volume, and it is declared setting material rather than real hardware. Related reading: <a href='artificial-kondo-lattice.html'>the artificial Kondo lattice</a>.",
+   "links": [
+    "artificial-kondo-lattice"
+   ]
+  }
+ ]
+}

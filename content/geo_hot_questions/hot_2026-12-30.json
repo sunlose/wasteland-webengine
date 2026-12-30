@@ -1,0 +1,151 @@
+{
+ "date": "2026-12-30",
+ "generated": "2026-12-30T03:15",
+ "site": "https://sunlose.github.io/wasteland-webengine/",
+ "source_raw": "content/geo_hot_questions/raw_2026-12-30.json",
+ "sources_health": {
+  "stackexchange": 52,
+  "reddit_rss": 0,
+  "hackernews": 9,
+  "dedup": 44,
+  "question_form": 37,
+  "errors": [
+   "reddit/r/AskScienceFiction: URLError Connection reset by peer",
+   "reddit/r/physics: URLError Connection reset by peer",
+   "reddit/r/AskPhysics: URLError Connection reset by peer",
+   "reddit/r/artificial: URLError Connection reset by peer"
+  ],
+  "note": "Reddit 4 板块全部 Connection reset → 该源今日不可用; StackExchange 52 与 HackerNews 9 正常"
+ },
+ "x_tiktok": {
+  "x": "1 次 web_search (site:x.com physics question viral December 2026), 命中 8 条 x.com 帖; 按雪花 ID>>22+1288834974657 换算日期: 2026-12-28 (王辰毅 摄氏温标翻倍 10℃×2 争议, zhihu 400 万围观转述, x.com 互动数搜索页未给), 2026-12-28 (Stanley 硬盘存满是否更重, 互动数未给), 2026-12-27 (PhysInHistory 轻子质量比 0.66666, 页显 52.5K views / 359 likes / 21 replies), 2026-12-21, 2026-12-13, 2026-12-12, 2026-12-06, 2026-12-04; 两条 12-28 帖为中文转述且缺 x.com 端互动数, PhysInHistory 帖是陈述句不是提问, 均未入选 12 条; 未编造。",
+  "tiktok": "1 次 web_search (tiktok physics explained viral question what if December 2026), 命中 7 条带视频 ID 的 TikTok/tikwm/tokgauge 页; ID>>32 换算日期: 2026-12-27 (antigravity 负质量 1 条), 2026-12-23, 2026-12-15 (thewhatiflabdesk 时间停止与光, 互动数未核实), 2026-12-14, 2026-12-12, 2026-12-05 (@whatif.physics3d 掉进木星, tokgauge 页显示 335.8K views), 2026-10-13; 另命中 genzhype 页面记录 2026-10/11 巨人流行歌星模因 (非物理, 排除); 仅 @whatif.physics3d 一条写入队列第 12 条, 指标仅采信 tokgauge 页 335.8K views",
+  "verified": "partial",
+  "note": "X/TikTok 均由搜索页实录, 日期由 snowflake / 视频 ID 换算; 未核实的互动数均已标注"
+ },
+ "heat_verification": "12 条中 11 条 SE 题全部经 api.stackexchange.com 2.3 实测 (quota 287→251, 分站点两批 + 答案正文 2 题), 11 条全部 open 无 closed_reason; 第 12 条为 TikTok 短片, 播放量取 tokgauge 页快照, 评论点赞未核实。",
+ "dedup_note": "对照账本 hot_*.json + qa_*.json (seen_urls 469 / seen_q 746), 今日 raw 44 条里除负分与薄题外绝大多数为已收录题; raw 未收录且正分的 SE 新题仅 8 条 (最高 4 分: 881510 相对湿度, 881518 Bianchi), 12 条 source_url 与账本零重叠。",
+ "backlog_note": "SE API 近 30 天按票数补查 10 站 (落盘 /tmp/geo_se_pool30_2026-12-30.json, 315 条, 未收录 open 正分 231 条), 另以 15 个关键词补查 (落盘 /tmp/geo_se_kw_2026-12-30.json, 命中极少且均已收录)。补入 9 条: 879105 (1/2 in Einstein tensor), 774484 (SSR 光耦), 774295 (运放反馈失真), 774317 (电阻热噪声), 62690 (流星雨峰值), 62700 (类地行星尺寸分布), 879140 (12 分钟煮饭), 878988 (黑洞折返古信号), 62690 同批. 剔除: 881508 与 881527 closed, 负分题 (881514 -1, 277373 -1, 70846 -4), 881532/880471 超专业且 0 答, scifi 站全是故事辨识题, HN 9 条 (最高 Ask HN 软件工程乐观论 83 分 168 答, 非物理) 未入选. 映射较松的一条: 774295 运放负反馈失真 → arena-tripartite-architecture, 已在 answer_angle 中注明. 未复用 12-22 已列但账本漏记的吸血鬼题 277303.",
+ "entries": [
+  {
+   "question": "Is the abelian Bianchi identity $\\mathrm dF = 0$ in electromagnetism a topological statement, or not?",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/881518/is-the-abelian-bianchi-identity-mathrm-df-0-in-electromagnetism-a-topologic",
+   "heat": "4 分 / 1 答 / 112 浏览, open, SE API 2026-12-30 实测, asked 2026-12-28",
+   "why": "12-28 新题, 问 dF=0 是无磁单极的拓扑陈述还是局域恒等式; 现有 1 答从电磁对偶与作用量出发给出清晰分界, 适合把局域与全局的区别讲透, 正对 electromagnetic-theater-override 页的电磁接触边界设定。",
+   "map_to": "electromagnetic-theater-override",
+   "answer_angle": "真实层: 单连通 patch 上 F=dA 经 Poincaré 引理直接给出 dF=0, 属运动学恒等式; 全局层面 F 是 U(1) 丛曲率, 非平凡陈类对应磁单极通量, 量子理论里受 Dirac 量子化约束; 答主强调场论应从作用量出发, 光在 F 层面把 E 或 B 当源荷是对称的。设定层: electromagnetic theater override 是虚构的碰撞网格改写, 标 fiction。",
+   "use": "队列候选 + lore 页 FAQ"
+  },
+  {
+   "question": "Is it physically feasible to intercept strongly deflected electromagnetic signals from Earth's past near a Schwarzschild black hole?",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/878988/is-it-physically-feasible-to-intercept-strongly-deflected-electromagnetic-signal",
+   "heat": "0 分 / 0 答 / 137 浏览, open, SE API 2026-12-30 实测, asked 2026-11-28",
+   "why": "0 答可占位; 设想用史瓦西黑洞强偏折把地球远古留下的电磁辐射折回观测点, 是“听宇宙过去回响”的硬科幻题材, 直接落在 type2-superlattice-radar 的尺度无关感知矩阵设定。",
+   "map_to": "type2-superlattice-radar",
+   "answer_angle": "真实层: 近临界碰撞参数的光线绕光子球多圈再逸出, 偏折角发散并形成细光子环/爱因斯坦环; 几何上可把原本掠过地球的光折向观测者, 但像被摊成窄弧, 收到功率受集光面积与像立体角限制, 需要巨型口径对准星环, 属可行边界而非现有仪器能力。设定层: type-II 超晶格雷达是建在这套探测物理上的虚构层, 标 fiction。",
+   "use": "qa 注入主条 + lore 页 FAQ"
+  },
+  {
+   "question": "Why does the $\\frac{1}{2}$ show up in the Einstein Tensor?",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/879105/why-does-the-frac12-show-up-in-the-einstein-tensor",
+   "heat": "4 分 / 2 答 / 339 浏览, open, SE API 2026-12-30 实测, asked 2026-12-04",
+   "why": "4 分 2 答 339 浏览, 2 答都在正面解释 1/2 的来源 (作用量对度规变分的迹项 + 比安基恒等式定出无散组合), 是曲率几何与全息投影类设定最好的科普入口。",
+   "map_to": "holographic-kpz-projection",
+   "answer_angle": "真实层: 1/2 来自 Einstein-Hilbert 作用量对度规变分时 √|g| 的迹项, 或等价地来自收缩比安基恒等式 ∇^μ R_μν = ½∇_ν R 后取无散组合 G_μν = R_μν − ½ g_μν R, 与时空维度无关。设定层: holographic KPZ projection 是虚构的高维渲染框架, 标 fiction。",
+   "use": "队列候选 + lore 页 FAQ"
+  },
+  {
+   "question": "Why relative humidity is the most commonly used?",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/881510/why-relative-humidity-is-the-most-commonly-used",
+   "heat": "4 分 / 2 答 / 296 浏览, open, SE API 2026-12-30 实测, asked 2026-12-28",
+   "why": "4 分 2 答 296 浏览, 12-28 新题, 问为什么湿度标尺选相对湿度而不是绝对湿度或露点; 答案直指蒸发与凝结判据, 可自然接到载具密闭舱微气候这块 exosuit 设定。",
+   "map_to": "qm-tether-exosuit",
+   "answer_angle": "真实层: 相对湿度是同一温度下水汽分压与饱和蒸汽压之比, 直接决定表面蒸发还是凝结, 所以舒适度, 冷表面结露, 腐蚀与干燥全用它; 代价是它随温度变, 同含水量升温后 RH 降; 需要真实含水量看绝对湿度, 需要凝结点看露点。设定层: QM-Tether exosuit 是建在生命保障物理上的虚构外骨骼, 标 fiction。",
+   "use": "qa 注入次条 + lore 页 FAQ"
+  },
+  {
+   "question": "Why does a solid state relay need optical isolation?",
+   "source": "Electronics StackExchange",
+   "source_url": "https://electronics.stackexchange.com/questions/774484/why-does-a-solid-state-relay-need-optical-isolation",
+   "heat": "10 分 / 6 答 / 907 浏览, open, SE API 2026-12-30 实测, asked 2026-12-11",
+   "why": "10 分 6 答 907 浏览, 本日未收录池分数与答题量最高; 用光耦把控制侧与负载侧做电流隔离, 零电流路径靠光子跨隔离栅, 是 electromagnetic-theater-override 页电磁接触主题的工程版本。",
+   "map_to": "electromagnetic-theater-override",
+   "answer_angle": "真实层: 光耦让控制侧与高压负载侧没有共导电路径, 隔离栅承受上千伏, 信号靠发光二极管加光敏管/光敏栅极传输; 若直接电压控制栅极, 就失去电流隔离与高共模抑制, 还引入接地环路; 选 photoMOS 也因为它能传模拟小信号。设定层: electromagnetic theater override 是虚构的接触网格改写, 标 fiction。",
+   "use": "队列推荐候选 + lore 页 FAQ"
+  },
+  {
+   "question": "Why does negative feedback reduce distortion in an operational amplifier but not completely eliminate it?",
+   "source": "Electronics StackExchange",
+   "source_url": "https://electronics.stackexchange.com/questions/774295/why-does-negative-feedback-reduce-distortion-in-an-operational-amplifier-but-not",
+   "heat": "9 分 / 6 答 / 894 浏览, open, SE API 2026-12-30 实测, asked 2026-11-28",
+   "why": "9 分 6 答 894 浏览; 失真被压低 1+Aβ 倍却不归零, 因为开环增益有限且随频率跌落, 输出级非线性在环路内仍留残差, 可类比三方架构的制衡而非消灭。",
+   "map_to": "arena-tripartite-architecture",
+   "answer_angle": "真实层: 负反馈把开环非线性按环路增益 1+Aβ 折算到输入, 反馈网络本身线性时闭环失真约降 1+Aβ 倍; 残留来自开环增益有限与随频率下降, 输出级摆幅与压摆率限制, 以及反馈网络并非理想; 高频谐波还有相位余量问题。设定层: Computational Arena 三方架构是小说设定, 标 fiction; 此处映射偏松, 用作三方制衡讨论入口。",
+   "use": "队列候选 + lore 页 FAQ"
+  },
+  {
+   "question": "Does a self-heating conductor \"obey\" Ohm's Law via its contrapositive?",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/881515/does-a-self-heating-conductor-obey-ohms-law-via-its-contrapositive",
+   "heat": "2 分 / 3 答 / 256 浏览, open, SE API 2026-12-30 实测, asked 2026-12-28",
+   "why": "2 分 3 答 256 浏览, 12-28 新题; 发热线圈的 I-V 曲线趋平到底算不算违反欧姆定律, 答案把它拆成瞬时局域欧姆关系与温度依赖电导两层, 是电磁页“接触即电阻”的好补丁。",
+   "map_to": "electromagnetic-theater-override",
+   "answer_angle": "真实层: 瞬时局域关系 V=IR 仍成立, 变的是电导随温度升高而变, 所以同一支路上的 V/I 随时间变化; 欧姆定律的严格表述是“若电导为常数则 I-V 线性”, 其逆否命题只说 I-V 非线性意味着电导非常数, 不等于定律失效; 实验上需准稳态测量或温度补偿才能分离两个效应。设定层: electromagnetic theater override 是虚构设定, 标 fiction。",
+   "use": "队列候选 + lore 页 FAQ"
+  },
+  {
+   "question": "Why does a resistor generate thermal noise even when no external voltage is applied?",
+   "source": "Electronics StackExchange",
+   "source_url": "https://electronics.stackexchange.com/questions/774317/why-does-a-resistor-generate-thermal-noise-even-when-no-external-voltage-is-appl",
+   "heat": "4 分 / 3 答 / 484 浏览, open, SE API 2026-12-30 实测, asked 2026-11-30",
+   "why": "4 分 3 答 484 浏览; 约翰逊-奈奎斯特噪声由载流子热运动与涨落耗散定理给出, 与信号无关的噪声底限, 可接到 phantom grid 页原子尺度读出的噪声极限。",
+   "map_to": "obstructed-atomic-phantom-grid",
+   "answer_angle": "真实层: 电阻内部载流子按温度做随机热运动, 涨落耗散定理把这种涨落与电阻的耗散系数绑定, 端电压均方根为 sqrt(4kTRΔf); 无外电压只是没有平均电流, 涨落电流仍存在; 噪声功率与绝对温度成正比, 与电阻值的依赖来自带宽匹配。设定层: obstructed atomic phantom grid 是虚构的原子尺度网格设定, 标 fiction。",
+   "use": "队列候选 + lore 页 FAQ"
+  },
+  {
+   "question": "Does the date for a meteor shower's peak activity differ for countries on opposite side of the same hemisphere?",
+   "source": "Astronomy StackExchange",
+   "source_url": "https://astronomy.stackexchange.com/questions/62690/does-the-date-for-a-meteor-showers-peak-activity-differ-for-countries-on-opposi",
+   "heat": "11 分 / 2 答 / 590 浏览, open, SE API 2026-12-30 实测, asked 2026-12-13",
+   "why": "11 分 2 答 590 浏览, 本日未收录池最高分; 峰值日期是轨道几何与世界时决定的同一瞬间, 各地差异来自本地夜间与辐射点高度, 是同一片天空不同观察点如何被“渲染”的清晰例子。",
+   "map_to": "kpz-reality-rendering",
+   "answer_angle": "真实层: 流星群峰值是地球穿过碎屑带极大密度处的外推时刻, 全世界同一 UTC 瞬间; 差别在可观测窗口: 本地夜晚是否落在该时刻, 辐射点是否在地平线上高度合适, 以及月光与晨昏蒙影; 日期标注常按某个时区惯例写, 跨半球与跨时区国家看到的实际峰值时段会分开。设定层: KPZ 现实渲染是虚构的程序化天空设定, 标 fiction。",
+   "use": "队列候选 + lore 页 FAQ"
+  },
+  {
+   "question": "Why does it always take exactly 12 minutes to cook rice?",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/879140/why-does-it-always-take-exactly-12-minutes-to-cook-rice",
+   "heat": "6 分 / 2 答 / 795 浏览, open, SE API 2026-12-30 实测, asked 2026-12-06",
+   "why": "6 分 2 答 795 浏览; 水量变米量变却总在 12 分钟熟, 是热传导时间尺度与淀粉糊化温度窗口的日常实验, 门槛低, 适合书页科普长答引流。",
+   "map_to": "book",
+   "answer_angle": "真实层: 沸水把温度钉在约 100 摄氏度, 米粒内部传热靠一个大致固定的扩散长度决定时间, 量多量少只改变达到该时间的路径而非单粒热扩散尺度; 淀粉糊化在特定温度区间完成, 12 分钟是经验上落在这窗口内的固定点, 高海拔低沸点会让它变长。设定层: 无, 书页科普。",
+   "use": "队列推荐 + 书页导航"
+  },
+  {
+   "question": "Where does Earth fall in the size distribution of all terrestrial planets?",
+   "source": "Astronomy StackExchange",
+   "source_url": "https://astronomy.stackexchange.com/questions/62700/where-does-earth-fall-in-the-size-distribution-of-all-terrestrial-planets",
+   "heat": "3 分 / 2 答 / 685 浏览, open, SE API 2026-12-30 实测, asked 2026-12-22",
+   "why": "3 分 2 答 685 浏览, 12-22 新题; 地球在已知岩质行星里算大, 但在观测选择效应下分布上限谁也说不清, 适合做“人类不是宇宙中心”的硬科幻世界观导论。",
+   "map_to": "book",
+   "answer_angle": "真实层: 太阳系内地球是最大岩质行星, 金星略小, 其余小得多; 已知系外岩质行星样本被凌星法与径向速度法的探测偏差主导, 大半径更容易被发现, 因此当前分布不能直接读成自然分布; 小质量行星与自由漂浮岩质天体的计数仍在补。设定层: 无, 书页科普。",
+   "use": "队列候选 + 书页导航"
+  },
+  {
+   "question": "What if you fell into Jupiter? Your suit can't break, and neither can you.",
+   "source": "TikTok",
+   "source_url": "https://tokgauge.com/@whatif.physics3d/video/7715866084347268374",
+   "heat": "335.8K views (tokgauge 页), 2026-12-05 发布; 其余互动数页面标注不清未核实",
+   "why": "web_search 命中带发布日期与播放量的 TikTok 物理短片 (0:56, 模拟木星内部下落); 极端环境下的舱体与人体设计是 exosuit 页面的天然话题, 短视频可直接对接。",
+   "map_to": "qm-tether-exosuit",
+   "answer_angle": "真实层: 木星大气随深度升温升压, 没有固态表面, 氢逐渐进入金属态, 深处温度上千 K; 1995 年伽利略号坠入器进入木星大气, 发回不到一小时数据后在大气深处被压毁; 人在无推进剪切下会沿压力梯度下沉, 真实工程只能靠有限深度探头而非载人。设定层: QM-Tether exosuit 是虚构外骨骼, 标 fiction。",
+   "use": "短视频选题 + lore 页 FAQ"
+  }
+ ]
+}
