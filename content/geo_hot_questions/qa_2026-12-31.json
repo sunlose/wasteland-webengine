@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-31",
+ "entries": [
+  {
+   "slug": "cooperative-resonance-torsion",
+   "question": "Why doesn't sugar spontaneously switch chirality?",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/867717/why-doesnt-sugar-spontaneously-switch-chirality",
+   "heat": "26 分 / 3 答 / 2463 浏览, open, SE API 2026-12-31 实测, asked 2026-01-09",
+   "answer_md": "Mainstream quantum chemistry answers this with a very high barrier: the left and right handed forms of a sugar molecule sit in two wells separated by a barrier large enough that the tunnelling splitting is fantastically small, far smaller than any perturbation from the surrounding liquid. The environment also scatters off the molecule in ways that distinguish the two enantiomers, so any prepared superposition decoheres almost immediately instead of oscillating between handedness. Experiments that do watch coherent enantiomer interconversion, for example microwave studies of benzyl alcohol and its fluorinated cousin, use small molecules with low barriers and carefully isolated conditions, not table sugar. In this project, **cooperative resonance torsion** is the fictional layer built on that real chemistry, an imagined material in which many chiral units flip their handedness in step; it is setting material, not a claim about real matter. Related reading: <a href='semi-dirac-mass-nullification.html'>semi Dirac mass nullification</a>.",
+   "links": [
+    "semi-dirac-mass-nullification"
+   ]
+  },
+  {
+   "slug": "holographic-kpz-projection",
+   "question": "How seriously is the emergence of gravity/spacetime from quantum information regarded in current research?",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/873388/how-seriously-is-the-emergence-of-gravity-spacetime-from-quantum-information-reg",
+   "heat": "6 分 / 1 答 / 458 浏览, open, SE API 2026-12-31 实测, asked 2026-06-16",
+   "answer_md": "The honest status is that this is an active research programme, not a settled result. Holography is sharp in specific settings: AdS/CFT is a concrete duality, black hole entropy obeys the Bekenstein-Hawking area law, Jacobson showed in 1995 that Einstein's equations follow from thermodynamics of local Rindler horizons, and entanglement entropy has been argued to encode geometry. What remains unresolved is whether any of this means spacetime is literally emergent in our own universe, and different communities weight it very differently. In this project, the **holographic KPZ projection** page takes that real body of work as inspiration and then adds a fictional device that renders bulk physics from a boundary projection; the device is declared setting material. Related reading: <a href='kpz-reality-rendering.html'>KPZ reality rendering</a>.",
+   "links": [
+    "kpz-reality-rendering"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "date": "2026-12-31",
+ "generated": "2026-12-31T02:05",
+ "site": "https://sunlose.github.io/wasteland-webengine/",
+ "source_raw": "content/geo_hot_questions/raw_2026-12-31.json",
+ "sources_health": {
+  "stackexchange": 52,
+  "reddit_rss": 0,
+  "hackernews": 7,
+  "dedup": 40,
+  "question_form": 35,
+  "errors": [
+   "reddit/r/physics: URLError Connection reset by peer",
+   "reddit/r/AskPhysics: URLError Connection reset by peer",
+   "reddit/r/artificial: URLError Network is unreachable",
+   "reddit/r/singularity: URLError Connection reset by peer"
+  ],
+  "note": "Reddit 4 板块全部连接失败 → 该源今日不可用; StackExchange 52 与 HackerNews 7 正常"
+ },
+ "x_tiktok": {
+  "x": "1 次 web_search (physics hard science fiction question viral X Twitter December 2026); 命中 x.com 帖 1 条 (@matterasmachine 2026-12-08, 55.8K views, 陈述句非提问), 其余为第三方报道 (MIT 三体问题 PSPACE-hard 预印本 12-18 在 X 引发讨论) 与 reddit 帖; 无 2026-12 提问形态且互动数可核实的 X 帖, 未入选, 未编造",
+  "tiktok": "1 次 web_search (tik tok viral science question 2026 physics sci-fi); 命中 5 条独立 TikTok 视频页, 发布日期均在 2026-08 ~ 2026-10 (如 @man_ia_c 2026-10-06 19.8M views 电子消失 5 秒), 无 2026-12 新帖, 未入选, 未编造"
+ },
+ "heat_verification": "12 条全部经 api.stackexchange.com 2.3 实测 (quota 288→238), 无 closed_reason; 30 天按票池 10 站 408 条 + 两轮关键词检索 63+ 条补入, 落盘 /tmp/geo_se_pool30_2026-12-31.json 与 /tmp/geo_se_kw_2026-12-31.json",
+ "dedup_note": "账本 seen_urls 490 / seen_q 473 比对; raw 40 条里 19 条已收录回避; 今日 12 条零重叠 (明细见 QUEUE.md 备注)",
+ "entries": [
+  {
+   "question": "Why doesn't sugar spontaneously switch chirality?",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/867717/why-doesnt-sugar-spontaneously-switch-chirality",
+   "heat": "26 分 / 3 答 / 2463 浏览, open, SE API 2026-12-31 实测, asked 2026-01-09",
+   "why": "本日池最高热度的物理提问 (26 分 3 答 2463 浏览); 问 Hund 悖论下糖分子为何不自发翻转手性, 即势垒、隧穿劈裂与退相干三件事, 与 cooperative-resonance-torsion 页的手性扭转共振设定直接同题。",
+   "map_to": "cooperative-resonance-torsion",
+   "answer_angle": "真实层: 左右对映体间隔着很高的势垒, 隧穿劈裂极小, 环境散射又能分辨两种手性, 所以任何叠加态几乎立即退相干; 实验上能观测到相干对映异构化的往往是势垒低的小分子 (苯甲醇类) 并需微波激发与隔离条件。设定层: cooperative resonance torsion 是虚构材料设定, 标 fiction。",
+   "use": "qa 注入主条 + lore 页 FAQ"
+  },
+  {
+   "question": "How seriously is the emergence of gravity/spacetime from quantum information regarded in current research?",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/873388/how-seriously-is-the-emergence-of-gravity-spacetime-from-quantum-information-reg",
+   "heat": "6 分 / 1 答 / 458 浏览, open, SE API 2026-12-31 实测, asked 2026-06-16",
+   "why": "6 分 1 答 458 浏览; 问全息原理、AdS/CFT 与纠缠涌现时空在理论物理里的真实地位, 与 holographic-kpz-projection 页的边界信息投影设定同题, 回答可天然分「已知对偶」与「未定论纲领」两层。",
+   "map_to": "holographic-kpz-projection",
+   "answer_angle": "真实层: Bekenstein-Hawking 熵、AdS/CFT 对偶、Jacobson 1995 热力学推导 Einstein 方程、Van Raamsdonk 2010 纠缠与几何 都是真实文献; AdS/CFT 是具体对偶, 涌现时空是活跃但未定论的研究方, 不能写成已证结论。设定层: holographic KPZ projection 是虚构装置, 标 fiction。",
+   "use": "qa 注入次条 + lore 页 FAQ"
+  },
+  {
+   "question": "Why does LIGO use an IR laser?",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/871783/why-does-ligo-use-an-ir-laser",
+   "heat": "25 分 / 2 答 / 1688 浏览, open, SE API 2026-12-31 实测, asked 2026-04-28",
+   "why": "25 分 2 答 1688 浏览; 相位差随波长变短变大, 但 LIGO 反而选 1064 nm 红外激光, 因为瓶颈是热噪声与镀膜吸收而非相位, 与 type2-superlattice-radar 的尺度无关感知矩阵的频率与噪声权衡设定同题。",
+   "map_to": "type2-superlattice-radar",
+   "answer_angle": "真实层: Δφ≈4πhL/λ 确实随波长缩短变大, 但 LIGO 的噪声底限由热噪声与镜面镀膜吸收/散射主导; 1064 nm Nd:YAG 高功率低线宽激光成熟, 短波下镜面吸收散射上升导致信噪比下降 (答题者称镀膜反射率约每 500 万光子漏 1 个)。设定层: type-II superlattice radar 标 fiction。",
+   "use": "队列第 3 推荐 + lore 页 FAQ"
+  },
+  {
+   "question": "Why does my phone get warm while it is charging?",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/878869/why-does-my-phone-get-warm-while-it-is-charging",
+   "heat": "15 分 / 2 答 / 2030 浏览, open, SE API 2026-12-31 实测, asked 2026-11-23",
+   "why": "15 分 2 答 2030 浏览; 问充电时手机发热的物质来源, 是电流平方损耗与电化学极化的日常演示, 门槛低, 适合书页硬科幻能源与热管理章节导流。",
+   "map_to": "book",
+   "answer_angle": "真实层: 充电链路里的串联电阻产生焦耳热且随电流平方增大, 电池内部的极化过电位与副反应也放热; 快充在低 SOC 段电流大, 单位时间发热更高, 温度升高又反过来影响电池寿命; 具体比例因机型与充电曲线而异。设定层: 无, 书页科普。",
+   "use": "队列推荐 + 书页导航"
+  },
+  {
+   "question": "Is there a circuit that can connect either a PNP or NPN switching sensor?",
+   "source": "Electronics StackExchange",
+   "source_url": "https://electronics.stackexchange.com/questions/774451/is-there-a-circuit-that-can-connect-either-a-pnp-or-npn-switching-sensor",
+   "heat": "11 分 / 9 答 / 1033 浏览, open, SE API 2026-12-31 实测, asked 2026-12-10",
+   "why": "11 分 9 答 1033 浏览, 9 个答案可对照; PNP 高边与 NPN 集电极开路传感器共用一个输入口的兼容电路, 是接口覆盖与领口保护的实际工程题, 接 electromagnetic-theater-override 的接口覆盖设定。",
+   "map_to": "electromagnetic-theater-override",
+   "answer_angle": "真实层: NPN 传感器需上拉灌电流、PNP 需下拉拉电流, 共用输入口常用双电阻网络加钳位/保护或比较器; 9 答里会给出具体拓扑与 MCU 过压保护注意点, 应逐条对照。设定层: electromagnetic theater override 标 fiction。",
+   "use": "队列候选 + lore 页 FAQ"
+  },
+  {
+   "question": "Circularly Polarized Light Angular Momentum Paradox",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/874029/circularly-polarized-light-angular-momentum-paradox",
+   "heat": "9 分 / 2 答 / 384 浏览, open, SE API 2026-12-31 实测, asked 2026-07-07",
+   "why": "9 分 2 答 384 浏览; 圆偏振光角动量到底存在哪里, 平面波 J=∫r×(E×B) 对称性为零与自旋角动量的矛盾, 是手性光学的基础题, 与 cooperative-resonance-torsion 页的光学手性设定同源。",
+   "map_to": "cooperative-resonance-torsion",
+   "answer_angle": "真实层: 无限平面波按 ∫r×(E×B) 计算总角动量为零, S+L 分解只在有限体积、表面项可忽略时成立; 圆偏振光携带自旋角动量由 Beth 实验支持; 矛盾源于平面波无限延展的理想化。设定层: cooperative resonance torsion 标 fiction。",
+   "use": "队列候选 + lore 页 FAQ"
+  },
+  {
+   "question": "Observer at the core of a collapsing star",
+   "source": "Astronomy StackExchange",
+   "source_url": "https://astronomy.stackexchange.com/questions/62721/observer-at-the-core-of-a-collapsing-star",
+   "heat": "5 分 / 1 答 / 191 浏览, open, SE API 2026-12-31 实测, asked 2026-12-29",
+   "why": "12-29 新题 5 分 1 答 191 浏览; 问坍缩星核中心观测者的经历在中微子星与黑洞两种命运下如何不同, 是观测者视角与时空被「渲染」的具象场景, 贴 kpz-reality-rendering 页。",
+   "map_to": "kpz-reality-rendering",
+   "answer_angle": "真实层: 核心坍缩时中心区密度和温度急升, 在视界形成前经历一段高温高压的原中子星阶段; 落向黑洞的原核在视界之后不能向外发光, 外部观测者看到的信号会被红移并逐渐变暗; 中心观测者的体验依赖视界是否已吞没该点, 与具体质量与状态方程有关。设定层: kpz reality rendering 标 fiction。",
+   "use": "队列候选 + lore 页 FAQ"
+  },
+  {
+   "question": "How do pyrite crystals take on dodecagonal shapes with pentagonal facets?",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/874220/how-do-pyrite-crystals-take-on-dodecagonal-shapes-with-pentagonal-facets",
+   "heat": "5 分 / 2 答 / 260 浏览, open, SE API 2026-12-31 实测, asked 2026-07-14",
+   "why": "5 分 2 答 260 浏览; 黄铁矿五边形面十二面体与立方单胞如何统一, 是周期晶格与非周期外形的几何题, 接 obstructed atomic phantom grid 的受阻原子晶格设定。",
+   "map_to": "obstructed-atomic-phantom-grid",
+   "answer_angle": "真实层: 黄铁矿 pyritohedron 由等轴晶系 {210} 晶面组合, 五边形面并非正五边形, 外形由生长速率与表面能决定, 不是准晶的严格五次对称; 与真准晶 (如 Al-Ni-Co) 的对比要点应分开写。设定层: obstructed atomic phantom grid 标 fiction。",
+   "use": "队列候选 + lore 页 FAQ"
+  },
+  {
+   "question": "Apparent flaw in classical explanation of radiation pressure",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/867843/apparent-flaw-in-classical-explanation-of-radiation-pressure",
+   "heat": "5 分 / 1 答 / 660 浏览, open, SE API 2026-12-31 实测, asked 2026-01-12",
+   "why": "5 分 1 答 660 浏览; 对经典辐射压推导中电场振荡与磁场力相位差的质疑, 答案要澄清时间平均与洛伦兹力, 正对 electromagnetic-theater-override 页的电磁作用边界设定。",
+   "map_to": "electromagnetic-theater-override",
+   "answer_angle": "真实层: 振荡电荷所受磁场力 qv×B 的时间平均不为零, 速度与磁场有 90 度相位差, 净力沿光传播方向; 吸收面辐射压 P/c, 镜面 2P/c; 量子描述为光子动量 ħk 与反射动量转移。设定层: electromagnetic theater override 标 fiction。",
+   "use": "队列候选 + lore 页 FAQ"
+  },
+  {
+   "question": "How would Mesolithic tools and grips differ for a bilaterally symmetrical 5-fingered hand with two opposable thumbs?",
+   "source": "Worldbuilding StackExchange",
+   "source_url": "https://worldbuilding.stackexchange.com/questions/277394/how-would-mesolithic-tools-and-grips-differ-for-a-bilaterally-symmetrical-5-fing",
+   "heat": "5 分 / 1 答 / 172 浏览, open, SE API 2026-12-31 实测, asked 2026-12-29",
+   "why": "12-29 新题 5 分 1 答 172 浏览; 双对生拇指外星人的石器握持与工具设计, 是人机接口与手型适配的设定题, 可接 qm-tether-exosuit 页的手套与外骨骼接口设定, 映射偏松已在 answer_angle 注明。",
+   "map_to": "qm-tether-exosuit",
+   "answer_angle": "真实层: 双拇指加中央长指形成三点对捏, 会增加抓握与翻转自由度; 石器打制的锤击剥片依赖腕掌力传导, 柄粗和支点须匹配手型; 目前没有该手型的实证研究, 属外推。设定层: qm-tether exosuit 标 fiction, 其手套接口须按非人手型重新设计。",
+   "use": "队列候选 + lore 页 FAQ"
+  },
+  {
+   "question": "Bloch theorem when the translation operator satisfies $T^M = e^{i\\phi} I$",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/869917/bloch-theorem-when-the-translation-operator-satisfies-tm-ei-phi-i",
+   "heat": "2 分 / 1 答 / 294 浏览, open, SE API 2026-12-31 实测, asked 2026-03-08",
+   "why": "2 分 1 答 294 浏览; 平移算符 T^M=e^{iφ}I 的扭曲边界条件, 与 Floquet 时间平移对称性同构, 直接对应 floquet-temporal-matter 页的时间晶格设定。",
+   "map_to": "floquet-temporal-matter",
+   "answer_angle": "真实层: T^M=e^{iφ}I 给出 k=(2πn+φ)/L 的动量量子化, 是磁通或扭曲边界条件的效应; Floquet 系统按时间平移一拍的本征态得到准能谱, 时间平移对称性破缺是时间晶体的核心概念; 注意与空间周期性的区别。设定层: floquet temporal matter 标 fiction。",
+   "use": "队列候选 + lore 页 FAQ"
+  },
+  {
+   "question": "Why does definite helicity force $\\psi_1$ and $\\psi_2$ to be zero for chiral zero modes in an axion string?",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/867714/why-does-definite-helicity-force-psi-1-and-psi-2-to-be-zero-for-chiral-zer",
+   "heat": "2 分 / 0 答 / 80 浏览, open, SE API 2026-12-31 实测, asked 2026-01-09",
+   "why": "2 分 0 答 80 浏览, 0 答可占位; 轴子弦手性零模的狄拉克方程推导, 问确定螺旋度为何迫使部分分量为零, 与 semi-dirac-mass-nullification 的有效质量空化设定同题。",
+   "map_to": "semi-dirac-mass-nullification",
+   "answer_angle": "真实层: 轴子弦背景耦合的 Dirac 方程中, 向左传播的手性零模 ansatz 代入后部分分量被方程约束为零, 一维有效质量项由背景势相位与径向轮廓决定; 该推导出自 Bagherian 等 arXiv:2310.01476, 应标注未同行评议。设定层: semi-dirac mass nullification 标 fiction。",
+   "use": "队列候选 + lore 页 FAQ"
+  }
+ ]
+}
