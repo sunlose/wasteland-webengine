@@ -1,0 +1,148 @@
+{
+ "date": "2027-01-01",
+ "generated": "2027-01-01T01:00",
+ "site": "https://sunlose.github.io/wasteland-webengine/",
+ "source_raw": "content/geo_hot_questions/raw_2027-01-01.json",
+ "sources_health": {
+  "stackexchange": 48,
+  "reddit_rss": 0,
+  "hackernews": 4,
+  "dedup": 36,
+  "question_form": 33,
+  "errors": [
+   "reddit/r/scifi: HTTPError 404",
+   "reddit/r/booksuggestions: HTTPError 429",
+   "reddit/r/suggestmeabook: HTTPError 429",
+   "reddit/r/AskScienceFiction: HTTPError 404"
+  ],
+  "note": "Reddit 4 板块全部 404/429 → 该源今日不可用; StackExchange 48 与 HackerNews 4 正常"
+ },
+ "x_tiktok": {
+  "x": "1 次 web_search (site:x.com physics question viral December 2026 hard science fiction); 命中 x.com 帖 10 条, 其中可核日期为 2026-12 的 3 条: @amazing_physics 2026-12-02 Gaia BH27 近邻黑洞, @elonmusk 2026-12-14 (21.6K views), @andrewmarkhenry 2026-12-30 (26.7K views); 另 @fermatslibrary O'Neill 圆筒帖自称 this week 无明确日期; 全部为陈述句无提问形态, 未入选, 未编造",
+  "tiktok": "1 次 web_search (TikTok viral physics sci-fi question December 2026); 命中 10 条独立视频页, 有明确日期的最新为 @theworlddcd 2026-12-15 (电子排斥, 嘴唇不相触, 1:21), 其余 2026-11-24 至 2026-12-06, 另有 discover 聚合页无独立日期; 页面未给可核实播放/点赞数, 未入选, 未编造"
+ },
+ "heat_verification": "12 条全部经 api.stackexchange.com 2.3 实测 (quota 287→148), 无 closed_date; 落盘 /tmp/geo_se_pool30_2027-01-01.json (10 站 30 天按票) 与 /tmp/geo_se_kw_2027-01-01.json",
+ "dedup_note": "账本 (重建自 hot_*.json, 题号 478 / 题面 460) 比对; raw 36 条未收录 21 条, 12 条零重叠",
+ "entries": [
+  {
+   "question": "Question about single-particle picture in solid state physics",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/881554/question-about-single-particle-picture-in-solid-state-physics",
+   "heat": "4 分 / 2 答 / 136 浏览, open, SE API 2027-01-01 实测, asked 2026-12-30",
+   "why": "今日新题 (asked 2026-12-30, 4 分 / 2 答 / 136 浏览); 问 Bloch 单电子方程为何能描述强纠缠的多电子固体, 正是重费米子/Kondo 晶格里准粒子图景的入口, 与 artificial-kondo-lattice 页的强关联拓扑零模设定同题。",
+   "map_to": "artificial-kondo-lattice",
+   "answer_angle": "真实层: Bloch 方程本身是单电子方程, 把它读成准粒子是近似; 弱关联时 Landau 费米液体与能带论够用, 强关联时 Kondo 杂化抬高准粒子有效质量甚至令单粒子图景失效。设定层: 人造 Kondo 晶格与其拓扑零模是虚构设定, 标 fiction, 不把容错量级说成实测。",
+   "use": "qa 注入主条 + lore 页 FAQ"
+  },
+  {
+   "question": "Why does raising and lowering Weyl spinor indices with the 2d Levi-Civita tensor yield Lorentz invariant quantities?",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/879070/why-does-raising-and-lowering-weyl-spinor-indices-with-the-2d-levi-civita-tensor",
+   "heat": "2 分 / 2 答 / 507 浏览, open, SE API 2027-01-01 实测, asked 2026-12-02",
+   "why": "2 分 / 2 答 / 507 浏览 (2026-12-02); 问外尔旋量指标为何用 2 维 Levi-Civita 升降而不是度规, 指向洛伦兹群 (1/2,0) 二维伪实表示的反对称不变量, 与 semi-dirac-mass-nullification 页的有效质量与旋量设定同族。",
+   "map_to": "semi-dirac-mass-nullification",
+   "answer_angle": "真实层: 外尔旋量属 (1/2,0)/(0,1/2) 二维伪实表示, 不变张量是反对称 ε_ab, 所以 ε 充当旋量度规并给出洛伦兹标量 χ^a ξ_a; 能带里归零的只是有效质量, 电子惯性质量 0.511 MeV 不变。设定层: 半狄拉克方向性质量锁是 fiction。",
+   "use": "qa 注入次条 + lore 页 FAQ"
+  },
+  {
+   "question": "Why are modern products moving towards push-button on/off control instead of conventional mechanical power switches?",
+   "source": "Electronics StackExchange",
+   "source_url": "https://electronics.stackexchange.com/questions/774433/why-are-modern-products-moving-towards-push-button-on-off-control-instead-of-conventional-mechanical",
+   "heat": "8 分 / 5 答 / 1268 浏览, open, SE API 2027-01-01 实测, asked 2026-12-09",
+   "why": "本日未收录池热度最高 (8 分 / 5 答 / 1268 浏览, 2026-12-09); 问按键软开关为何取代机械拨动开关: 触点电弧、体积、时序保护与待机漏电的权衡, 可自然衔接 electromagnetic-theater-override 页的电磁开关与碰撞网格覆盖设定。",
+   "map_to": "electromagnetic-theater-override",
+   "answer_angle": "真实层: 轻触按键驱动微小电流进控制器与 P 沟道 MOSFET 做软关断, 机械开关直接断主回路但有电弧、磨损、体积大, 无法做时序与保护; 代价是关机后仍有漏电与电池寄生消耗。设定层: 电磁剧场覆盖是 fiction。",
+   "use": "队列第 3 推荐 + 引流长答"
+  },
+  {
+   "question": "Triac driver circuit. How necessary is a resistor between the gate and terminal-1, and what are the practical consequences of not using one?",
+   "source": "Electronics StackExchange",
+   "source_url": "https://electronics.stackexchange.com/questions/774432/triac-driver-circuit-how-necessary-is-a-resistor-between-the-gate-and-terminal-1",
+   "heat": "8 分 / 3 答 / 491 浏览, open, SE API 2027-01-01 实测, asked 2026-12-09",
+   "why": "8 分 / 3 答 / 491 浏览 (2026-12-09); 问双向晶闸管门极与 T1 间电阻是否必要, 是电磁开关瞬态与浪涌路径的工程版本, 对应 electromagnetic-theater-override 页的电磁接触主题。",
+   "map_to": "electromagnetic-theater-override",
+   "answer_angle": "真实层: 门极-T1 电阻提供门极泄漏路径, 避免 dv/dt 误触发与门极悬空积电荷, 同时定下触发灵敏度; 缺件时门极回路易被浪涌打坏光耦。设定层: 标 fiction。",
+   "use": "答疑素材, 不注入"
+  },
+  {
+   "question": "Planet X and planet Y",
+   "source": "Astronomy StackExchange",
+   "source_url": "https://astronomy.stackexchange.com/questions/62712/planet-x-and-planet-y",
+   "heat": "6 分 / 1 答 / 740 浏览, open, SE API 2027-01-01 实测, asked 2026-12-26",
+   "why": "6 分 / 1 答 / 740 浏览 (2026-12-26); 11 岁学生问 Planet X 是否绕日、Planet Y 是否即海卫一, 是“看不见的天体如何推定与探测”的科普入口, 可挂 type2-superlattice-radar 页的尺度无关感知设定。",
+   "map_to": "type2-superlattice-radar",
+   "answer_angle": "真实层: Planet X 是假想天体未被观测到; 海王星外推发现是真实历史路径, 如今靠外太阳系巡天与摄动拟合约束; 海卫一逆行轨道支持捕获说, 与被小行星摧毁的 Planet Y 无关。设定层: II 类超晶格雷达是 fiction。",
+   "use": "答疑素材, 不注入"
+  },
+  {
+   "question": "For what reason(s) could a reasonably close by orange dwarf not be detected up until recently?",
+   "source": "Astronomy StackExchange",
+   "source_url": "https://astronomy.stackexchange.com/questions/62686/for-what-reasons-could-a-reasonably-close-by-orange-dwarf-not-be-detected-up-until-recently",
+   "heat": "2 分 / 1 答 / 851 浏览, open, SE API 2027-01-01 实测, asked 2026-12-11",
+   "why": "2 分 / 1 答 / 851 浏览 (2026-12-11); 世界设定提问: 带双星与褐矮星轨参的近邻橙矮星为何能到近年才被发现, 对应 type2-superlattice-radar 页的近距目标遮挡与探测门限设定。",
+   "map_to": "type2-superlattice-radar",
+   "answer_angle": "真实层: 视差与自行巡天 (依巴谷/盖亚) 靠亮度和角分辨率, 前景亮星混叠、尘埃消光、低光度与伴星污染都会推迟发现; 40 AU 尺度只能约束外围, 遮不住主星。设定层: 超晶格雷达标 fiction。",
+   "use": "答疑素材, 不注入"
+  },
+  {
+   "question": "Exact gravitational stress-energy-momentum tensor",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/881535/exact-gravitational-stress-energy-momentum-tensor",
+   "heat": "4 分 / 2 答 / 232 浏览, open, SE API 2027-01-01 实测, asked 2026-12-30",
+   "why": "今日新题 (2026-12-30, 4 分 / 2 答 / 232 浏览); 问引力场自身的能动张量为何无法严格协变地定义, 只能有伪张量或准局部量, 与 holographic-kpz-projection 页的边界张量投影设定可对照。",
+   "map_to": "holographic-kpz-projection",
+   "answer_angle": "真实层: 等效原理下引力能量只能伪张量化, 严格协变的局域定义不存在; 全息对偶里边界规范不变的是应力张量算符, 二阶展开与 DeWitt 伪张量是经典构造。设定层: KPZ 全息投影是 fiction。",
+   "use": "答疑素材, 不注入"
+  },
+  {
+   "question": "How to measure the torque on a bicycle (school project)",
+   "source": "Engineering StackExchange",
+   "source_url": "https://engineering.stackexchange.com/questions/66234/how-to-measure-the-torque-on-a-bicycle-school-project",
+   "heat": "4 分 / 4 答 / 302 浏览, open, SE API 2027-01-01 实测, asked 2026-12-09",
+   "why": "4 分 / 4 答 / 302 浏览 (2026-12-09); 学生问自行车轴扭矩怎么测 (60 欧预算、10% 误差、毫秒响应), 对应 cooperative-resonance-torsion 页的扭转测量与共振压缩设定。",
+   "map_to": "cooperative-resonance-torsion",
+   "answer_angle": "真实层: 曲柄应变片、踏板力乘曲柄半径、链张力乘半径都可做, 但需霍尔传感器补相位才能判断助力方向; 共振式测量灵敏却易受振动干扰。设定层: 协同共振扭转是 fiction。",
+   "use": "答疑素材, 不注入"
+  },
+  {
+   "question": "Physics of a Beam Splitter",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/879101/physics-of-a-beam-splitter",
+   "heat": "3 分 / 2 答 / 245 浏览, open, SE API 2027-01-01 实测, asked 2026-12-03",
+   "why": "3 分 / 2 答 / 245 浏览 (2026-12-03); 问分束器散射矩阵为何幺正, 即从麦克斯韦方程到线性网络那一步, 与 arena-tripartite-architecture 页的多端口幺正散射与三体架构设定同构 (映射偏松)。",
+   "map_to": "arena-tripartite-architecture",
+   "answer_angle": "真实层: 无损分束器能量守恒给出幺正散射矩阵, 实器件有吸收与模式失配; 薄膜自由电子响应决定反射透射的相位; 三端口全通幺正网络在无损耗下不可实现, 端口数受守恒律约束。设定层: 三体架构是 fiction。",
+   "use": "答疑素材, 不注入"
+  },
+  {
+   "question": "Zero modes for the Dirac equation and magnetic monopoles",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/880208/zero-modes-for-the-dirac-equation-and-magnetic-monopoles",
+   "heat": "2 分 / 1 答 / 187 浏览, open, SE API 2027-01-01 实测, asked 2026-12-10",
+   "why": "2 分 / 1 答 / 187 浏览 (2026-12-10); 问磁 Dirac 方程零模为何要求非零总磁通、磁单极不存在时如何物理对应, 与 semi-dirac-mass-nullification 页的零模与质量归零设定同题。",
+   "map_to": "semi-dirac-mass-nullification",
+   "answer_angle": "真实层: Aharonov-Casher 定理给出零模数正比于总磁通; 凝聚态里拓扑半金属的魏尔点是动量空间 Berry 曲率源, 充当赝磁单极, 不需要真磁单极。设定层: 标 fiction。",
+   "use": "答疑素材, 不注入"
+  },
+  {
+   "question": "How does a charge loop move in a rotating external magnetic field?",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/881564/how-does-a-charge-loop-move-in-a-rotating-external-magnetic-field",
+   "heat": "1 分 / 1 答 / 35 浏览, open, SE API 2027-01-01 实测, asked 2026-12-31",
+   "why": "今日新题 (2026-12-31, 1 分 / 1 答 / 35 浏览); 问电流环在缓慢旋转的外磁场里会进动、摆动还是翻滚, 是周期驱动动力学的最小模型, 对应 floquet-temporal-matter 页的 Floquet 工程设定。",
+   "map_to": "floquet-temporal-matter",
+   "answer_angle": "真实层: 磁矩受力矩 m×B 给出受迫进动, 场旋转频率接近进动频率时出现共振与相位锁定, 高阶项带来章动; 解依赖环初始取向与阻尼。设定层: Floquet 时变物质是 fiction。",
+   "use": "答疑素材, 不注入"
+  },
+  {
+   "question": "Why closed-shell species typically react using &quot;pairs&quot; of electrons instead of single electrons",
+   "source": "Chemistry StackExchange",
+   "source_url": "https://chemistry.stackexchange.com/questions/196222/why-closed-shell-species-typically-react-using-pairs-of-electrons-instead-of-single-electrons",
+   "heat": "2 分 / 1 答 / 211 浏览, open, SE API 2027-01-01 实测, asked 2026-12-04",
+   "why": "2 分 / 1 答 / 211 浏览 (2026-12-04); 博士生问闭壳层为何总以成对电子反应, 答案是自旋单态与泡利原理, 与 artificial-kondo-lattice 页的传导电子-局域磁矩单态屏蔽配对设定同源 (映射偏松)。",
+   "map_to": "artificial-kondo-lattice",
+   "answer_angle": "真实层: 闭壳层电子成对占据同一空间轨道、自旋反平行成单态, 单电子步会留自由基, 需激发态或不饱和体系; 三线态与自由基反应确有单电子步。设定层: Kondo 晶格零模是 fiction。",
+   "use": "答疑素材, 不注入"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "date": "2027-01-01",
+ "entries": [
+  {
+   "slug": "artificial-kondo-lattice",
+   "question": "Question about single-particle picture in solid state physics",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/881554/question-about-single-particle-picture-in-solid-state-physics",
+   "heat": "4 分 / 2 答 / 136 浏览, open, SE API 2027-01-01 实测, asked 2026-12-30",
+   "answer_md": "The Bloch equation is genuinely a one-electron equation, and the step textbooks then take, reading its eigenstates as particles, is an approximation rather than an identity. In a real crystal the electrons are entangled and indistinguishable, so the single-particle picture survives only as a low-energy effective description, with Landau Fermi liquid theory supplying long-lived quasiparticles that band theory then renormalises. When correlations are strong, as in Kondo lattices and heavy-fermion compounds, the quasiparticle itself acquires a large effective mass through the Kondo screening of local moments, and the simple single-particle reading breaks down. The **artificial Kondo lattice** page of this project builds its fiction layer on that strongly correlated regime, an imagined one-dimensional lattice of ordinary iron or cobalt atoms whose screening hosts topological zero modes; that is setting material, not a claim about real devices. Related reading: <a href='semi-dirac-mass-nullification.html'>semi Dirac mass nullification</a>.",
+   "links": [
+    "semi-dirac-mass-nullification"
+   ]
+  },
+  {
+   "slug": "semi-dirac-mass-nullification",
+   "question": "Why does raising and lowering Weyl spinor indices with the 2d Levi-Civita tensor yield Lorentz invariant quantities?",
+   "source": "Physics StackExchange",
+   "source_url": "https://physics.stackexchange.com/questions/879070/why-does-raising-and-lowering-weyl-spinor-indices-with-the-2d-levi-civita-tensor",
+   "heat": "2 分 / 2 答 / 507 浏览, open, SE API 2027-01-01 实测, asked 2026-12-02",
+   "answer_md": "Weyl spinors are not vector indices, so the Lorentz metric never appears on them: a left-handed spinor transforms in the (1/2, 0) representation of the Lorentz group and a right-handed one in (0, 1/2), and each of these two-dimensional representations is pseudoreal. The invariant tensor for such a representation is antisymmetric rather than symmetric, which is why the two-dimensional Levi-Civita symbol plays the role a metric would play for a vector index and can raise and lower spinor indices. The contraction of a lower index on one spinor with an upper index on another is then Lorentz invariant, because the transformation acting on one factor is cancelled by the inverse acting on the other. The **semi-Dirac state** page of this project builds a speculative fiction layer on the neighbouring idea of a vanishing effective mass along one crystal axis, while stressing that only the band effective mass vanishes and the electron rest mass does not. Related reading: <a href='artificial-kondo-lattice.html'>artificial kondo lattice</a>.",
+   "links": [
+    "artificial-kondo-lattice"
+   ]
+  }
+ ]
+}

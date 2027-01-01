@@ -1,0 +1,409 @@
+{
+  "_ts": "2027-01-01T02:53:57.888398",
+  "_date": "2027-01-01",
+  "counts": {
+    "stackexchange": 48,
+    "reddit_rss": 0,
+    "hackernews": 7,
+    "questions": 33,
+    "total": 39
+  },
+  "errors": [
+    "reddit/r/scifi: HTTPError HTTP Error 404: Not Found",
+    "reddit/r/booksuggestions: HTTPError HTTP Error 404: Not Found",
+    "reddit/r/suggestmeabook: HTTPError HTTP Error 429: Too Many Requests",
+    "reddit/r/AskScienceFiction: HTTPError HTTP Error 429: Too Many Requests"
+  ],
+  "candidates": [
+    {
+      "title": "Ask HN: What's your optimistic take on software engineering going forward?",
+      "url": "https://news.ycombinator.com/item?id=51088098",
+      "source": "hn",
+      "note": "kw=entropy",
+      "points": 94,
+      "comments": 176,
+      "ts": "2026-12-28T14:30",
+      "is_question": true
+    },
+    {
+      "title": "Can a society have income equality but still let people choose their job?",
+      "url": "https://worldbuilding.stackexchange.com/questions/277361/can-a-society-have-income-equality-but-still-let-people-choose-their-job",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": 9,
+      "comments": 12,
+      "ts": "2026-12-23T18:01",
+      "is_question": true
+    },
+    {
+      "title": "Terminal illness possibly resulting from repeated vampire bites over decades",
+      "url": "https://worldbuilding.stackexchange.com/questions/277303/terminal-illness-possibly-resulting-from-repeated-vampire-bites-over-decades",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": 12,
+      "comments": 5,
+      "ts": "2026-12-17T20:28",
+      "is_question": true
+    },
+    {
+      "title": "Why would dragons evolve to get longer?",
+      "url": "https://worldbuilding.stackexchange.com/questions/277324/why-would-dragons-evolve-to-get-longer",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": 9,
+      "comments": 9,
+      "ts": "2026-12-19T16:59",
+      "is_question": true
+    },
+    {
+      "title": "What can cause &quot;Don&#39;t shoot until you can see the whites of their eyes&quot; to be a standing order on both sides of a &#39;modern day&#39; conflict?",
+      "url": "https://worldbuilding.stackexchange.com/questions/277335/what-can-cause-dont-shoot-until-you-can-see-the-whites-of-their-eyes-to-be-a",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": 5,
+      "comments": 13,
+      "ts": "2026-12-21T03:04",
+      "is_question": true
+    },
+    {
+      "title": "Why does spin coating produce level surfaces?",
+      "url": "https://physics.stackexchange.com/questions/880436/why-does-spin-coating-produce-level-surfaces",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 8,
+      "comments": 4,
+      "ts": "2026-12-23T11:05",
+      "is_question": true
+    },
+    {
+      "title": "Would all species’ uncrewed space probes look identical given technology optimization?",
+      "url": "https://worldbuilding.stackexchange.com/questions/277375/would-all-species-uncrewed-space-probes-look-identical-given-technology-optimiz",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": 7,
+      "comments": 5,
+      "ts": "2026-12-24T21:14",
+      "is_question": true
+    },
+    {
+      "title": "Where is the flaw in this apparent second-law violation with thermionic electrons in a magnetic field?",
+      "url": "https://physics.stackexchange.com/questions/880408/where-is-the-flaw-in-this-apparent-second-law-violation-with-thermionic-electron",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 8,
+      "comments": 3,
+      "ts": "2026-12-21T13:36",
+      "is_question": true
+    },
+    {
+      "title": "How can historians from the future only observe and report with a clear conscience?",
+      "url": "https://worldbuilding.stackexchange.com/questions/277345/how-can-historians-from-the-future-only-observe-and-report-with-a-clear-conscien",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": 4,
+      "comments": 9,
+      "ts": "2026-12-22T03:54",
+      "is_question": true
+    },
+    {
+      "title": "Does the topology of the configuration space of identical particles imply the coincidence zeros of Laughlin-type wavefunctions?",
+      "url": "https://physics.stackexchange.com/questions/880454/does-the-topology-of-the-configuration-space-of-identical-particles-imply-the-co",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 7,
+      "comments": 1,
+      "ts": "2026-12-24T10:12",
+      "is_question": true
+    },
+    {
+      "title": "Can a desert emit some fuel, so annual fires can sustain in it, fuel not kill humans? If yes, how long could it last for, given Earth conditions?",
+      "url": "https://worldbuilding.stackexchange.com/questions/277387/can-a-desert-emit-some-fuel-so-annual-fires-can-sustain-in-it-fuel-not-kill-hu",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": 4,
+      "comments": 6,
+      "ts": "2026-12-26T20:04",
+      "is_question": true
+    },
+    {
+      "title": "What were the margins on breathable air and fuel cell fuel in an Apollo lunar landing mission?",
+      "url": "https://space.stackexchange.com/questions/70842/what-were-the-margins-on-breathable-air-and-fuel-cell-fuel-in-an-apollo-lunar-la",
+      "source": "stackexchange/space",
+      "note": "航天/天文问答(高票)",
+      "points": 6,
+      "comments": 1,
+      "ts": "2026-12-22T19:04",
+      "is_question": true
+    },
+    {
+      "title": "Is the abelian Bianchi identity $\\mathrm dF = 0$ in electromagnetism a topological statement, or not?",
+      "url": "https://physics.stackexchange.com/questions/881518/is-the-abelian-bianchi-identity-mathrm-df-0-in-electromagnetism-a-topologic",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 6,
+      "comments": 1,
+      "ts": "2026-12-28T17:11",
+      "is_question": true
+    },
+    {
+      "title": "Relationship between internal energy, kinetic energy, and temperature during changes of state",
+      "url": "https://physics.stackexchange.com/questions/881527/relationship-between-internal-energy-kinetic-energy-and-temperature-during-cha",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 5,
+      "comments": 3,
+      "ts": "2026-12-29T08:08",
+      "is_question": true
+    },
+    {
+      "title": "Why is relative humidity the most commonly used?",
+      "url": "https://physics.stackexchange.com/questions/881510/why-is-relative-humidity-the-most-commonly-used",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 5,
+      "comments": 2,
+      "ts": "2026-12-28T12:03",
+      "is_question": true
+    },
+    {
+      "title": "How to build a trap that last the ages submerged in water?",
+      "url": "https://worldbuilding.stackexchange.com/questions/277372/how-to-build-a-trap-that-last-the-ages-submerged-in-water",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": 5,
+      "comments": 1,
+      "ts": "2026-12-24T18:28",
+      "is_question": true
+    },
+    {
+      "title": "How would Mesolithic tools and grips differ for a bilaterally symmetrical 5-fingered hand with two opposable thumbs?",
+      "url": "https://worldbuilding.stackexchange.com/questions/277394/how-would-mesolithic-tools-and-grips-differ-for-a-bilaterally-symmetrical-5-fing",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": 5,
+      "comments": 1,
+      "ts": "2026-12-29T06:37",
+      "is_question": true
+    },
+    {
+      "title": "Hole effective mass",
+      "url": "https://physics.stackexchange.com/questions/880483/hole-effective-mass",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 5,
+      "comments": 1,
+      "ts": "2026-12-26T13:38",
+      "is_question": true
+    },
+    {
+      "title": "Question about single-particle picture in solid state physics",
+      "url": "https://physics.stackexchange.com/questions/881554/question-about-single-particle-picture-in-solid-state-physics",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 4,
+      "comments": 2,
+      "ts": "2026-12-30T23:27",
+      "is_question": true
+    },
+    {
+      "title": "Exact gravitational stress-energy-momentum tensor",
+      "url": "https://physics.stackexchange.com/questions/881535/exact-gravitational-stress-energy-momentum-tensor",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 4,
+      "comments": 2,
+      "ts": "2026-12-30T00:00",
+      "is_question": true
+    },
+    {
+      "title": "Oscillating inclined plane",
+      "url": "https://physics.stackexchange.com/questions/880397/oscillating-inclined-plane",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 4,
+      "comments": 1,
+      "ts": "2026-12-20T15:56",
+      "is_question": true
+    },
+    {
+      "title": "The State expects its low-income students to eat the free-school lunch (based on mixed meat). How is no one getting food poisoning/allergies",
+      "url": "https://worldbuilding.stackexchange.com/questions/277402/the-state-expects-its-low-income-students-to-eat-the-free-school-lunch-based-on",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": 1,
+      "comments": 3,
+      "ts": "2026-12-31T03:35",
+      "is_question": true
+    },
+    {
+      "title": "(When) Does dynamic pressure obey Pascal&#39;s law?",
+      "url": "https://physics.stackexchange.com/questions/881547/when-does-dynamic-pressure-obey-pascals-law",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 2,
+      "comments": 1,
+      "ts": "2026-12-30T08:45",
+      "is_question": true
+    },
+    {
+      "title": "How does a charge loop move in a rotating external magnetic field?",
+      "url": "https://physics.stackexchange.com/questions/881564/how-does-a-charge-loop-move-in-a-rotating-external-magnetic-field",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 1,
+      "comments": 1,
+      "ts": "2026-12-31T13:44",
+      "is_question": true
+    },
+    {
+      "title": "What&#39;s the best approach to projecting electron orbits onto higher-dimensional manifolds?",
+      "url": "https://physics.stackexchange.com/questions/881540/whats-the-best-approach-to-projecting-electron-orbits-onto-higher-dimensional-m",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 1,
+      "comments": 1,
+      "ts": "2026-12-30T04:15",
+      "is_question": true
+    },
+    {
+      "title": "Why is Legendre differential equation often studied in the complex plane?",
+      "url": "https://physics.stackexchange.com/questions/881558/why-is-legendre-differential-equation-often-studied-in-the-complex-plane",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 0,
+      "comments": 1,
+      "ts": "2026-12-31T04:09",
+      "is_question": true
+    },
+    {
+      "title": "Why do supercharges vanish in massless supermultiplets?",
+      "url": "https://physics.stackexchange.com/questions/881553/why-do-supercharges-vanish-in-massless-supermultiplets",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": 0,
+      "comments": 1,
+      "ts": "2026-12-30T23:04",
+      "is_question": true
+    },
+    {
+      "title": "Hemokinesis Vitality",
+      "url": "https://worldbuilding.stackexchange.com/questions/277406/hemokinesis-vitality",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": 0,
+      "comments": 0,
+      "ts": "2026-12-31T16:06",
+      "is_question": true
+    },
+    {
+      "title": "What is meaning of electron has charge? Is it merely a number invented to balance Coulomb&#39;s equation? We can see/experience object&#39;s shape but not $q$",
+      "url": "https://physics.stackexchange.com/questions/881539/what-is-meaning-of-electron-has-charge-is-it-merely-a-number-invented-to-balanc",
+      "source": "stackexchange/physics",
+      "note": "物理问答(高票)",
+      "points": -1,
+      "comments": 2,
+      "ts": "2026-12-30T04:01",
+      "is_question": true
+    },
+    {
+      "title": "starship flight 16 payload and starship lunar refueling requirements",
+      "url": "https://space.stackexchange.com/questions/70844/starship-flight-16-payload-and-starship-lunar-refueling-requirements",
+      "source": "stackexchange/space",
+      "note": "航天/天文问答(高票)",
+      "points": -1,
+      "comments": 1,
+      "ts": "2026-12-26T15:19",
+      "is_question": true
+    },
+    {
+      "title": "Looking for feedback about this unnamed special energy based system I had in mind currently calling it as Q-system",
+      "url": "https://worldbuilding.stackexchange.com/questions/277373/looking-for-feedback-about-this-unnamed-special-energy-based-system-i-had-in-min",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": -1,
+      "comments": 0,
+      "ts": "2026-12-24T18:29",
+      "is_question": true
+    },
+    {
+      "title": "Alien planet- a semi-sentient creature discovers it must die after procreation",
+      "url": "https://worldbuilding.stackexchange.com/questions/277397/alien-planet-a-semi-sentient-creature-discovers-it-must-die-after-procreation",
+      "source": "stackexchange/worldbuilding",
+      "note": "世界观设定问答(最相关: 设定物理可行性)",
+      "points": -2,
+      "comments": 1,
+      "ts": "2026-12-29T20:37",
+      "is_question": true
+    },
+    {
+      "title": "Can “dogleg” maneuvers explain the Starship payload shortfall?",
+      "url": "https://space.stackexchange.com/questions/70846/can-dogleg-maneuvers-explain-the-starship-payload-shortfall",
+      "source": "stackexchange/space",
+      "note": "航天/天文问答(高票)",
+      "points": -3,
+      "comments": 1,
+      "ts": "2026-12-27T02:08",
+      "is_question": true
+    },
+    {
+      "title": "Year: 1176 BCE, when civilisation's 'fall' let many first taste freedom",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/30/the-best-year-1176bce-downfall-civilisation-freedom-bronze-age-collapse",
+      "source": "hn",
+      "note": "kw=civilization collapse",
+      "points": 4,
+      "comments": 1,
+      "ts": "2026-12-31T05:03",
+      "is_question": false
+    },
+    {
+      "title": "Show HN: Efimera – I wrote an OS to run Python",
+      "url": "https://utilitar.io/efimera",
+      "source": "hn",
+      "note": "kw=entropy",
+      "points": 3,
+      "comments": 2,
+      "ts": "2026-12-29T04:56",
+      "is_question": false
+    },
+    {
+      "title": "Entropic Neural Network: Self-morphing hypergraphs and O(1) routing",
+      "url": "https://figshare.com/articles/preprint/Entropic_Neural_Network_ENN_Autonomous_Topology_Morphogenesis_Active_Inference_and_Phase-Resonance_Routing_in_Thermodynamic_Hypergraphs/35501569",
+      "source": "hn",
+      "note": "kw=entropy",
+      "points": 2,
+      "comments": 0,
+      "ts": "2026-12-29T07:07",
+      "is_question": false
+    },
+    {
+      "title": "One-person companies gain ground as AI reshapes entrepreneurship in China",
+      "url": "https://en.people.cn/n3/2026/1202/c90000-20525148.html",
+      "source": "hn",
+      "note": "kw=entropy",
+      "points": 2,
+      "comments": 0,
+      "ts": "2026-12-30T12:20",
+      "is_question": false
+    },
+    {
+      "title": "Taxation and Entrepreneurship in the United States",
+      "url": "https://www.aeaweb.org/articles?id=10.1257/mac.20240171",
+      "source": "hn",
+      "note": "kw=entropy",
+      "points": 1,
+      "comments": 0,
+      "ts": "2026-12-29T16:18",
+      "is_question": false
+    },
+    {
+      "title": "Remote entry-level tech jobs and internships (US and Canada)",
+      "url": "https://github.com/Jobs-Jobs-Jobs/Remote-Entry-Level-Tech-Jobs",
+      "source": "hn",
+      "note": "kw=entropy",
+      "points": 1,
+      "comments": 0,
+      "ts": "2026-12-26T19:11",
+      "is_question": false
+    }
+  ]
+}
